@@ -28,6 +28,9 @@
 - 事前驗屍：Klein (2007) HBR；Mitchell, Russo & Pennington (1989)
 - 計畫謬誤：Kahneman & Tversky (1979)；Buehler, Griffin & Ross (1994) JPSP 67(3)
 - 雪梨歌劇院：Guinness World Records；Flyvbjerg（Oxford）；PMI；澳洲國家博物館
+- 盡責性與工作表現：Barrick & Mount (1991) Personnel Psychology 44(1):1-26；Barrick, Mount & Judge 後續整合
+- 執行力：Bossidy & Charan (2002) Execution: The Discipline of Getting Things Done
+- 第七章「準時到使命必達」四層階梯為老陳個人整理的看法，非學術分類；「on time, on quality」為老陳任職公司的品質政策（個人經驗）
 - 執行意圖：Gollwitzer & Sheeran (2006) Advances in Experimental Social Psychology, 38
 - 艾森豪演說：1957-11-14 National Defense Executive Reserve Conference
 - Model 299：Air & Space Forces Magazine 2013-08；Smithsonian Air & Space
