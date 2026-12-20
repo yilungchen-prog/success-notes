@@ -31,6 +31,8 @@
 - 盡責性與工作表現：Barrick & Mount (1991) Personnel Psychology 44(1):1-26；Barrick, Mount & Judge 後續整合
 - 執行力：Bossidy & Charan (2002) Execution: The Discipline of Getting Things Done
 - 第七章「準時到使命必達」四層階梯為老陳個人整理的看法，非學術分類；「on time, on quality」為老陳任職公司的品質政策（個人經驗）
+- 緊急重要矩陣：Eisenhower 1954-08-19 Evanston 演說（轉述大學校長）；四象限由 Covey 1989《The 7 Habits》整理
+- 80/20 法則：Pareto（義大利土地分布；年份文獻寫 1896 或 1906）；Juran 約 1941 引入品質管理，後稱 vital few / useful many
 - 執行意圖：Gollwitzer & Sheeran (2006) Advances in Experimental Social Psychology, 38
 - 艾森豪演說：1957-11-14 National Defense Executive Reserve Conference
 - Model 299：Air & Space Forces Magazine 2013-08；Smithsonian Air & Space
