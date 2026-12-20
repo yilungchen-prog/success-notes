@@ -13,7 +13,7 @@
 <meta property="og:title" content="老陳的成功學筆記：新人做事基本功">
 <meta property="og:description" content="新人做事的基本功：5W1H、SMART、PDCA、人機料法環、備案與時間管理。老陳用自己的職場經驗整理，免費閱讀。">
 <meta property="og:url" content="https://yilungchen-prog.github.io/success-notes/">
-<meta property="og:image" content="https://yilungchen-prog.github.io/success-notes/icons/og.png">
+<meta property="og:image" content="https://yilungchen-prog.github.io/success-notes/icons/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_TW">
@@ -501,7 +501,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
 <div class="topbar">
 <header class="top">
   <button id="tocbtn" type="button" aria-controls="toc" aria-expanded="false">目錄</button>
-  <a class="brand" href="#home" aria-label="回到首頁"><svg class="brand-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(242,196,109,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M32 34C22 28 12 26 4 23c3 8 15 12 28 11z"/><path d="M32 34c10-6 20-8 28-11-3 8-15 12-28 11z"/><path d="M32 34C24 26 21 16 22 9c7 4 11 14 10 25z"/><path d="M32 34c8-8 11-18 10-25-7 4-11 14-10 25z"/><path d="M32 34c-4-10-4-22 0-31 4 9 4 21 0 31z"/></g></svg><span class="name">老陳的成功學筆記<small class="name-sub">新人做事基本功</small></span></a>
+  <a class="brand" href="#home" aria-label="回到首頁"><svg class="brand-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(242,196,109,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36V26h14v10z"/><path d="M22 36V16h14v20z"/><path d="M38 36V8h14v28z"/><path d="M42 20l3 3 6-7" fill="none"/><path d="M52 8V1l8 3.5-8 3.5" fill="currentColor"/></g></svg><span class="name">老陳的成功學筆記<small class="name-sub">新人做事基本功</small></span></a>
   <span class="where" id="where"></span>
 </header>
 <nav class="parts" id="parts" aria-label="篇"></nav>
@@ -522,14 +522,14 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   function chapterOf(id) { for (var i = 0; i < chapters.length; i++) if (chapters[i].id === id) return chapters[i]; return null; }
   function cnNum(s) { var d = '一二三四五六七八九'; if (s === '十') return 10; var i = s.indexOf('十'); if (i < 0) return d.indexOf(s) + 1; return (i === 0 ? 1 : d.indexOf(s[0]) + 1) * 10 + (s[i + 1] ? d.indexOf(s[i + 1]) + 1 : 0); }
-  var LOTUS_BIG = '<svg class="cover-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(242,196,109,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M32 34C22 28 12 26 4 23c3 8 15 12 28 11z"/><path d="M32 34c10-6 20-8 28-11-3 8-15 12-28 11z"/><path d="M32 34C24 26 21 16 22 9c7 4 11 14 10 25z"/><path d="M32 34c8-8 11-18 10-25-7 4-11 14-10 25z"/><path d="M32 34c-4-10-4-22 0-31 4 9 4 21 0 31z"/></g></svg>';
+  var LOTUS_BIG = '<svg class="cover-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(242,196,109,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36V26h14v10z"/><path d="M22 36V16h14v20z"/><path d="M38 36V8h14v28z"/><path d="M42 20l3 3 6-7" fill="none"/><path d="M52 8V1l8 3.5-8 3.5" fill="currentColor"/></g></svg>';
   var main = $('#main'), toc = $('#toc'), scrim = $('#scrim'), tocbtn = $('#tocbtn');
   var chapters = [], secs = [], ids = [], curCh = null, heads = [], lastHead = null, glossary = [], drills = {}, diagrams = {}, topics = [];
   var CN = '一二三四五六七八九十';
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261220-2000';
+  var APP_VER = '20261220-2020';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
