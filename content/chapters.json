@@ -1,0 +1,100 @@
+{
+ "chapters": [
+  {
+   "id": "intro",
+   "label": "前言",
+   "title": "為什麼要學規劃",
+   "file": "content/intro.html",
+   "part": "新人基本功",
+   "short": "為什麼要學規劃"
+  },
+  {
+   "id": "ch1",
+   "label": "第一章",
+   "title": "計畫性是什麼",
+   "file": "content/ch1.html",
+   "part": "新人基本功",
+   "short": "計畫性是什麼"
+  },
+  {
+   "id": "ch2",
+   "label": "第二章",
+   "title": "5W1H：把事情說清楚",
+   "file": "content/ch2.html",
+   "part": "新人基本功",
+   "short": "5W1H：把事情說清楚"
+  },
+  {
+   "id": "ch3",
+   "label": "第三章",
+   "title": "SMART：把目標定清楚",
+   "file": "content/ch3.html",
+   "part": "新人基本功",
+   "short": "SMART：把目標定清楚"
+  },
+  {
+   "id": "ch4",
+   "label": "第四章",
+   "title": "PDCA：做完還會變好",
+   "file": "content/ch4.html",
+   "part": "新人基本功",
+   "short": "PDCA：做完還會變好"
+  },
+  {
+   "id": "ch5",
+   "label": "第五章",
+   "title": "人機料法環：事前準備",
+   "file": "content/ch5.html",
+   "part": "新人基本功",
+   "short": "人機料法環：事前準備"
+  },
+  {
+   "id": "ch6",
+   "label": "第六章",
+   "title": "備案與風險管理",
+   "file": "content/ch6.html",
+   "part": "新人基本功",
+   "short": "備案與風險管理"
+  },
+  {
+   "id": "ch7",
+   "label": "第七章",
+   "title": "準時與時間管理",
+   "file": "content/ch7.html",
+   "part": "新人基本功",
+   "short": "準時與時間管理"
+  },
+  {
+   "id": "ch8",
+   "label": "第八章",
+   "title": "整合實戰流程",
+   "file": "content/ch8.html",
+   "part": "新人基本功",
+   "short": "整合實戰流程"
+  },
+  {
+   "id": "ch9",
+   "label": "第九章",
+   "title": "新人常見錯誤",
+   "file": "content/ch9.html",
+   "part": "新人基本功",
+   "short": "新人常見錯誤"
+  },
+  {
+   "id": "ch10",
+   "label": "第十章",
+   "title": "自我檢核清單",
+   "file": "content/ch10.html",
+   "part": "新人基本功",
+   "short": "自我檢核清單"
+  },
+  {
+   "id": "end",
+   "label": "結語",
+   "title": "最後一句話",
+   "file": "content/end.html",
+   "part": "新人基本功",
+   "short": "結語"
+  }
+ ]
+}
