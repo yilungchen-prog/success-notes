@@ -12,7 +12,27 @@
 不行銷、不募款。內容採 CC BY 4.0。
 
 ## 目前狀態
-電子書草稿匯入完成，每章末尾有「【待補】」框，等老陳補上真實故事。回饋表單、訪客統計、每章 PDF 尚未設定。
+電子書草稿已加入理論背景、研究與公開紀錄可查的案例（2026-12-20）。老陳自己的親身經驗尚未加入，之後在各章加「老陳的筆記」框。回饋表單、訪客統計、每章 PDF 尚未設定。
+
+## 待辦：老陳的筆記（親身經驗）
+每章預計補一段電子業高階主管或保全代理組長的真實經歷，標明是個人經驗。
+
+## 出處（設計說明，站上不放外部連結）
+- 火星氣候探測者號：NASA/JPL 1999 年新聞稿、Mishap Investigation Board Phase I 報告（1999-11-10）、NASA 安全案例研究；IEEE Spectrum 的獨立調查
+- SMART：Doran, G.T. (1981) Management Review, Nov
+- 目標設定理論：Locke & Latham (2002) American Psychologist；Locke et al. (1981)
+- 甘迺迪登月演說：1961-05-25 國會聯席會議，NASA 歷史檔案
+- PDCA：Moen, R. Foundation and History of the PDSA Cycle；Imai；Shewhart (1939)、Deming (1950, JUSE)
+- 石川馨與魚骨圖：JUSE 與品管文獻
+- 阿波羅 13 號：NASA SP-350、SP-4214 附錄、NASA 影像說明、IEEE Spectrum 系列
+- 事前驗屍：Klein (2007) HBR；Mitchell, Russo & Pennington (1989)
+- 計畫謬誤：Kahneman & Tversky (1979)；Buehler, Griffin & Ross (1994) JPSP 67(3)
+- 雪梨歌劇院：Guinness World Records；Flyvbjerg（Oxford）；PMI；澳洲國家博物館
+- 執行意圖：Gollwitzer & Sheeran (2006) Advances in Experimental Social Psychology, 38
+- 艾森豪演說：1957-11-14 National Defense Executive Reserve Conference
+- Model 299：Air & Space Forces Magazine 2013-08；Smithsonian Air & Space
+- Keystone ICU：Pronovost et al. (2006) NEJM 355:2725-32；BMJ 2010 追蹤；HHS 成功案例報告
+
 
 ## 結構
 - index.html：版面與程式（章節切換、辭典、自動更新）

@@ -100,10 +100,81 @@
    "def": "計畫裡刻意預留的空白時間，用來吸收小意外。",
    "see": "ch9",
    "cat": "做法"
+  },
+  {
+   "term": "計畫謬誤",
+   "pali": "Planning fallacy",
+   "match": [
+    "計畫謬誤"
+   ],
+   "def": "人們預估自己做事所需的時間、成本都偏樂觀的傾向，Kahneman 與 Tversky 於 1979 年提出。",
+   "see": "ch7",
+   "cat": "概念"
+  },
+  {
+   "term": "外部觀點",
+   "pali": "Outside view",
+   "match": [
+    "外部觀點"
+   ],
+   "def": "不憑感覺估，改看同類事情過去實際花了多久、花了多少，用來對抗計畫謬誤。",
+   "see": "ch7",
+   "cat": "概念"
+  },
+  {
+   "term": "事前驗屍",
+   "pali": "Premortem",
+   "match": [
+    "事前驗屍"
+   ],
+   "def": "專案開始前，先假設它已經失敗，再倒推可能的原因，Gary Klein 於 2007 年介紹。",
+   "see": "ch6",
+   "cat": "做法"
+  },
+  {
+   "term": "目標設定理論",
+   "pali": "Goal-setting theory",
+   "match": [
+    "目標設定理論"
+   ],
+   "def": "Locke 與 Latham 的研究結論：具體而有挑戰性的目標，比「盡力就好」更能提升表現。",
+   "see": "ch3",
+   "cat": "概念"
+  },
+  {
+   "term": "魚骨圖",
+   "pali": "Fishbone diagram",
+   "match": [
+    "魚骨圖"
+   ],
+   "def": "又稱特性要因圖、石川圖，用來系統性列出問題成因，常用人機料法環分類。",
+   "see": "ch5",
+   "cat": "工具"
+  },
+  {
+   "term": "執行意圖",
+   "pali": "Implementation intention",
+   "match": [
+    "執行意圖"
+   ],
+   "def": "「如果遇到某情境，我就做某動作」的事先計畫，Gollwitzer 的研究顯示能提高目標達成率。",
+   "see": "ch1",
+   "cat": "概念"
+  },
+  {
+   "term": "PDSA",
+   "pali": "PDSA",
+   "match": [
+    "PDSA"
+   ],
+   "def": "戴明晚年把 PDCA 的 Check 改為 Study，強調要弄懂結果的原因，不只是核對。",
+   "see": "ch4",
+   "cat": "工具"
   }
  ],
  "分類": [
   "工具",
-  "做法"
+  "做法",
+  "概念"
  ]
 }
