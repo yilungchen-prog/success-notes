@@ -44,3 +44,4 @@
 - content/：chapters.json、各章 html、glossary.json、qa.json
 - version.json、sw.js：自動更新與離線快取（改內容後要同步改 index.html 的 APP_VER 與 version.json）
 - tools/build_pdfs.py：產生每章 PDF（尚未使用）
+- 名人與真實故事（2026-12-20 補）：孫子〈計篇〉；Franklin《自傳》十三項德行；《三國志·諸葛亮傳》隆中對；Amundsen／Scott 南極競賽（比較資料多來自後人研究，責任歸屬有爭議）；Jefferson 1803-06-20 致 Lewis 指示信（LoC／Founders Online）；特內里費空難 1977（FAA 與 SKYbrary 整理）；Bannister 1954；大谷翔平目標表（Harada Method，細節依媒體報導）；Wright 兄弟 1901 風洞（NASA Glenn）；Semmelweis（Vienna 產科死亡率，PMC 文獻）；大野耐一《豐田生產方式》5 Whys（Lean Enterprise Institute 引用 Ohno 1988 p.17）；Ford Highland Park 1913-14（The Henry Ford／History）；Shackleton 堅忍號（RMG、Burke Museum）；LTCM 1998（Fed／媒體報導）；Eisenhower 1944-06-05 字條（National Archives／Eisenhower Library）；Hubbard《A Message to Garcia》1899（版本為戲劇化，已註明）；JR 東海新幹線誤點資料（JR Central 官方）；US Airways 1549（FAA lessons learned）；智利礦災 2010；Vasa 1628（Vasa Museum 等）；Knight Capital 2012（SEC 2013-222）；WHO 手術安全檢查表（Haynes et al., NEJM 2009;360:491-499）；曾國藩日課（後人整理，細節未逐條查原典）；1953 英國聖母峰遠征隊（RGS、NOVA 等）
