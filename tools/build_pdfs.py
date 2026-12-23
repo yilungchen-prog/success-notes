@@ -24,7 +24,7 @@ srv = socketserver.TCPServer(('127.0.0.1', 0), Handler)
 port = srv.server_address[1]
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 
-FOOT = '<div style="font-size:8px;width:100%;text-align:center;color:#777">老陳的成功學筆記 · {label} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>'
+FOOT = '<div style="font-size:8px;width:100%;text-align:center;color:#777">老陳說故事 · {label} · <span class="pageNumber"></span>/<span class="totalPages"></span></div>'
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome')
     ctx = b.new_context(viewport={'width': 800, 'height': 1100}, service_workers='block')

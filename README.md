@@ -1,4 +1,4 @@
-# 老陳的成功學筆記：新人做事基本功
+# 老陳說故事
 
 網站：https://yilungchen-prog.github.io/success-notes/
 

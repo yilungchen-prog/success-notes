@@ -5,7 +5,7 @@
    "label": "前言",
    "title": "為什麼要學規劃",
    "file": "content/intro.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "為什麼要學規劃"
   },
   {
@@ -13,7 +13,7 @@
    "label": "第一章",
    "title": "計畫性是什麼",
    "file": "content/ch1.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "計畫性是什麼"
   },
   {
@@ -21,7 +21,7 @@
    "label": "第二章",
    "title": "5W1H：把事情說清楚",
    "file": "content/ch2.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "5W1H：把事情說清楚"
   },
   {
@@ -29,7 +29,7 @@
    "label": "第三章",
    "title": "SMART：把目標定清楚",
    "file": "content/ch3.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "SMART：把目標定清楚"
   },
   {
@@ -37,7 +37,7 @@
    "label": "第四章",
    "title": "PDCA：做完還會變好",
    "file": "content/ch4.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "PDCA：做完還會變好"
   },
   {
@@ -45,7 +45,7 @@
    "label": "第五章",
    "title": "人機料法環：事前準備",
    "file": "content/ch5.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "人機料法環：事前準備"
   },
   {
@@ -53,7 +53,7 @@
    "label": "第六章",
    "title": "備案與風險管理",
    "file": "content/ch6.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "備案與風險管理"
   },
   {
@@ -61,7 +61,7 @@
    "label": "第七章",
    "title": "準時：從自律到使命必達",
    "file": "content/ch7.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "準時與使命必達"
   },
   {
@@ -69,7 +69,7 @@
    "label": "第八章",
    "title": "整合實戰流程",
    "file": "content/ch8.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "整合實戰流程"
   },
   {
@@ -77,7 +77,7 @@
    "label": "第九章",
    "title": "新人常見錯誤",
    "file": "content/ch9.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "新人常見錯誤"
   },
   {
@@ -85,7 +85,7 @@
    "label": "第十章",
    "title": "自我檢核清單",
    "file": "content/ch10.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "自我檢核清單"
   },
   {
@@ -93,7 +93,7 @@
    "label": "結語",
    "title": "最後一句話",
    "file": "content/end.html",
-   "part": "新人基本功",
+   "part": "成功學",
    "short": "結語"
   },
   {
@@ -175,6 +175,86 @@
    "file": "content/m10.html",
    "part": "心靈自由",
    "short": "迷信的鴿子"
+  },
+  {
+   "id": "a1",
+   "label": "故事十一",
+   "title": "絨布媽媽：有奶的，不一定是娘",
+   "file": "content/a1.html",
+   "part": "依附與愛",
+   "short": "絨布媽媽"
+  },
+  {
+   "id": "a2",
+   "label": "故事十二",
+   "title": "跟著人走的小鵝：第一眼看到誰",
+   "file": "content/a2.html",
+   "part": "依附與愛",
+   "short": "跟著人走的小鵝"
+  },
+  {
+   "id": "a3",
+   "label": "故事十三",
+   "title": "四十四個小偷：偷東西的孩子在找什麼",
+   "file": "content/a3.html",
+   "part": "依附與愛",
+   "short": "四十四個小偷"
+  },
+  {
+   "id": "a4",
+   "label": "故事十四",
+   "title": "兩歲的蘿拉：太乖的孩子",
+   "file": "content/a4.html",
+   "part": "依附與愛",
+   "short": "兩歲的蘿拉"
+  },
+  {
+   "id": "a5",
+   "label": "故事十五",
+   "title": "陌生人的房間：媽媽回來的那一刻",
+   "file": "content/a5.html",
+   "part": "依附與愛",
+   "short": "陌生人的房間"
+  },
+  {
+   "id": "a6",
+   "label": "故事十六",
+   "title": "沒有表情的媽媽：兩分鐘就崩潰",
+   "file": "content/a6.html",
+   "part": "依附與愛",
+   "short": "沒有表情的媽媽"
+  },
+  {
+   "id": "a7",
+   "label": "故事十七",
+   "title": "羅馬尼亞的孤兒：安靜的嬰兒房",
+   "file": "content/a7.html",
+   "part": "依附與愛",
+   "short": "羅馬尼亞的孤兒"
+  },
+  {
+   "id": "a8",
+   "label": "故事十八",
+   "title": "報紙上的愛情測驗：三種愛人的方式",
+   "file": "content/a8.html",
+   "part": "依附與愛",
+   "short": "報紙上的愛情測驗"
+  },
+  {
+   "id": "a9",
+   "label": "故事十九",
+   "title": "牽手的力量：誰的手都有用嗎",
+   "file": "content/a9.html",
+   "part": "依附與愛",
+   "short": "牽手的力量"
+  },
+  {
+   "id": "a10",
+   "label": "故事二十",
+   "title": "後來才有的安全感：猴子醫生",
+   "file": "content/a10.html",
+   "part": "依附與愛",
+   "short": "後來才有的安全感"
   }
  ]
 }

@@ -5,13 +5,13 @@
 <meta name="google-site-verification" content="ag_KFQM9dYODg-pFO5R-OJVwb3muJm0XNrDwggiXPZM" />
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>老陳的成功學筆記：新人做事基本功</title>
-<meta name="description" content="新人做事的基本功：5W1H、SMART、PDCA、人機料法環、備案與時間管理。老陳用自己的職場經驗整理，免費閱讀。">
+<title>老陳說故事</title>
+<meta name="description" content="老陳說故事：從成功學、心理學、腦神經科學到博弈論，一個完整的故事，一個簡單的道理。免費閱讀。">
 <link rel="canonical" href="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="老陳的成功學筆記">
-<meta property="og:title" content="老陳的成功學筆記：新人做事基本功">
-<meta property="og:description" content="新人做事的基本功：5W1H、SMART、PDCA、人機料法環、備案與時間管理。老陳用自己的職場經驗整理，免費閱讀。">
+<meta property="og:site_name" content="老陳說故事">
+<meta property="og:title" content="老陳說故事">
+<meta property="og:description" content="老陳說故事：從成功學、心理學、腦神經科學到博弈論，一個完整的故事，一個簡單的道理。免費閱讀。">
 <meta property="og:url" content="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:image" content="https://yilungchen-prog.github.io/success-notes/icons/og.png?v=3">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="老陳成功學筆記">
+<meta name="apple-mobile-web-app-title" content="老陳說故事">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
 <style>
@@ -502,7 +502,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
 <div class="topbar">
 <header class="top">
   <button id="tocbtn" type="button" aria-controls="toc" aria-expanded="false">目錄</button>
-  <a class="brand" href="#home" aria-label="回到首頁"><svg class="brand-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(255,159,92,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36V26h14v10z"/><path d="M22 36V16h14v20z"/><path d="M38 36V8h14v28z"/><path d="M42 20l3 3 6-7" fill="none"/><path d="M52 8V1l8 3.5-8 3.5" fill="currentColor"/></g></svg><span class="name">老陳的成功學筆記<small class="name-sub">新人做事基本功</small></span></a>
+  <a class="brand" href="#home" aria-label="回到首頁"><svg class="brand-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(255,159,92,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36V26h14v10z"/><path d="M22 36V16h14v20z"/><path d="M38 36V8h14v28z"/><path d="M42 20l3 3 6-7" fill="none"/><path d="M52 8V1l8 3.5-8 3.5" fill="currentColor"/></g></svg><span class="name">老陳說故事<small class="name-sub">一個故事，一個道理</small></span></a>
   <span class="where" id="where"></span>
 </header>
 <nav class="parts" id="parts" aria-label="篇"></nav>
@@ -530,7 +530,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261224-0645';
+  var APP_VER = '20261224-0725';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -596,12 +596,12 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     });
     var home = document.createElement('section');
     home.className = 'chapter home'; home.setAttribute('data-ch', 'home'); home.hidden = true;
-    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳的成功學筆記<span class="cover-sub2">新人做事基本功</span></h1><p class="cover-sub">先想清楚，再動手；做完，再檢討</p>' +
-      '<div class="core"><p class="core-h">做事的基本功，可以濃縮成一句話：先<a href="#ch2">想清楚</a>，再<a href="#ch4">做完檢討</a>。</p><p>用 5W1H 講清楚任務，用 SMART 定好目標，開工前用人機料法環檢查，備好備案，做完用 PDCA 回頭看。每一章最後，老陳會放自己真實用過的經驗。</p></div>' +
-      '<div class="cover-act"><a class="btn pri" href="#' + chapters[0].id + '">從前言開始讀</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
+    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">財富自由・時間自由・心靈自由</span></h1><p class="cover-sub">一個故事，一個簡單的道理</p>' +
+      '<div class="core"><p class="core-h">先聽一個完整的故事，再帶走一個簡單的道理。</p><p>從成功學、心理學、腦神經科學到博弈論，收集讓人想一想的故事，慢慢找到屬於自己的<a href="#m1">自由</a>。</p></div>' +
+      '<div class="cover-act"><a class="btn pri" href="#m1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = { '新人基本功': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '老陳說故事：為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。' };
+    var DESC = { '成功學': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。', '依附與愛': '人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，十個依附理論的故事。' };
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
@@ -617,7 +617,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     partsHtml += '<a class="part-btn dict-btn" href="#dict" data-p="dict">辭典</a>';
     $('#parts').innerHTML = partsHtml;
     $('#parts').addEventListener('click', function (e) { var b = e.target.closest('button.part-btn'); if (b) showPart(b.getAttribute('data-p')); });
-    main.insertAdjacentHTML('beforeend', '<footer>老陳的成功學筆記：新人做事基本功 · 左右滑動可切換章節<br><span class="lic">本站內容採 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY 4.0</a> 授權，歡迎自由連結、轉載、分享，請註明出處「老陳的成功學筆記」。免費閱讀，不收費。</span></footer>');
+    main.insertAdjacentHTML('beforeend', '<footer>老陳說故事 · 左右滑動可切換章節<br><span class="lic">本站內容採 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY 4.0</a> 授權，歡迎自由連結、轉載、分享，請註明出處「老陳說故事」。免費閱讀，不收費。</span></footer>');
     tabsHtml += '<a class="tab dtab" href="#dict-1" data-ch="dict-1" data-part="辭典"><small>一</small><b>名詞辭典</b></a><a class="tab dtab" href="#dict-2" data-ch="dict-2" data-part="辭典"><small>二</small><b>入門問答</b></a>';
     topics.forEach(function (t, i) { tabsHtml += '<a class="tab ttab" href="#topics-' + (i + 1) + '" data-ch="topics-' + (i + 1) + '" data-part="主題"><small>' + (i + 1) + '</small><b>' + t.title.split('（')[0].split('：')[0] + '</b></a>'; });
     $('#tabs').innerHTML = tabsHtml; $('#toclist').innerHTML = tocHtml;
@@ -801,7 +801,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(copied, function () { prompt('複製這個連結：', url); });
       else prompt('複製這個連結：', url);
     }
-    if (b.classList.contains('share-go') && navigator.share) { navigator.share({ title: name + '｜老陳的成功學筆記', text: name, url: url }).catch(function () {}); }
+    if (b.classList.contains('share-go') && navigator.share) { navigator.share({ title: name + '｜老陳說故事', text: name, url: url }).catch(function () {}); }
     else copy();
   });
   function readingBox(cid) {
@@ -1139,7 +1139,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     });
     centerTab();
     heads = $$(':scope > h1, :scope > h2', sec); curCh = ch; lastHead = null;
-    var tc = chapterOf(ch); document.title = tc ? tc.label + '・' + (tc.short || tc.title) + '｜老陳的成功學筆記' : (ch === 'dict' ? '名詞辭典與入門問答｜老陳的成功學筆記' : (ch === 'topics' ? '按主題找章節｜老陳的成功學筆記' : '老陳的成功學筆記：新人做事基本功'));
+    var tc = chapterOf(ch); document.title = tc ? tc.label + '・' + (tc.short || tc.title) + '｜老陳說故事' : (ch === 'dict' ? '名詞辭典與入門問答｜老陳說故事' : (ch === 'topics' ? '按主題找章節｜老陳說故事' : '老陳說故事'));
     track('/' + ch, document.title);
     var cc = chapterOf(ch); $('#where').textContent = cc ? cc.label : (ch === 'dict' ? '辭典' : (ch === 'topics' ? '主題' : ''));
     if (cc) { try { localStorage.setItem('lastCh', ch); } catch (e) {} }

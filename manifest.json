@@ -1,6 +1,6 @@
 {
- "name": "老陳的成功學筆記",
- "short_name": "成功學筆記",
+ "name": "老陳說故事",
+ "short_name": "老陳說故事",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
