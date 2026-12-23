@@ -95,6 +95,86 @@
    "file": "content/end.html",
    "part": "新人基本功",
    "short": "結語"
+  },
+  {
+   "id": "m1",
+   "label": "故事一",
+   "title": "停不下來的老鼠：想要，不等於喜歡",
+   "file": "content/m1.html",
+   "part": "心靈自由",
+   "short": "停不下來的老鼠"
+  },
+  {
+   "id": "m2",
+   "label": "故事二",
+   "title": "中樂透的人：錢買得到什麼",
+   "file": "content/m2.html",
+   "part": "心靈自由",
+   "short": "中樂透的人"
+  },
+  {
+   "id": "m3",
+   "label": "故事三",
+   "title": "漁夫與觀光客：繞了一大圈",
+   "file": "content/m3.html",
+   "part": "心靈自由",
+   "short": "漁夫與觀光客"
+  },
+  {
+   "id": "m4",
+   "label": "故事四",
+   "title": "海勒的「夠了」：富翁沒有的東西",
+   "file": "content/m4.html",
+   "part": "心靈自由",
+   "short": "海勒的「夠了」"
+  },
+  {
+   "id": "m5",
+   "label": "故事五",
+   "title": "黃瓜與葡萄：原本好好的，為什麼突然不滿",
+   "file": "content/m5.html",
+   "part": "心靈自由",
+   "short": "黃瓜與葡萄"
+  },
+  {
+   "id": "m6",
+   "label": "故事六",
+   "title": "不開心的銀牌：只差 0.1 秒",
+   "file": "content/m6.html",
+   "part": "心靈自由",
+   "short": "不開心的銀牌"
+  },
+  {
+   "id": "m7",
+   "label": "故事七",
+   "title": "寧可電自己：十五分鐘的安靜",
+   "file": "content/m7.html",
+   "part": "心靈自由",
+   "short": "寧可電自己"
+  },
+  {
+   "id": "m8",
+   "label": "故事八",
+   "title": "會編故事的左腦：你的理由是真的嗎",
+   "file": "content/m8.html",
+   "part": "心靈自由",
+   "short": "會編故事的左腦"
+  },
+  {
+   "id": "m9",
+   "label": "故事九",
+   "title": "不逃的狗：讓狗倒下的不是痛",
+   "file": "content/m9.html",
+   "part": "心靈自由",
+   "short": "不逃的狗"
+  },
+  {
+   "id": "m10",
+   "label": "故事十",
+   "title": "迷信的鴿子：轉圈圈就會有飯吃",
+   "file": "content/m10.html",
+   "part": "心靈自由",
+   "short": "迷信的鴿子"
   }
  ]
 }

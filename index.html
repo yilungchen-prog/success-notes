@@ -530,7 +530,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261222-0250';
+  var APP_VER = '20261224-0645';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -601,7 +601,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       '<div class="cover-act"><a class="btn pri" href="#' + chapters[0].id + '">從前言開始讀</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = { '新人基本功': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。' };
+    var DESC = { '新人基本功': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '老陳說故事：為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。' };
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
