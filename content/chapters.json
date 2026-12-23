@@ -415,6 +415,86 @@
    "file": "content/t10.html",
    "part": "創傷與身體",
    "short": "考艾島的孩子"
+  },
+  {
+   "id": "g1",
+   "label": "故事四十一",
+   "title": "兩個囚犯：聰明人為什麼一起輸",
+   "file": "content/g1.html",
+   "part": "博弈論",
+   "short": "兩個囚犯"
+  },
+  {
+   "id": "g2",
+   "label": "故事四十二",
+   "title": "最簡單的贏家：四行字打敗所有高手",
+   "file": "content/g2.html",
+   "part": "博弈論",
+   "short": "最簡單的贏家"
+  },
+  {
+   "id": "g3",
+   "label": "故事四十三",
+   "title": "壕溝裡的聖誕節：敵人為什麼不想開槍",
+   "file": "content/g3.html",
+   "part": "博弈論",
+   "short": "壕溝裡的聖誕節"
+  },
+  {
+   "id": "g4",
+   "label": "故事四十四",
+   "title": "一塊錢的拍賣：越輸越不能停",
+   "file": "content/g4.html",
+   "part": "博弈論",
+   "short": "一塊錢的拍賣"
+  },
+  {
+   "id": "g5",
+   "label": "故事四十五",
+   "title": "金球遊戲：我一定會背叛你",
+   "file": "content/g5.html",
+   "part": "博弈論",
+   "short": "金球遊戲"
+  },
+  {
+   "id": "g6",
+   "label": "故事四十六",
+   "title": "叢林裡的分錢遊戲：為什麼有人不要免費的錢",
+   "file": "content/g6.html",
+   "part": "博弈論",
+   "short": "叢林裡的分錢遊戲"
+  },
+  {
+   "id": "g7",
+   "label": "故事四十七",
+   "title": "抽籤的漁夫：誰說大家一定會搶光",
+   "file": "content/g7.html",
+   "part": "博弈論",
+   "short": "抽籤的漁夫"
+  },
+  {
+   "id": "g8",
+   "label": "故事四十八",
+   "title": "會借血的蝙蝠：最好的存款在哪裡",
+   "file": "content/g8.html",
+   "part": "博弈論",
+   "short": "會借血的蝙蝠"
+  },
+  {
+   "id": "g9",
+   "label": "故事四十九",
+   "title": "綁了結的繩子：核子戰爭前的那一天",
+   "file": "content/g9.html",
+   "part": "博弈論",
+   "short": "綁了結的繩子"
+  },
+  {
+   "id": "g10",
+   "label": "故事五十",
+   "title": "鑽石街的握手：不用合約的生意",
+   "file": "content/g10.html",
+   "part": "博弈論",
+   "short": "鑽石街的握手"
   }
  ]
 }

@@ -530,7 +530,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261224-0810';
+  var APP_VER = '20261224-0830';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -601,7 +601,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       '<div class="cover-act"><a class="btn pri" href="#m1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = { '成功學': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。', '依附與愛': '人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，十個依附理論的故事。', '大象與本能': '我們心裡有一頭大象，牠還活在幾萬年前。十個故事，看看本能怎麼替我們做決定，這也是「無明」的來源之一。', '創傷與身體': '心靈的傷，身體會記住。十個故事，慢慢看懂身體在說什麼。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。' };
+    var DESC = { '成功學': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。', '依附與愛': '人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，十個依附理論的故事。', '大象與本能': '我們心裡有一頭大象，牠還活在幾萬年前。十個故事，看看本能怎麼替我們做決定，這也是「無明」的來源之一。', '創傷與身體': '心靈的傷，身體會記住。十個故事，慢慢看懂身體在說什麼。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。', '博弈論': '一群自私的人，怎麼樣才能好好合作？從兩個囚犯開始，十個關於信任、吵架和長久關係的故事。' };
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
