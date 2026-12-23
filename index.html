@@ -530,7 +530,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261224-0750';
+  var APP_VER = '20261224-0810';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -586,7 +586,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       if (h1) { h1.id = c.id; h1.innerHTML = '<span class="ch-label">' + c.label + '</span><br>' + c.title; }
       var sub = '';
       $$('h2', sec).forEach(function (h, j) { h.id = c.id + '-' + (j + 1); sub += '<li><a href="#' + h.id + '">' + h.textContent + '</a></li>'; });
-      sec.insertAdjacentHTML('beforeend', '<div class="done"><svg viewBox="0 0 84 60" aria-hidden="true"><path class="pt p2" d="M42 56 C20 50 10 34 14 22 C28 26 38 40 42 56 Z" fill="#e8a8b8"/><path class="pt p2" d="M42 56 C64 50 74 34 70 22 C56 26 46 40 42 56 Z" fill="#e8a8b8"/><path class="pt p3" d="M42 56 C30 42 32 18 42 4 C52 18 54 42 42 56 Z" fill="#f6c6d2"/><path class="pt" d="M8 56 Q42 46 76 56" stroke="#9cd68c" stroke-width="3" fill="none"/></svg><span>這一章讀完了</span></div>' + deepBox(c.id) + topicBox(c.id) + readingBox(c.id) + shareBox(c) + printBox(c.id) + feedbackBox(c.label + (c.short && c.short !== c.label ? ' ' + c.short : '')) + chapnav(i));
+      sec.insertAdjacentHTML('beforeend', '<div class="done"><svg viewBox="0 0 84 60" aria-hidden="true"><path class="pt" d="M42 54 C34 47 20 45 6 48 V20 C20 17 34 19 42 26 Z" fill="#f4e3c8"/><path class="pt" d="M42 54 C50 47 64 45 78 48 V20 C64 17 50 19 42 26 Z" fill="#fff3dd"/><path class="pt p2" d="M13 28 C21 27 29 28 35 32 M13 36 C21 35 29 36 35 40 M71 28 C63 27 55 28 49 32 M71 36 C63 35 55 36 49 40" stroke="#c98a55" stroke-width="2" stroke-linecap="round" fill="none"/><path class="pt p3" d="M42 2 L44.6 8.4 L51 11 L44.6 13.6 L42 20 L39.4 13.6 L33 11 L39.4 8.4 Z" fill="#ff9f5c"/><path class="pt" d="M4 52 C20 49 34 51 42 58 C50 51 64 49 80 52" stroke="#ff9f5c" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span>這一章讀完了</span></div>' + deepBox(c.id) + topicBox(c.id) + readingBox(c.id) + shareBox(c) + printBox(c.id) + feedbackBox(c.label + (c.short && c.short !== c.label ? ' ' + c.short : '')) + chapnav(i));
       main.appendChild(sec);
       if (c.part && (i === 0 || chapters[i - 1].part !== c.part)) {
         tocHtml += '<li class="toc-part">' + c.part + '</li>';
@@ -601,7 +601,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       '<div class="cover-act"><a class="btn pri" href="#m1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = { '成功學': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。', '依附與愛': '人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，十個依附理論的故事。' };
+    var DESC = { '成功學': '從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。', '心靈自由': '為什麼有了錢、有了時間，心還是不自由？十個故事，十個簡單的道理。', '依附與愛': '人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，十個依附理論的故事。', '大象與本能': '我們心裡有一頭大象，牠還活在幾萬年前。十個故事，看看本能怎麼替我們做決定，這也是「無明」的來源之一。', '創傷與身體': '心靈的傷，身體會記住。十個故事，慢慢看懂身體在說什麼。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。' };
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
@@ -1149,7 +1149,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       $('#resume').innerHTML = lc ? '<a class="btn" href="#' + lc.id + '">繼續閱讀：' + lc.label + '</a>' : '';
     }
   }
-  // ---------- 小標題金線、讀完蓮花 ----------
+  // ---------- 小標題金線、讀完圖案 ----------
   var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { rootMargin: '0px 0px -12% 0px' }) : null;
@@ -1296,11 +1296,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     quote: function (b) { return '<blockquote class="g-quote">' + esc(b.text) + '</blockquote>'; },
     next: function (b) { return '<a class="g-next" href="' + esc(b.href) + '">' + esc(b.text) + '<span aria-hidden="true">→</span></a>'; },
     lotus: function (b) {
-      return '<div class="g-lotus"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="rgba(255,159,92,.22)" stroke="#ff9f5c" stroke-width="2">' +
-        '<path d="M100 95 C70 75 40 70 20 62 C30 85 65 98 100 95Z"/><path d="M100 95 C130 75 160 70 180 62 C170 85 135 98 100 95Z"/>' +
-        '<path d="M100 95 C78 70 70 45 72 30 C92 42 104 70 100 95Z"/><path d="M100 95 C122 70 130 45 128 30 C108 42 96 70 100 95Z"/>' +
-        '<path d="M100 95 C88 65 88 30 100 8 C112 30 112 65 100 95Z"/></g><circle cx="100" cy="62" r="5" fill="#fff"/>' +
-        '<path d="M40 108 Q100 118 160 108" stroke="#ff9f5c" stroke-width="2" fill="none"/></svg>' +
+      return '<div class="g-lotus"><svg viewBox="0 0 84 60" aria-hidden="true"><g fill="rgba(255,159,92,.22)" stroke="#ff9f5c" stroke-width="1.6" stroke-linejoin="round"><path d="M42 54 C34 47 20 45 6 48 V20 C20 17 34 19 42 26 Z"/><path d="M42 54 C50 47 64 45 78 48 V20 C64 17 50 19 42 26 Z"/><path d="M42 2 L44.6 8.4 L51 11 L44.6 13.6 L42 20 L39.4 13.6 L33 11 L39.4 8.4 Z"/></g></svg>' +
         '<b>' + esc(b.h) + '</b><span>' + esc(b.d) + '</span></div>';
     }
   };

@@ -255,6 +255,166 @@
    "file": "content/a10.html",
    "part": "依附與愛",
    "short": "後來才有的安全感"
+  },
+  {
+   "id": "e1",
+   "label": "故事二十一",
+   "title": "騎象人與大象：你以為韁繩在你手上",
+   "file": "content/e1.html",
+   "part": "大象與本能",
+   "short": "騎象人與大象"
+  },
+  {
+   "id": "e2",
+   "label": "故事二十二",
+   "title": "假的鳥蛋：越假，越想要",
+   "file": "content/e2.html",
+   "part": "大象與本能",
+   "short": "假的鳥蛋"
+  },
+  {
+   "id": "e3",
+   "label": "故事二十三",
+   "title": "沙漠裡的皮馬族：會存糧的身體",
+   "file": "content/e3.html",
+   "part": "大象與本能",
+   "short": "沙漠裡的皮馬族"
+  },
+  {
+   "id": "e4",
+   "label": "故事二十四",
+   "title": "不會害怕的女人：害怕是用來做什麼的",
+   "file": "content/e4.html",
+   "part": "大象與本能",
+   "short": "不會害怕的女人"
+  },
+  {
+   "id": "e5",
+   "label": "故事二十五",
+   "title": "狒狒的十年和平：壞脾氣是天生的嗎",
+   "file": "content/e5.html",
+   "part": "大象與本能",
+   "short": "狒狒的十年和平"
+  },
+  {
+   "id": "e6",
+   "label": "故事二十六",
+   "title": "沒有感覺的艾略特：最理性的人",
+   "file": "content/e6.html",
+   "part": "大象與本能",
+   "short": "沒有感覺的艾略特"
+  },
+  {
+   "id": "e7",
+   "label": "故事二十七",
+   "title": "吊橋上的心跳：你以為那是愛",
+   "file": "content/e7.html",
+   "part": "大象與本能",
+   "short": "吊橋上的心跳"
+  },
+  {
+   "id": "e8",
+   "label": "故事二十八",
+   "title": "一顆棉花糖：孩子怎麼跟大象相處",
+   "file": "content/e8.html",
+   "part": "大象與本能",
+   "short": "一顆棉花糖"
+  },
+  {
+   "id": "e9",
+   "label": "故事二十九",
+   "title": "克利派與康丁斯基派：人有多容易分成兩邊",
+   "file": "content/e9.html",
+   "part": "大象與本能",
+   "short": "克利派與康丁斯基派"
+  },
+  {
+   "id": "e10",
+   "label": "故事三十",
+   "title": "鮭魚回家：這是誰的願望",
+   "file": "content/e10.html",
+   "part": "大象與本能",
+   "short": "鮭魚回家"
+  },
+  {
+   "id": "t1",
+   "label": "故事三十一",
+   "title": "圖書館裡找不到的書：被忘記的傷",
+   "file": "content/t1.html",
+   "part": "創傷與身體",
+   "short": "圖書館裡找不到的書"
+  },
+  {
+   "id": "t2",
+   "label": "故事三十二",
+   "title": "藏在手心裡的針：身體記得，你不記得",
+   "file": "content/t2.html",
+   "part": "創傷與身體",
+   "short": "藏在手心裡的針"
+  },
+  {
+   "id": "t3",
+   "label": "故事三十三",
+   "title": "伊蓮的空床：停在那一夜的人",
+   "file": "content/t3.html",
+   "part": "創傷與身體",
+   "short": "伊蓮的空床"
+  },
+  {
+   "id": "t4",
+   "label": "故事三十四",
+   "title": "門縫裡的水：巴夫洛夫的狗與洪水",
+   "file": "content/t4.html",
+   "part": "創傷與身體",
+   "short": "門縫裡的水"
+  },
+  {
+   "id": "t5",
+   "label": "故事三十五",
+   "title": "被埋起來的校車：自己挖出來的男孩",
+   "file": "content/t5.html",
+   "part": "創傷與身體",
+   "short": "被埋起來的校車"
+  },
+  {
+   "id": "t6",
+   "label": "故事三十六",
+   "title": "減肥門診的祕密：體重是一道牆",
+   "file": "content/t6.html",
+   "part": "創傷與身體",
+   "short": "減肥門診的祕密"
+  },
+  {
+   "id": "t7",
+   "label": "故事三十七",
+   "title": "會舔孩子的老鼠媽媽：愛會寫進身體裡",
+   "file": "content/t7.html",
+   "part": "創傷與身體",
+   "short": "會舔孩子的老鼠媽媽"
+  },
+  {
+   "id": "t8",
+   "label": "故事三十八",
+   "title": "公園裡的散步：眼睛動了，心也動了",
+   "file": "content/t8.html",
+   "part": "創傷與身體",
+   "short": "公園裡的散步"
+  },
+  {
+   "id": "t9",
+   "label": "故事三十九",
+   "title": "寫下來的人：十五分鐘的祕密",
+   "file": "content/t9.html",
+   "part": "創傷與身體",
+   "short": "寫下來的人"
+  },
+  {
+   "id": "t10",
+   "label": "故事四十",
+   "title": "考艾島的孩子：打不倒的三分之一",
+   "file": "content/t10.html",
+   "part": "創傷與身體",
+   "short": "考艾島的孩子"
   }
  ]
 }
