@@ -530,7 +530,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261224-1100';
+  var APP_VER = '20261224-2000';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -596,12 +596,12 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     });
     var home = document.createElement('section');
     home.className = 'chapter home'; home.setAttribute('data-ch', 'home'); home.hidden = true;
-    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">財富自由・時間自由・心靈自由</span></h1><p class="cover-sub">一個故事，一個簡單的道理</p>' +
-      '<div class="core"><p class="core-h">先聽一個完整的故事，再帶走一個簡單的道理。</p><p>從成功學、心理學、腦神經科學到博弈論，收集讓人想一想的故事，慢慢找到屬於自己的<a href="#m1">自由</a>。</p></div>' +
-      '<div class="cover-act"><a class="btn pri" href="#m1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
+    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">財富・時間・關係・心靈自由</span></h1><p class="cover-sub">一個故事，一個簡單的道理</p>' +
+      '<div class="core"><p class="core-h">先聽一個完整的故事，再帶走一個簡單的道理。</p><p>從財富、時間、關係到心靈，收集讓人想一想的故事，慢慢找到屬於自己的<a href="#w1">自由</a>。</p></div>' +
+      '<div class="cover-act"><a class="btn pri" href="#w1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = {"成功學": "從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。", "心靈自由": "為什麼有了錢、有了時間，心還是不自由？", "依附與愛": "人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，看懂心裡那條看不見的線。", "親密關係": "從月亮很圓，到看見彼此原來的樣子。兩個人在一起，到底發生了什麼事？", "大象與本能": "我們心裡有一頭大象，牠還活在幾萬年前。看看本能怎麼替我們做決定，這也是「無明」的來源之一。", "腦神經科學": "你看見的、記得的、相信的，都是大腦做出來的。走進腦袋裡，看看「我」是怎麼來的。", "創傷與身體": "心靈的傷，身體會記住。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。", "博弈論": "一群自私的人，怎麼樣才能好好合作？關於信任、吵架和長久關係的故事。"};
+    var DESC = {"成功學": "從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。", "財富自由": "錢要怎麼樣才會替你工作，讓你睡覺的時候也在前進？關於財富、槓桿、複利和知足的故事。", "時間自由": "省下來的時間到哪裡去了？怎麼樣把自己的一天要回來？", "關係自由": "不活在別人的期待裡，也不把別人推開。用阿德勒的眼睛，看人跟人之間的煩惱，再加上一點納瓦爾。", "心靈自由": "為什麼有了錢、有了時間，心還是不自由？", "依附與愛": "人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，看懂心裡那條看不見的線。", "親密關係": "從月亮很圓，到看見彼此原來的樣子。兩個人在一起，到底發生了什麼事？", "大象與本能": "我們心裡有一頭大象，牠還活在幾萬年前。看看本能怎麼替我們做決定，這也是「無明」的來源之一。", "腦神經科學": "你看見的、記得的、相信的，都是大腦做出來的。走進腦袋裡，看看「我」是怎麼來的。", "創傷與身體": "心靈的傷，身體會記住。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。", "博弈論": "一群自私的人，怎麼樣才能好好合作？關於信任、吵架和長久關係的故事。"};
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {

@@ -97,6 +97,486 @@
    "short": "結語"
   },
   {
+   "id": "w1",
+   "label": "故事一",
+   "title": "清潔工的八百萬：他的大衣用別針扣著",
+   "file": "content/w1.html",
+   "part": "財富自由",
+   "short": "清潔工的八百萬"
+  },
+  {
+   "id": "w2",
+   "label": "故事二",
+   "title": "棋盤上的麥子：前面都看不出來",
+   "file": "content/w2.html",
+   "part": "財富自由",
+   "short": "棋盤上的麥子"
+  },
+  {
+   "id": "w3",
+   "label": "故事三",
+   "title": "一朵花換一棟房子：鬱金香的那個冬天",
+   "file": "content/w3.html",
+   "part": "財富自由",
+   "short": "一朵花換一棟房子"
+  },
+  {
+   "id": "w4",
+   "label": "故事四",
+   "title": "賣鏟子的人：誰在淘金熱裡發了財",
+   "file": "content/w4.html",
+   "part": "財富自由",
+   "short": "賣鏟子的人"
+  },
+  {
+   "id": "w5",
+   "label": "故事五",
+   "title": "大雪球：九十幾歲才滾出來的錢",
+   "file": "content/w5.html",
+   "part": "財富自由",
+   "short": "大雪球"
+  },
+  {
+   "id": "w6",
+   "label": "故事六",
+   "title": "第三個合夥人：一樣聰明，只是比較急",
+   "file": "content/w6.html",
+   "part": "財富自由",
+   "short": "第三個合夥人"
+  },
+  {
+   "id": "w7",
+   "label": "故事七",
+   "title": "諾貝爾獎得主破產了：算得太準的公司",
+   "file": "content/w7.html",
+   "part": "財富自由",
+   "short": "諾貝爾獎得主破產了"
+  },
+  {
+   "id": "w8",
+   "label": "故事八",
+   "title": "將軍的最後一本書：他死後才發財",
+   "file": "content/w8.html",
+   "part": "財富自由",
+   "short": "將軍的最後一本書"
+  },
+  {
+   "id": "w9",
+   "label": "故事九",
+   "title": "被搶走的兔子：合約最後面的小字",
+   "file": "content/w9.html",
+   "part": "財富自由",
+   "short": "被搶走的兔子"
+  },
+  {
+   "id": "w10",
+   "label": "故事十",
+   "title": "賣漢堡的房東：他到底是做什麼生意的",
+   "file": "content/w10.html",
+   "part": "財富自由",
+   "short": "賣漢堡的房東"
+  },
+  {
+   "id": "w11",
+   "label": "故事十一",
+   "title": "三十九滴焊錫：小到沒有人會看的地方",
+   "file": "content/w11.html",
+   "part": "財富自由",
+   "short": "三十九滴焊錫"
+  },
+  {
+   "id": "w12",
+   "label": "故事十二",
+   "title": "一條粉筆線：一塊錢和九千九百九十九塊",
+   "file": "content/w12.html",
+   "part": "財富自由",
+   "short": "一條粉筆線"
+  },
+  {
+   "id": "w13",
+   "label": "故事十三",
+   "title": "印書的人：一個晚上抄一百八十本",
+   "file": "content/w13.html",
+   "part": "財富自由",
+   "short": "印書的人"
+  },
+  {
+   "id": "w14",
+   "label": "故事十四",
+   "title": "二十七塊美金：四十二個人的自由",
+   "file": "content/w14.html",
+   "part": "財富自由",
+   "short": "二十七塊美金"
+  },
+  {
+   "id": "w15",
+   "label": "故事十五",
+   "title": "先付給自己：巴比倫最有錢的人",
+   "file": "content/w15.html",
+   "part": "財富自由",
+   "short": "先付給自己"
+  },
+  {
+   "id": "w16",
+   "label": "故事十六",
+   "title": "哲學家的榨油機：他只是想證明一件事",
+   "file": "content/w16.html",
+   "part": "財富自由",
+   "short": "哲學家的榨油機"
+  },
+  {
+   "id": "w17",
+   "label": "故事十七",
+   "title": "下雨天提早回家的司機：好日子應該多做一點",
+   "file": "content/w17.html",
+   "part": "財富自由",
+   "short": "下雨天提早回家的司機"
+  },
+  {
+   "id": "w18",
+   "label": "故事十八",
+   "title": "一百二十個姓范德比的人：錢是怎麼不見的",
+   "file": "content/w18.html",
+   "part": "財富自由",
+   "short": "一百二十個姓范德比的人"
+  },
+  {
+   "id": "w19",
+   "label": "故事十九",
+   "title": "十年的賭注：什麼都不做，贏了所有高手",
+   "file": "content/w19.html",
+   "part": "財富自由",
+   "short": "十年的賭注"
+  },
+  {
+   "id": "w20",
+   "label": "故事二十",
+   "title": "把錢花光的億萬富翁：他戴一支塑膠錶",
+   "file": "content/w20.html",
+   "part": "財富自由",
+   "short": "把錢花光的億萬富翁"
+  },
+  {
+   "id": "h1",
+   "label": "故事一",
+   "title": "凱因斯的預言：你現在應該一週只上十五小時的班",
+   "file": "content/h1.html",
+   "part": "時間自由",
+   "short": "凱因斯的預言"
+  },
+  {
+   "id": "h2",
+   "label": "故事二",
+   "title": "一個星期工作兩天的人：沙漠裡的早晨",
+   "file": "content/h2.html",
+   "part": "時間自由",
+   "short": "一個星期工作兩天的人"
+  },
+  {
+   "id": "h3",
+   "label": "故事三",
+   "title": "敲窗戶的人：時間是什麼時候變成老闆的",
+   "file": "content/h3.html",
+   "part": "時間自由",
+   "short": "敲窗戶的人"
+  },
+  {
+   "id": "h4",
+   "label": "故事四",
+   "title": "要去演講的好人：他正要去講怎麼幫助人",
+   "file": "content/h4.html",
+   "part": "時間自由",
+   "short": "要去演講的好人"
+  },
+  {
+   "id": "h5",
+   "label": "故事五",
+   "title": "忙了一整天的老太太：事情會自己長大",
+   "file": "content/h5.html",
+   "part": "時間自由",
+   "short": "忙了一整天的老太太"
+  },
+  {
+   "id": "h6",
+   "label": "故事六",
+   "title": "達爾文的沙子路：一天只工作四小時",
+   "file": "content/h6.html",
+   "part": "時間自由",
+   "short": "達爾文的沙子路"
+  },
+  {
+   "id": "h7",
+   "label": "故事七",
+   "title": "三等技術員：下班以後想宇宙的人",
+   "file": "content/h7.html",
+   "part": "時間自由",
+   "short": "三等技術員"
+  },
+  {
+   "id": "h8",
+   "label": "故事八",
+   "title": "一顆番茄的時間：二十五分鐘就好",
+   "file": "content/h8.html",
+   "part": "時間自由",
+   "short": "一顆番茄的時間"
+  },
+  {
+   "id": "h9",
+   "label": "故事九",
+   "title": "洗衣機裡的圖書館：奶奶坐在椅子上看它轉",
+   "file": "content/h9.html",
+   "part": "時間自由",
+   "short": "洗衣機裡的圖書館"
+  },
+  {
+   "id": "h10",
+   "label": "故事十",
+   "title": "最後的五個後悔：她坐在床邊聽到的話",
+   "file": "content/h10.html",
+   "part": "時間自由",
+   "short": "最後的五個後悔"
+  },
+  {
+   "id": "h11",
+   "label": "故事十一",
+   "title": "有兩個中午的那一天：時間是誰決定的",
+   "file": "content/h11.html",
+   "part": "時間自由",
+   "short": "有兩個中午的那一天"
+  },
+  {
+   "id": "h12",
+   "label": "故事十二",
+   "title": "洞穴裡的兩個月：沒有時鐘的日子變短了",
+   "file": "content/h12.html",
+   "part": "時間自由",
+   "short": "洞穴裡的兩個月"
+  },
+  {
+   "id": "h13",
+   "label": "故事十三",
+   "title": "從三十公尺掉下來：害怕的時候時間變慢了嗎",
+   "file": "content/h13.html",
+   "part": "時間自由",
+   "short": "從三十公尺掉下來"
+  },
+  {
+   "id": "h14",
+   "label": "故事十四",
+   "title": "四天的薪水：少上一天班的公司",
+   "file": "content/h14.html",
+   "part": "時間自由",
+   "short": "四天的薪水"
+  },
+  {
+   "id": "h15",
+   "label": "故事十五",
+   "title": "五點半的咖啡：郵局職員寫了四十七本小說",
+   "file": "content/h15.html",
+   "part": "時間自由",
+   "short": "五點半的咖啡"
+  },
+  {
+   "id": "h16",
+   "label": "故事十六",
+   "title": "二十三分鐘：你以為你只是看了一下",
+   "file": "content/h16.html",
+   "part": "時間自由",
+   "short": "二十三分鐘"
+  },
+  {
+   "id": "h17",
+   "label": "故事十七",
+   "title": "郵差的皇宮：一天一顆石頭",
+   "file": "content/h17.html",
+   "part": "時間自由",
+   "short": "郵差的皇宮"
+  },
+  {
+   "id": "h18",
+   "label": "故事十八",
+   "title": "塞內卡的信：其實我們的命不短",
+   "file": "content/h18.html",
+   "part": "時間自由",
+   "short": "塞內卡的信"
+  },
+  {
+   "id": "h19",
+   "label": "故事十九",
+   "title": "四十塊錢的兩個週末：買東西還是買時間",
+   "file": "content/h19.html",
+   "part": "時間自由",
+   "short": "四十塊錢的兩個週末"
+  },
+  {
+   "id": "h20",
+   "label": "故事二十",
+   "title": "國王的三個問題：什麼時候最重要",
+   "file": "content/h20.html",
+   "part": "時間自由",
+   "short": "國王的三個問題"
+  },
+  {
+   "id": "k1",
+   "label": "故事一",
+   "title": "沒救了的孩子：他聽見醫生在走廊說的話",
+   "file": "content/k1.html",
+   "part": "關係自由",
+   "short": "沒救了的孩子"
+  },
+  {
+   "id": "k2",
+   "label": "故事二",
+   "title": "被推下王座的孩子：為什麼老大特別累",
+   "file": "content/k2.html",
+   "part": "關係自由",
+   "short": "被推下王座的孩子"
+  },
+  {
+   "id": "k3",
+   "label": "故事三",
+   "title": "離開的那個晚上：九個人站了起來",
+   "file": "content/k3.html",
+   "part": "關係自由",
+   "short": "離開的那個晚上"
+  },
+  {
+   "id": "k4",
+   "label": "故事四",
+   "title": "一個問題：如果明天早上你的病好了",
+   "file": "content/k4.html",
+   "part": "關係自由",
+   "short": "一個問題"
+  },
+  {
+   "id": "k5",
+   "label": "故事五",
+   "title": "抬著驢子的父子：聽了每一個人的話",
+   "file": "content/k5.html",
+   "part": "關係自由",
+   "short": "抬著驢子的父子"
+  },
+  {
+   "id": "k6",
+   "label": "故事六",
+   "title": "鬧鐘是誰的功課：媽媽決定不叫他起床",
+   "file": "content/k6.html",
+   "part": "關係自由",
+   "short": "鬧鐘是誰的功課"
+  },
+  {
+   "id": "k7",
+   "label": "故事七",
+   "title": "你好聰明：一句稱讚讓孩子不敢再試",
+   "file": "content/k7.html",
+   "part": "關係自由",
+   "short": "你好聰明"
+  },
+  {
+   "id": "k8",
+   "label": "故事八",
+   "title": "去亞伯林的車：四個人都不想去",
+   "file": "content/k8.html",
+   "part": "關係自由",
+   "short": "去亞伯林的車"
+  },
+  {
+   "id": "k9",
+   "label": "故事九",
+   "title": "落選者的畫展：大家花錢進來笑他們",
+   "file": "content/k9.html",
+   "part": "關係自由",
+   "short": "落選者的畫展"
+  },
+  {
+   "id": "k10",
+   "label": "故事十",
+   "title": "妳管別人怎麼想：一枝鉛筆的故事",
+   "file": "content/k10.html",
+   "part": "關係自由",
+   "short": "妳管別人怎麼想"
+  },
+  {
+   "id": "k11",
+   "label": "故事十一",
+   "title": "沒有寄出去的信：林肯的抽屜",
+   "file": "content/k11.html",
+   "part": "關係自由",
+   "short": "沒有寄出去的信"
+  },
+  {
+   "id": "k12",
+   "label": "故事十二",
+   "title": "借一本書：讓敵人喜歡你的怪方法",
+   "file": "content/k12.html",
+   "part": "關係自由",
+   "short": "借一本書"
+  },
+  {
+   "id": "k13",
+   "label": "故事十三",
+   "title": "煩惱交換大會：每個人都把自己的帶回家",
+   "file": "content/k13.html",
+   "part": "關係自由",
+   "short": "煩惱交換大會"
+  },
+  {
+   "id": "k14",
+   "label": "故事十四",
+   "title": "泥巴裡的烏龜：莊子不要的工作",
+   "file": "content/k14.html",
+   "part": "關係自由",
+   "short": "泥巴裡的烏龜"
+  },
+  {
+   "id": "k15",
+   "label": "故事十五",
+   "title": "絕交信：罵完他，把兒子託給他",
+   "file": "content/k15.html",
+   "part": "關係自由",
+   "short": "絕交信"
+  },
+  {
+   "id": "k16",
+   "label": "故事十六",
+   "title": "電車旁的老太太：終於有一個好人",
+   "file": "content/k16.html",
+   "part": "關係自由",
+   "short": "電車旁的老太太"
+  },
+  {
+   "id": "k17",
+   "label": "故事十七",
+   "title": "十四天的藥方：每天想一件讓人高興的事",
+   "file": "content/k17.html",
+   "part": "關係自由",
+   "short": "十四天的藥方"
+  },
+  {
+   "id": "k18",
+   "label": "故事十八",
+   "title": "監獄門口的曼德拉：把恨留在裡面",
+   "file": "content/k18.html",
+   "part": "關係自由",
+   "short": "監獄門口的曼德拉"
+  },
+  {
+   "id": "k19",
+   "label": "故事十九",
+   "title": "老鼠樂園：不是藥太厲害，是籠子太空",
+   "file": "content/k19.html",
+   "part": "關係自由",
+   "short": "老鼠樂園"
+  },
+  {
+   "id": "k20",
+   "label": "故事二十",
+   "title": "八十年的答案：什麼樣的人過得最好",
+   "file": "content/k20.html",
+   "part": "關係自由",
+   "short": "八十年的答案"
+  },
+  {
    "id": "m1",
    "label": "故事一",
    "title": "停不下來的老鼠：想要，不等於喜歡",
