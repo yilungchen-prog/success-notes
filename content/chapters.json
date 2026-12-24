@@ -97,6 +97,166 @@
    "short": "結語"
   },
   {
+   "id": "v1",
+   "label": "故事一",
+   "title": "後院的小木屋：四十七歲破產的人做出了泡麵",
+   "file": "content/v1.html",
+   "part": "逆襲人生",
+   "short": "後院的小木屋"
+  },
+  {
+   "id": "v2",
+   "label": "故事二",
+   "title": "新開的高速公路：六十五歲重新出發的炸雞",
+   "file": "content/v2.html",
+   "part": "逆襲人生",
+   "short": "新開的高速公路"
+  },
+  {
+   "id": "v3",
+   "label": "故事三",
+   "title": "五十個只有三個合格：本田的機車夢",
+   "file": "content/v3.html",
+   "part": "逆襲人生",
+   "short": "五十個只有三個合格"
+  },
+  {
+   "id": "v4",
+   "label": "故事四",
+   "title": "第五千一百二十七次：倉庫裡的吸塵器",
+   "file": "content/v4.html",
+   "part": "逆襲人生",
+   "short": "第五千一百二十七次"
+  },
+  {
+   "id": "v5",
+   "label": "故事五",
+   "title": "差一塊錢的工作：兩次落榜的張忠謀",
+   "file": "content/v5.html",
+   "part": "逆襲人生",
+   "short": "差一塊錢的工作"
+  },
+  {
+   "id": "v6",
+   "label": "故事六",
+   "title": "泰迪熊裡的錢：被降職四次的諾貝爾獎",
+   "file": "content/v6.html",
+   "part": "逆襲人生",
+   "short": "泰迪熊裡的錢"
+  },
+  {
+   "id": "v7",
+   "label": "故事七",
+   "title": "拿掉鐵架的女孩：醫生說她不會走路",
+   "file": "content/v7.html",
+   "part": "逆襲人生",
+   "short": "拿掉鐵架的女孩"
+  },
+  {
+   "id": "v8",
+   "label": "故事八",
+   "title": "隊友家的沙發：明天可能就會被裁掉",
+   "file": "content/v8.html",
+   "part": "逆襲人生",
+   "short": "隊友家的沙發"
+  },
+  {
+   "id": "v9",
+   "label": "故事九",
+   "title": "他把狗賣掉了：不肯賣的劇本",
+   "file": "content/v9.html",
+   "part": "逆襲人生",
+   "short": "他把狗賣掉了"
+  },
+  {
+   "id": "v10",
+   "label": "故事十",
+   "title": "等媽媽下班的爸爸：李安煮了六年的飯",
+   "file": "content/v10.html",
+   "part": "逆襲人生",
+   "short": "等媽媽下班的爸爸"
+  },
+  {
+   "id": "v11",
+   "label": "故事十一",
+   "title": "被退了十二次的書：咖啡館裡的單親媽媽",
+   "file": "content/v11.html",
+   "part": "逆襲人生",
+   "short": "被退了十二次的書"
+  },
+  {
+   "id": "v12",
+   "label": "故事十二",
+   "title": "五歲的第一場表演：媽媽的聲音沒有了",
+   "file": "content/v12.html",
+   "part": "逆襲人生",
+   "short": "五歲的第一場表演"
+  },
+  {
+   "id": "v13",
+   "label": "故事十三",
+   "title": "藥店櫥窗裡的畫：七十幾歲才開始的畫家",
+   "file": "content/v13.html",
+   "part": "逆襲人生",
+   "short": "藥店櫥窗裡的畫"
+  },
+  {
+   "id": "v14",
+   "label": "故事十四",
+   "title": "麵包店的學徒：不會寫字的世界冠軍",
+   "file": "content/v14.html",
+   "part": "逆襲人生",
+   "short": "麵包店的學徒"
+  },
+  {
+   "id": "v15",
+   "label": "故事十五",
+   "title": "鴨子池塘：鞋匠兒子十四歲離家",
+   "file": "content/v15.html",
+   "part": "逆襲人生",
+   "short": "鴨子池塘"
+  },
+  {
+   "id": "v16",
+   "label": "故事十六",
+   "title": "裝訂書的學徒：把筆記寄給大師",
+   "file": "content/v16.html",
+   "part": "逆襲人生",
+   "short": "裝訂書的學徒"
+  },
+  {
+   "id": "v17",
+   "label": "故事十七",
+   "title": "一封很奇怪的信：印度小職員的一百多個公式",
+   "file": "content/v17.html",
+   "part": "逆襲人生",
+   "short": "一封很奇怪的信"
+  },
+  {
+   "id": "v18",
+   "label": "故事十八",
+   "title": "用麵包換字母：偷偷學認字的奴隸",
+   "file": "content/v18.html",
+   "part": "逆襲人生",
+   "short": "用麵包換字母"
+  },
+  {
+   "id": "v19",
+   "label": "故事十九",
+   "title": "從褲子底下爬過去：韓信的那一天",
+   "file": "content/v19.html",
+   "part": "逆襲人生",
+   "short": "從褲子底下爬過去"
+  },
+  {
+   "id": "v20",
+   "label": "故事二十",
+   "title": "切成四塊的冷粥：范仲淹的早餐",
+   "file": "content/v20.html",
+   "part": "逆襲人生",
+   "short": "切成四塊的冷粥"
+  },
+  {
    "id": "w1",
    "label": "故事一",
    "title": "清潔工的八百萬：他的大衣用別針扣著",
