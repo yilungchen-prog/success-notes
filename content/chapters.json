@@ -257,6 +257,646 @@
    "short": "切成四塊的冷粥"
   },
   {
+   "id": "o1",
+   "label": "故事一",
+   "title": "老乾媽的真名：一碗涼粉救出來的辣椒醬",
+   "file": "content/o1.html",
+   "part": "逆襲・溫暖的手",
+   "short": "老乾媽的真名"
+  },
+  {
+   "id": "o2",
+   "label": "故事二",
+   "title": "穿馬鈴薯袋的女孩：歐普拉說出來的秘密",
+   "file": "content/o2.html",
+   "part": "逆襲・溫暖的手",
+   "short": "穿馬鈴薯袋的女孩"
+  },
+  {
+   "id": "o3",
+   "label": "故事三",
+   "title": "五千塊的保證金：陳樹菊的菜攤",
+   "file": "content/o3.html",
+   "part": "逆襲・溫暖的手",
+   "short": "五千塊的保證金"
+  },
+  {
+   "id": "o4",
+   "label": "故事四",
+   "title": "請你投資一家快倒的公司：黃仁勳的五百萬",
+   "file": "content/o4.html",
+   "part": "逆襲・溫暖的手",
+   "short": "請你投資一家快倒的公司"
+  },
+  {
+   "id": "o5",
+   "label": "故事五",
+   "title": "救濟院的女孩：在海倫凱勒之前",
+   "file": "content/o5.html",
+   "part": "逆襲・溫暖的手",
+   "short": "救濟院的女孩"
+  },
+  {
+   "id": "o6",
+   "label": "故事六",
+   "title": "地鐵站的廁所：抱著兒子的業務員",
+   "file": "content/o6.html",
+   "part": "逆襲・溫暖的手",
+   "short": "地鐵站的廁所"
+  },
+  {
+   "id": "o7",
+   "label": "故事七",
+   "title": "爸爸不認識字：桃莉芭頓送出去的書",
+   "file": "content/o7.html",
+   "part": "逆襲・溫暖的手",
+   "short": "爸爸不認識字"
+  },
+  {
+   "id": "o8",
+   "label": "故事八",
+   "title": "兄弟共穿一雙鞋：希臘街頭的賣貨郎",
+   "file": "content/o8.html",
+   "part": "逆襲・溫暖的手",
+   "short": "兄弟共穿一雙鞋"
+  },
+  {
+   "id": "o9",
+   "label": "故事九",
+   "title": "從垃圾桶找晚餐：考進哈佛的女孩",
+   "file": "content/o9.html",
+   "part": "逆襲・溫暖的手",
+   "short": "從垃圾桶找晚餐"
+  },
+  {
+   "id": "o10",
+   "label": "故事十",
+   "title": "牛走過的通道：不愛說話的天寶",
+   "file": "content/o10.html",
+   "part": "逆襲・溫暖的手",
+   "short": "牛走過的通道"
+  },
+  {
+   "id": "o11",
+   "label": "故事十一",
+   "title": "拿著拖把的老師：十四個被懷疑作弊的學生",
+   "file": "content/o11.html",
+   "part": "逆襲・溫暖的手",
+   "short": "拿著拖把的老師"
+  },
+  {
+   "id": "o12",
+   "label": "故事十二",
+   "title": "一隻腳站著：王貞治和流星雨的晚上",
+   "file": "content/o12.html",
+   "part": "逆襲・溫暖的手",
+   "short": "一隻腳站著"
+  },
+  {
+   "id": "o13",
+   "label": "故事十三",
+   "title": "圖書館裡的風車：沒有飯吃的馬拉威少年",
+   "file": "content/o13.html",
+   "part": "逆襲・溫暖的手",
+   "short": "圖書館裡的風車"
+  },
+  {
+   "id": "o14",
+   "label": "故事十四",
+   "title": "社會局門口的簽名：WhatsApp 的兩個窮朋友",
+   "file": "content/o14.html",
+   "part": "逆襲・溫暖的手",
+   "short": "社會局門口的簽名"
+  },
+  {
+   "id": "o15",
+   "label": "故事十五",
+   "title": "笑聲停住的那一秒：蘇珊大嬸",
+   "file": "content/o15.html",
+   "part": "逆襲・溫暖的手",
+   "short": "笑聲停住的那一秒"
+  },
+  {
+   "id": "o16",
+   "label": "故事十六",
+   "title": "推著兒子跑完全程：霍伊特爸爸",
+   "file": "content/o16.html",
+   "part": "逆襲・溫暖的手",
+   "short": "推著兒子跑完全程"
+  },
+  {
+   "id": "o17",
+   "label": "故事十七",
+   "title": "爸爸衝進跑道：最後一名的掌聲",
+   "file": "content/o17.html",
+   "part": "逆襲・溫暖的手",
+   "short": "爸爸衝進跑道"
+  },
+  {
+   "id": "o18",
+   "label": "故事十八",
+   "title": "五年不說話的女孩：花老太太的檸檬水",
+   "file": "content/o18.html",
+   "part": "逆襲・溫暖的手",
+   "short": "五年不說話的女孩"
+  },
+  {
+   "id": "o19",
+   "label": "故事十九",
+   "title": "跳進沙坑的朋友：歐文斯和金頭髮的對手",
+   "file": "content/o19.html",
+   "part": "逆襲・溫暖的手",
+   "short": "跳進沙坑的朋友"
+  },
+  {
+   "id": "o20",
+   "label": "故事二十",
+   "title": "躺在沙發上的爸爸：星巴克的由來",
+   "file": "content/o20.html",
+   "part": "逆襲・溫暖的手",
+   "short": "躺在沙發上的爸爸"
+  },
+  {
+   "id": "p1",
+   "label": "故事一",
+   "title": "沒有手的擁抱：力克胡哲",
+   "file": "content/p1.html",
+   "part": "逆襲・身體",
+   "short": "沒有手的擁抱"
+  },
+  {
+   "id": "p2",
+   "label": "故事二",
+   "title": "只剩兩年：霍金眨眼睛寫的書",
+   "file": "content/p2.html",
+   "part": "逆襲・身體",
+   "short": "只剩兩年"
+  },
+  {
+   "id": "p3",
+   "label": "故事三",
+   "title": "床上面的鏡子：畫自己的芙烈達",
+   "file": "content/p3.html",
+   "part": "逆襲・身體",
+   "short": "床上面的鏡子"
+  },
+  {
+   "id": "p4",
+   "label": "故事四",
+   "title": "爸爸的錐子：弄瞎他的工具",
+   "file": "content/p4.html",
+   "part": "逆襲・身體",
+   "short": "爸爸的錐子"
+  },
+  {
+   "id": "p5",
+   "label": "故事五",
+   "title": "聽不見的掌聲：貝多芬轉過身來",
+   "file": "content/p5.html",
+   "part": "逆襲・身體",
+   "short": "聽不見的掌聲"
+  },
+  {
+   "id": "p6",
+   "label": "故事六",
+   "title": "媽媽吃的冷飯：沒有手的謝坤山",
+   "file": "content/p6.html",
+   "part": "逆襲・身體",
+   "short": "媽媽吃的冷飯"
+  },
+  {
+   "id": "p7",
+   "label": "故事七",
+   "title": "用手爬著去上學：鄭豐喜的那條船",
+   "file": "content/p7.html",
+   "part": "逆襲・身體",
+   "short": "用手爬著去上學"
+  },
+  {
+   "id": "p8",
+   "label": "故事八",
+   "title": "四十七天和一把火炬：不肯沉下去的路易",
+   "file": "content/p8.html",
+   "part": "逆襲・身體",
+   "short": "四十七天和一把火炬"
+  },
+  {
+   "id": "p9",
+   "label": "故事九",
+   "title": "剩下的那十三圈：札納迪的一半",
+   "file": "content/p9.html",
+   "part": "逆襲・身體",
+   "short": "剩下的那十三圈"
+  },
+  {
+   "id": "p10",
+   "label": "故事十",
+   "title": "少了一隻手的衝浪板：貝瑟妮",
+   "file": "content/p10.html",
+   "part": "逆襲・身體",
+   "short": "少了一隻手的衝浪板"
+  },
+  {
+   "id": "p11",
+   "label": "故事十一",
+   "title": "一天一個馬拉松：沒有跑完的泰瑞",
+   "file": "content/p11.html",
+   "part": "逆襲・身體",
+   "short": "一天一個馬拉松"
+  },
+  {
+   "id": "p12",
+   "label": "故事十二",
+   "title": "左腳寫的第一個字：媽媽蹲在地板上",
+   "file": "content/p12.html",
+   "part": "逆襲・身體",
+   "short": "左腳寫的第一個字"
+  },
+  {
+   "id": "p13",
+   "label": "故事十三",
+   "title": "眨了二十萬次眼睛：潛水鐘裡的總編輯",
+   "file": "content/p13.html",
+   "part": "逆襲・身體",
+   "short": "眨了二十萬次眼睛"
+  },
+  {
+   "id": "p14",
+   "label": "故事十四",
+   "title": "脫掉鞋子的鼓手：用身體聽音樂",
+   "file": "content/p14.html",
+   "part": "逆襲・身體",
+   "short": "脫掉鞋子的鼓手"
+  },
+  {
+   "id": "p15",
+   "label": "故事十五",
+   "title": "酒吧裡的盲人歌手：代唱的那捲錄音帶",
+   "file": "content/p15.html",
+   "part": "逆襲・身體",
+   "short": "酒吧裡的盲人歌手"
+  },
+  {
+   "id": "p16",
+   "label": "故事十六",
+   "title": "十二雙腿：讓大家搶著要的義肢",
+   "file": "content/p16.html",
+   "part": "逆襲・身體",
+   "short": "十二雙腿"
+  },
+  {
+   "id": "p17",
+   "label": "故事十七",
+   "title": "等了三十年的太太：美麗心靈",
+   "file": "content/p17.html",
+   "part": "逆襲・身體",
+   "short": "等了三十年的太太"
+  },
+  {
+   "id": "p18",
+   "label": "故事十八",
+   "title": "開了五次刀的左手：郭泓志站上去的那天",
+   "file": "content/p18.html",
+   "part": "逆襲・身體",
+   "short": "開了五次刀的左手"
+  },
+  {
+   "id": "p19",
+   "label": "故事十九",
+   "title": "校舍的火：醫生說要鋸掉的腿",
+   "file": "content/p19.html",
+   "part": "逆襲・身體",
+   "short": "校舍的火"
+  },
+  {
+   "id": "p20",
+   "label": "故事二十",
+   "title": "市場裡的嬰兒：用腳抱孩子的楊恩典",
+   "file": "content/p20.html",
+   "part": "逆襲・身體",
+   "short": "市場裡的嬰兒"
+  },
+  {
+   "id": "q1",
+   "label": "故事一",
+   "title": "賣牛的錢：一千零一頭牛的還債",
+   "file": "content/q1.html",
+   "part": "逆襲・白手起家",
+   "short": "賣牛的錢"
+  },
+  {
+   "id": "q2",
+   "label": "故事二",
+   "title": "通通一百塊：什麼都會倒的男人",
+   "file": "content/q2.html",
+   "part": "逆襲・白手起家",
+   "short": "通通一百塊"
+  },
+  {
+   "id": "q3",
+   "label": "故事三",
+   "title": "炸不熟的飯鍋：從百貨公司廢墟開始",
+   "file": "content/q3.html",
+   "part": "逆襲・白手起家",
+   "short": "炸不熟的飯鍋"
+  },
+  {
+   "id": "q4",
+   "label": "故事四",
+   "title": "藏在口袋的失敗：剪掉腳的絲襪",
+   "file": "content/q4.html",
+   "part": "逆襲・白手起家",
+   "short": "藏在口袋的失敗"
+  },
+  {
+   "id": "q5",
+   "label": "故事五",
+   "title": "開幕前一個月：玫琳凱的廚房桌子",
+   "file": "content/q5.html",
+   "part": "逆襲・白手起家",
+   "short": "開幕前一個月"
+  },
+  {
+   "id": "q6",
+   "label": "故事六",
+   "title": "凌晨的電視購物：三個孩子的拖把",
+   "file": "content/q6.html",
+   "part": "逆襲・白手起家",
+   "short": "凌晨的電視購物"
+  },
+  {
+   "id": "q7",
+   "label": "故事七",
+   "title": "米缸裡的新米和舊米：十六歲的米店",
+   "file": "content/q7.html",
+   "part": "逆襲・白手起家",
+   "short": "米缸裡的新米和舊米"
+  },
+  {
+   "id": "q8",
+   "label": "故事八",
+   "title": "孤兒院送來的學徒：眼鏡王國",
+   "file": "content/q8.html",
+   "part": "逆襲・白手起家",
+   "short": "孤兒院送來的學徒"
+  },
+  {
+   "id": "q9",
+   "label": "故事九",
+   "title": "不能再賒帳了：十三歲的耳朵",
+   "file": "content/q9.html",
+   "part": "逆襲・白手起家",
+   "short": "不能再賒帳了"
+  },
+  {
+   "id": "q10",
+   "label": "故事十",
+   "title": "睡在車上的洗髮精：七百塊的兩個人",
+   "file": "content/q10.html",
+   "part": "逆襲・白手起家",
+   "short": "睡在車上的洗髮精"
+  },
+  {
+   "id": "q11",
+   "label": "故事十一",
+   "title": "巧克力蓋的城市：失敗三次的好時先生",
+   "file": "content/q11.html",
+   "part": "逆襲・白手起家",
+   "short": "巧克力蓋的城市"
+  },
+  {
+   "id": "q12",
+   "label": "故事十二",
+   "title": "賭場裡的五千塊：晚上才上班的飛機",
+   "file": "content/q12.html",
+   "part": "逆襲・白手起家",
+   "short": "賭場裡的五千塊"
+  },
+  {
+   "id": "q13",
+   "label": "故事十三",
+   "title": "客廳的三張充氣床：賣麥片的公司",
+   "file": "content/q13.html",
+   "part": "逆襲・白手起家",
+   "short": "客廳的三張充氣床"
+  },
+  {
+   "id": "q14",
+   "label": "故事十四",
+   "title": "宿舍裡打水的人：考了三次的俞敏洪",
+   "file": "content/q14.html",
+   "part": "逆襲・白手起家",
+   "short": "宿舍裡打水的人"
+  },
+  {
+   "id": "q15",
+   "label": "故事十五",
+   "title": "追債的四十天：把兒子留給媽媽的董明珠",
+   "file": "content/q15.html",
+   "part": "逆襲・白手起家",
+   "short": "追債的四十天"
+  },
+  {
+   "id": "q16",
+   "label": "故事十六",
+   "title": "少漆一層的木頭鴨子：樂高的由來",
+   "file": "content/q16.html",
+   "part": "逆襲・白手起家",
+   "short": "少漆一層的木頭鴨子"
+  },
+  {
+   "id": "q17",
+   "label": "故事十七",
+   "title": "掉頭髮的洗衣婦：沃克夫人",
+   "file": "content/q17.html",
+   "part": "逆襲・白手起家",
+   "short": "掉頭髮的洗衣婦"
+  },
+  {
+   "id": "q18",
+   "label": "故事十八",
+   "title": "被騙走兩百萬：四十三歲的任正非",
+   "file": "content/q18.html",
+   "part": "逆襲・白手起家",
+   "short": "被騙走兩百萬"
+  },
+  {
+   "id": "q19",
+   "label": "故事十九",
+   "title": "不裁一個人：松下先生的半天班",
+   "file": "content/q19.html",
+   "part": "逆襲・白手起家",
+   "short": "不裁一個人"
+  },
+  {
+   "id": "q20",
+   "label": "故事二十",
+   "title": "七十八歲的零塊錢薪水：稻盛和夫",
+   "file": "content/q20.html",
+   "part": "逆襲・白手起家",
+   "short": "七十八歲的零塊錢薪水"
+  },
+  {
+   "id": "s1",
+   "label": "故事一",
+   "title": "忘了睡覺的老農夫：八百七十五公里",
+   "file": "content/s1.html",
+   "part": "逆襲・不被看好",
+   "short": "忘了睡覺的老農夫"
+  },
+  {
+   "id": "s2",
+   "label": "故事二",
+   "title": "潛艇堡店裡的數學家：五十八歲的證明",
+   "file": "content/s2.html",
+   "part": "逆襲・不被看好",
+   "short": "潛艇堡店裡的數學家"
+  },
+  {
+   "id": "s3",
+   "label": "故事三",
+   "title": "穿工作服的諾貝爾獎：一匙倒錯的甘油",
+   "file": "content/s3.html",
+   "part": "逆襲・不被看好",
+   "short": "穿工作服的諾貝爾獎"
+  },
+  {
+   "id": "s4",
+   "label": "故事四",
+   "title": "第一百九十一次：一本一千六百年前的書",
+   "file": "content/s4.html",
+   "part": "逆襲・不被看好",
+   "short": "第一百九十一次"
+  },
+  {
+   "id": "s5",
+   "label": "故事五",
+   "title": "礙事的中山醫生：開刀最慢的人",
+   "file": "content/s5.html",
+   "part": "逆襲・不被看好",
+   "short": "礙事的中山醫生"
+  },
+  {
+   "id": "s6",
+   "label": "故事六",
+   "title": "玉米田裡的老小姐：三十年沒有人懂",
+   "file": "content/s6.html",
+   "part": "逆襲・不被看好",
+   "short": "玉米田裡的老小姐"
+  },
+  {
+   "id": "s7",
+   "label": "故事七",
+   "title": "九十八歲的開學日：爺爺的書包",
+   "file": "content/s7.html",
+   "part": "逆襲・不被看好",
+   "short": "九十八歲的開學日"
+  },
+  {
+   "id": "s8",
+   "label": "故事八",
+   "title": "房間裡的兩百張畫：弟媳婦喬安娜",
+   "file": "content/s8.html",
+   "part": "逆襲・不被看好",
+   "short": "房間裡的兩百張畫"
+  },
+  {
+   "id": "s9",
+   "label": "故事九",
+   "title": "沒有大學的東大教授：打拳的安藤忠雄",
+   "file": "content/s9.html",
+   "part": "逆襲・不被看好",
+   "short": "沒有大學的東大教授"
+  },
+  {
+   "id": "s10",
+   "label": "故事十",
+   "title": "五十歲的一年級：走路畫地圖的老人",
+   "file": "content/s10.html",
+   "part": "逆襲・不被看好",
+   "short": "五十歲的一年級"
+  },
+  {
+   "id": "s11",
+   "label": "故事十一",
+   "title": "垃圾桶裡的三頁：太太撿回來的小說",
+   "file": "content/s11.html",
+   "part": "逆襲・不被看好",
+   "short": "垃圾桶裡的三頁"
+  },
+  {
+   "id": "s12",
+   "label": "故事十二",
+   "title": "停車場的足球：難民旅館的小個子",
+   "file": "content/s12.html",
+   "part": "逆襲・不被看好",
+   "short": "停車場的足球"
+  },
+  {
+   "id": "s13",
+   "label": "故事十三",
+   "title": "五張羊皮：七十歲的宰相",
+   "file": "content/s13.html",
+   "part": "逆襲・不被看好",
+   "short": "五張羊皮"
+  },
+  {
+   "id": "s14",
+   "label": "故事十四",
+   "title": "海邊撿怪物的女孩：不能進門的科學家",
+   "file": "content/s14.html",
+   "part": "逆襲・不被看好",
+   "short": "海邊撿怪物的女孩"
+  },
+  {
+   "id": "s15",
+   "label": "故事十五",
+   "title": "十天五十首歌：餐廳裡端盤子的周杰倫",
+   "file": "content/s15.html",
+   "part": "逆襲・不被看好",
+   "short": "十天五十首歌"
+  },
+  {
+   "id": "s16",
+   "label": "故事十六",
+   "title": "四十歲的新娘：找不到婚紗的王薇薇",
+   "file": "content/s16.html",
+   "part": "逆襲・不被看好",
+   "short": "四十歲的新娘"
+  },
+  {
+   "id": "s17",
+   "label": "故事十七",
+   "title": "六十六歲的第一本書：安琪拉的灰燼",
+   "file": "content/s17.html",
+   "part": "逆襲・不被看好",
+   "short": "六十六歲的第一本書"
+  },
+  {
+   "id": "s18",
+   "label": "故事十八",
+   "title": "我答應了爸爸：司馬遷的選擇",
+   "file": "content/s18.html",
+   "part": "逆襲・不被看好",
+   "short": "我答應了爸爸"
+  },
+  {
+   "id": "s19",
+   "label": "故事十九",
+   "title": "學生逼老師的約定：三十五歲的新人",
+   "file": "content/s19.html",
+   "part": "逆襲・不被看好",
+   "short": "學生逼老師的約定"
+  },
+  {
+   "id": "s20",
+   "label": "故事二十",
+   "title": "全班最後一名：釘在桌上的成績單",
+   "file": "content/s20.html",
+   "part": "逆襲・不被看好",
+   "short": "全班最後一名"
+  },
+  {
    "id": "w1",
    "label": "故事一",
    "title": "清潔工的八百萬：他的大衣用別針扣著",
