@@ -799,6 +799,806 @@
    "file": "content/s20.html",
    "part": "不被看好",
    "short": "全班最後一名"
+  },
+  {
+   "id": "x1",
+   "label": "故事一",
+   "title": "垃圾桶哲學：從送公文的小弟到總經理",
+   "file": "content/x1.html",
+   "part": "基本功",
+   "short": "垃圾桶哲學"
+  },
+  {
+   "id": "x2",
+   "label": "故事二",
+   "title": "兩百個煎蛋：小野二郎的徒弟哭了",
+   "file": "content/x2.html",
+   "part": "基本功",
+   "short": "兩百個煎蛋"
+  },
+  {
+   "id": "x3",
+   "label": "故事三",
+   "title": "第一堂課是穿襪子：最會贏的籃球教練",
+   "file": "content/x3.html",
+   "part": "基本功",
+   "short": "第一堂課是穿襪子"
+  },
+  {
+   "id": "x4",
+   "label": "故事四",
+   "title": "懷裡的草鞋：最會提鞋子的人",
+   "file": "content/x4.html",
+   "part": "基本功",
+   "short": "懷裡的草鞋"
+  },
+  {
+   "id": "x5",
+   "label": "故事五",
+   "title": "全世界最乾淨的機場：掃地的春子",
+   "file": "content/x5.html",
+   "part": "基本功",
+   "short": "全世界最乾淨的機場"
+  },
+  {
+   "id": "x6",
+   "label": "故事六",
+   "title": "掃廁所的社長：十年沒有人幫忙",
+   "file": "content/x6.html",
+   "part": "基本功",
+   "short": "掃廁所的社長"
+  },
+  {
+   "id": "x7",
+   "label": "故事七",
+   "title": "柵欄的背面：賈伯斯的爸爸",
+   "file": "content/x7.html",
+   "part": "基本功",
+   "short": "柵欄的背面"
+  },
+  {
+   "id": "x8",
+   "label": "故事八",
+   "title": "七十六把鎚子：砸冰箱的廠長",
+   "file": "content/x8.html",
+   "part": "基本功",
+   "short": "砸冰箱的廠長"
+  },
+  {
+   "id": "x9",
+   "label": "故事九",
+   "title": "每天都一樣的人：鈴木一朗的手套",
+   "file": "content/x9.html",
+   "part": "基本功",
+   "short": "每天都一樣的人"
+  },
+  {
+   "id": "x10",
+   "label": "故事十",
+   "title": "不要咖啡色的巧克力：搖滾樂團的一碗糖果",
+   "file": "content/x10.html",
+   "part": "基本功",
+   "short": "不要咖啡色的巧克力"
+  },
+  {
+   "id": "x11",
+   "label": "故事十一",
+   "title": "提燈的數學家：南丁格爾畫的一張圖",
+   "file": "content/x11.html",
+   "part": "基本功",
+   "short": "提燈的數學家"
+  },
+  {
+   "id": "x12",
+   "label": "故事十二",
+   "title": "五個步驟：讓醫生聽護士的話",
+   "file": "content/x12.html",
+   "part": "基本功",
+   "short": "五個步驟"
+  },
+  {
+   "id": "x13",
+   "label": "故事十三",
+   "title": "剝了一年的馬鈴薯：江振誠去法國",
+   "file": "content/x13.html",
+   "part": "基本功",
+   "short": "剝馬鈴薯的主廚"
+  },
+  {
+   "id": "x14",
+   "label": "故事十四",
+   "title": "磨刀磨了三年：最後的宮大工",
+   "file": "content/x14.html",
+   "part": "基本功",
+   "short": "磨刀的木匠"
+  },
+  {
+   "id": "x15",
+   "label": "故事十五",
+   "title": "沒事就拿抹布：五十二歲的奶昔機業務員",
+   "file": "content/x15.html",
+   "part": "基本功",
+   "short": "沒事就拿抹布"
+  },
+  {
+   "id": "x16",
+   "label": "故事十六",
+   "title": "第三十步的垃圾桶：吃熱狗的迪士尼先生",
+   "file": "content/x16.html",
+   "part": "基本功",
+   "short": "第三十步的垃圾桶"
+  },
+  {
+   "id": "x17",
+   "label": "故事十七",
+   "title": "三杯茶：一個小和尚的考題",
+   "file": "content/x17.html",
+   "part": "基本功",
+   "short": "三杯茶"
+  },
+  {
+   "id": "x18",
+   "label": "故事十八",
+   "title": "帶枕頭出門的車隊：一百年沒贏過",
+   "file": "content/x18.html",
+   "part": "基本功",
+   "short": "帶枕頭出門的車隊"
+  },
+  {
+   "id": "x19",
+   "label": "故事十九",
+   "title": "女兒按錯的那個鍵：登陸月球的軟體媽媽",
+   "file": "content/x19.html",
+   "part": "基本功",
+   "short": "女兒按錯的那個鍵"
+  },
+  {
+   "id": "x20",
+   "label": "故事二十",
+   "title": "叫那個女孩來算：太空人只相信她的答案",
+   "file": "content/x20.html",
+   "part": "基本功",
+   "short": "叫那個女孩來算"
+  },
+  {
+   "id": "y1",
+   "label": "故事一",
+   "title": "每天二十英里：天氣好也不多走",
+   "file": "content/y1.html",
+   "part": "說到做到",
+   "short": "每天二十英里"
+  },
+  {
+   "id": "y2",
+   "label": "故事二",
+   "title": "二十八個人都要回家：一艘沉掉的船",
+   "file": "content/y2.html",
+   "part": "說到做到",
+   "short": "二十八個人都要回家"
+  },
+  {
+   "id": "y3",
+   "label": "故事三",
+   "title": "口袋裡的字條：沒有用到的道歉",
+   "file": "content/y3.html",
+   "part": "說到做到",
+   "short": "口袋裡的字條"
+  },
+  {
+   "id": "y4",
+   "label": "故事四",
+   "title": "兩百零八秒：準備了四十二年的機長",
+   "file": "content/y4.html",
+   "part": "說到做到",
+   "short": "兩百零八秒"
+  },
+  {
+   "id": "y5",
+   "label": "故事五",
+   "title": "掛在樹上的寶劍：沒說出口的約定",
+   "file": "content/y5.html",
+   "part": "說到做到",
+   "short": "掛在樹上的寶劍"
+  },
+  {
+   "id": "y6",
+   "label": "故事六",
+   "title": "郵局裡的小說家：每天早上五點半的咖啡",
+   "file": "content/y6.html",
+   "part": "說到做到",
+   "short": "郵局裡的小說家"
+  },
+  {
+   "id": "y7",
+   "label": "故事七",
+   "title": "內野看台上的念頭：每天十頁的村上春樹",
+   "file": "content/y7.html",
+   "part": "說到做到",
+   "short": "內野看台上的念頭"
+  },
+  {
+   "id": "y8",
+   "label": "故事八",
+   "title": "黑板上的兩個詞：控制中心的那個星期一",
+   "file": "content/y8.html",
+   "part": "說到做到",
+   "short": "黑板上的兩個詞"
+  },
+  {
+   "id": "y9",
+   "label": "故事九",
+   "title": "三千一百萬瓶藥：一個下午的決定",
+   "file": "content/y9.html",
+   "part": "說到做到",
+   "short": "三千一百萬瓶藥"
+  },
+  {
+   "id": "y10",
+   "label": "故事十",
+   "title": "斷了一根線就停下來的機器：豐田佐吉",
+   "file": "content/y10.html",
+   "part": "說到做到",
+   "short": "會自己停下來的織布機"
+  },
+  {
+   "id": "y11",
+   "label": "故事十一",
+   "title": "沒有請過假的人：兩千六百三十二場",
+   "file": "content/y11.html",
+   "part": "說到做到",
+   "short": "沒有請過假的人"
+  },
+  {
+   "id": "y12",
+   "label": "故事十二",
+   "title": "退回來的九十雙靴子：不會說謊的打獵老闆",
+   "file": "content/y12.html",
+   "part": "說到做到",
+   "short": "退回來的九十雙靴子"
+  },
+  {
+   "id": "y13",
+   "label": "故事十三",
+   "title": "羊生小羊才放你回家：蘇武的那根棍子",
+   "file": "content/y13.html",
+   "part": "說到做到",
+   "short": "羊生小羊才放你回家"
+  },
+  {
+   "id": "y14",
+   "label": "故事十四",
+   "title": "掉下去的那十九個人：橋下的一張網",
+   "file": "content/y14.html",
+   "part": "說到做到",
+   "short": "橋下的一張網"
+  },
+  {
+   "id": "y15",
+   "label": "故事十五",
+   "title": "先說安全：把華爾街嚇跑的老闆",
+   "file": "content/y15.html",
+   "part": "說到做到",
+   "short": "先說安全的老闆"
+  },
+  {
+   "id": "y16",
+   "label": "故事十六",
+   "title": "不是送我來起跑的：最後一名的繃帶",
+   "file": "content/y16.html",
+   "part": "說到做到",
+   "short": "不是送我來起跑的"
+  },
+  {
+   "id": "y17",
+   "label": "故事十七",
+   "title": "修鐘的木匠：等了四十幾年的獎金",
+   "file": "content/y17.html",
+   "part": "說到做到",
+   "short": "修鐘的木匠"
+  },
+  {
+   "id": "y18",
+   "label": "故事十八",
+   "title": "九月二十六日：一輩子慶祝的那一天",
+   "file": "content/y18.html",
+   "part": "說到做到",
+   "short": "一輩子慶祝的那一天"
+  },
+  {
+   "id": "y19",
+   "label": "故事十九",
+   "title": "走三英里還六分錢：林肯的雜貨店",
+   "file": "content/y19.html",
+   "part": "說到做到",
+   "short": "走三英里還六分錢"
+  },
+  {
+   "id": "y20",
+   "label": "故事二十",
+   "title": "先把床摺好：海軍上將的早晨",
+   "file": "content/y20.html",
+   "part": "說到做到",
+   "short": "先把床摺好"
+  },
+  {
+   "id": "z1",
+   "label": "故事一",
+   "title": "偷學寫作的印刷工：把文章拆掉再拼回去",
+   "file": "content/z1.html",
+   "part": "會學習",
+   "short": "偷學寫作的印刷工"
+  },
+  {
+   "id": "z2",
+   "label": "故事二",
+   "title": "那隻鳥叫什麼名字：費曼的爸爸",
+   "file": "content/z2.html",
+   "part": "會學習",
+   "short": "那隻鳥叫什麼名字"
+  },
+  {
+   "id": "z3",
+   "label": "故事三",
+   "title": "專門記自己錯的地方：達爾文的小本子",
+   "file": "content/z3.html",
+   "part": "會學習",
+   "short": "專門記自己錯的地方"
+  },
+  {
+   "id": "z4",
+   "label": "故事四",
+   "title": "半夜四點的健身房：科比的八百顆球",
+   "file": "content/z4.html",
+   "part": "會學習",
+   "short": "半夜四點的健身房"
+  },
+  {
+   "id": "z5",
+   "label": "故事五",
+   "title": "體育館門口的名單：沒有喬丹的名字",
+   "file": "content/z5.html",
+   "part": "會學習",
+   "short": "體育館門口的名單"
+  },
+  {
+   "id": "z6",
+   "label": "故事六",
+   "title": "啄木鳥的舌頭：達文西今天要做的事",
+   "file": "content/z6.html",
+   "part": "會學習",
+   "short": "啄木鳥的舌頭"
+  },
+  {
+   "id": "z7",
+   "label": "故事七",
+   "title": "不要錢也要替你工作：巴菲特找老師",
+   "file": "content/z7.html",
+   "part": "會學習",
+   "short": "不要錢也要替你工作"
+  },
+  {
+   "id": "z8",
+   "label": "故事八",
+   "title": "倒著走的時鐘：奶奶級的海軍准將",
+   "file": "content/z8.html",
+   "part": "會學習",
+   "short": "倒著走的時鐘"
+  },
+  {
+   "id": "z9",
+   "label": "故事九",
+   "title": "三個下棋的姊妹：爸爸在結婚前就寫好的計畫",
+   "file": "content/z9.html",
+   "part": "會學習",
+   "short": "三個下棋的姊妹"
+  },
+  {
+   "id": "z10",
+   "label": "故事十",
+   "title": "先不要學下一首：孔子彈琴",
+   "file": "content/z10.html",
+   "part": "會學習",
+   "short": "先不要學下一首"
+  },
+  {
+   "id": "z11",
+   "label": "故事十一",
+   "title": "我覺得我有在進步：九十歲的大提琴家",
+   "file": "content/z11.html",
+   "part": "會學習",
+   "short": "我覺得我有在進步"
+  },
+  {
+   "id": "z12",
+   "label": "故事十二",
+   "title": "再給我五年：畫海浪的老人",
+   "file": "content/z12.html",
+   "part": "會學習",
+   "short": "再給我五年"
+  },
+  {
+   "id": "z13",
+   "label": "故事十三",
+   "title": "五十幾歲把會的都丟掉：畫蝦子的木匠",
+   "file": "content/z13.html",
+   "part": "會學習",
+   "short": "五十幾歲把會的都丟掉"
+  },
+  {
+   "id": "z14",
+   "label": "故事十四",
+   "title": "看著鴿子的眼睛：師父說他沒有天分",
+   "file": "content/z14.html",
+   "part": "會學習",
+   "short": "看著鴿子的眼睛"
+  },
+  {
+   "id": "z15",
+   "label": "故事十五",
+   "title": "先把杯子倒空：躺在床上的李小龍",
+   "file": "content/z15.html",
+   "part": "會學習",
+   "short": "先把杯子倒空"
+  },
+  {
+   "id": "z16",
+   "label": "故事十六",
+   "title": "攪了四年的大鍋子：居禮夫人的破棚子",
+   "file": "content/z16.html",
+   "part": "會學習",
+   "short": "攪了四年的大鍋子"
+  },
+  {
+   "id": "z17",
+   "label": "故事十七",
+   "title": "趴在地板上量走道：愛逛別人家的老闆",
+   "file": "content/z17.html",
+   "part": "會學習",
+   "short": "趴在地板上量走道"
+  },
+  {
+   "id": "z18",
+   "label": "故事十八",
+   "title": "坐著等：珍古德和灰鬍子",
+   "file": "content/z18.html",
+   "part": "會學習",
+   "short": "坐著等"
+  },
+  {
+   "id": "z19",
+   "label": "故事十九",
+   "title": "第一千八百九十二味藥：吃藥給自己看的醫生",
+   "file": "content/z19.html",
+   "part": "會學習",
+   "short": "吃藥給自己看的醫生"
+  },
+  {
+   "id": "z20",
+   "label": "故事二十",
+   "title": "我們先來想怎麼會死：太空人的檢查表",
+   "file": "content/z20.html",
+   "part": "會學習",
+   "short": "先想怎麼會死的太空人"
+  },
+  {
+   "id": "u1",
+   "label": "故事一",
+   "title": "沒有寄出去的信：林肯的抽屜",
+   "file": "content/u1.html",
+   "part": "會合作",
+   "short": "沒有寄出去的信"
+  },
+  {
+   "id": "u2",
+   "label": "故事二",
+   "title": "敵人的球衣：曼德拉穿上六號",
+   "file": "content/u2.html",
+   "part": "會合作",
+   "short": "敵人的球衣"
+  },
+  {
+   "id": "u3",
+   "label": "故事三",
+   "title": "地上的一個六：不用罵人的老闆",
+   "file": "content/u3.html",
+   "part": "會合作",
+   "short": "地上的一個六"
+  },
+  {
+   "id": "u4",
+   "label": "故事四",
+   "title": "那張漂亮的長桌子：皮克斯的名牌",
+   "file": "content/u4.html",
+   "part": "會合作",
+   "short": "那張漂亮的長桌子"
+  },
+  {
+   "id": "u5",
+   "label": "故事五",
+   "title": "轉彎的馬車：藺相如躲著廉頗",
+   "file": "content/u5.html",
+   "part": "會合作",
+   "short": "轉彎的馬車"
+  },
+  {
+   "id": "u6",
+   "label": "故事六",
+   "title": "每次都分比較多的朋友：鮑叔牙和管仲",
+   "file": "content/u6.html",
+   "part": "會合作",
+   "short": "每次都分比較多"
+  },
+  {
+   "id": "u7",
+   "label": "故事七",
+   "title": "你要準備好：喬丹傳出去的那一球",
+   "file": "content/u7.html",
+   "part": "會合作",
+   "short": "你要準備好"
+  },
+  {
+   "id": "u8",
+   "label": "故事八",
+   "title": "三個怪老頭：宮崎駿、高畑勳和鈴木",
+   "file": "content/u8.html",
+   "part": "會合作",
+   "short": "三個怪老頭"
+  },
+  {
+   "id": "u9",
+   "label": "故事九",
+   "title": "十五秒：忘了帶機票的客人",
+   "file": "content/u9.html",
+   "part": "會合作",
+   "short": "十五秒"
+  },
+  {
+   "id": "u10",
+   "label": "故事十",
+   "title": "比腕力的老闆：愛開玩笑的航空公司",
+   "file": "content/u10.html",
+   "part": "會合作",
+   "short": "愛開玩笑的航空公司"
+  },
+  {
+   "id": "u11",
+   "label": "故事十一",
+   "title": "十四歲的洗碗工：我們是紳士和淑女",
+   "file": "content/u11.html",
+   "part": "會合作",
+   "short": "我們是紳士和淑女"
+  },
+  {
+   "id": "u12",
+   "label": "故事十二",
+   "title": "聊了十個小時的電話：賣鞋子的快樂公司",
+   "file": "content/u12.html",
+   "part": "會合作",
+   "short": "聊了十個小時的電話"
+  },
+  {
+   "id": "u13",
+   "label": "故事十三",
+   "title": "椅子上的俄羅斯娃娃：找比你高的人",
+   "file": "content/u13.html",
+   "part": "會合作",
+   "short": "椅子上的俄羅斯娃娃"
+  },
+  {
+   "id": "u14",
+   "label": "故事十四",
+   "title": "誰先踩上去的：聖母峰的祕密",
+   "file": "content/u14.html",
+   "part": "會合作",
+   "short": "誰先踩上去的"
+  },
+  {
+   "id": "u15",
+   "label": "故事十五",
+   "title": "吵架換邊站：萊特兄弟的規矩",
+   "file": "content/u15.html",
+   "part": "會合作",
+   "short": "吵架換邊站"
+  },
+  {
+   "id": "u16",
+   "label": "故事十六",
+   "title": "我三樣都不如人：劉邦的慶功宴",
+   "file": "content/u16.html",
+   "part": "會合作",
+   "short": "我三樣都不如人"
+  },
+  {
+   "id": "u17",
+   "label": "故事十七",
+   "title": "悶死在懷裡的小鳥：太宗和愛罵人的大臣",
+   "file": "content/u17.html",
+   "part": "會合作",
+   "short": "悶死在懷裡的小鳥"
+  },
+  {
+   "id": "u18",
+   "label": "故事十八",
+   "title": "六分鐘的歌詞：不會大聲說話的叔叔",
+   "file": "content/u18.html",
+   "part": "會合作",
+   "short": "不會大聲說話的叔叔"
+  },
+  {
+   "id": "u19",
+   "label": "故事十九",
+   "title": "答錯的那一題：微軟老闆的面試",
+   "file": "content/u19.html",
+   "part": "會合作",
+   "short": "答錯的那一題"
+  },
+  {
+   "id": "u20",
+   "label": "故事二十",
+   "title": "第一張紅燈：全部都是綠色的公司",
+   "file": "content/u20.html",
+   "part": "會合作",
+   "short": "第一張紅燈"
+  },
+  {
+   "id": "c1",
+   "label": "故事一",
+   "title": "八十歲的那個自己：貝佐斯辭職的那天",
+   "file": "content/c1.html",
+   "part": "會選擇",
+   "short": "八十歲的那個自己"
+  },
+  {
+   "id": "c2",
+   "label": "故事二",
+   "title": "會被風吹倒的大樓：一個學生打來的電話",
+   "file": "content/c2.html",
+   "part": "會選擇",
+   "short": "會被風吹倒的大樓"
+  },
+  {
+   "id": "c3",
+   "label": "故事三",
+   "title": "忘了洗的盤子：佛萊明放假回來",
+   "file": "content/c3.html",
+   "part": "會選擇",
+   "short": "忘了洗的盤子"
+  },
+  {
+   "id": "c4",
+   "label": "故事四",
+   "title": "黏不牢的膠水：掉出來的書籤",
+   "file": "content/c4.html",
+   "part": "會選擇",
+   "short": "黏不牢的膠水"
+  },
+  {
+   "id": "c5",
+   "label": "故事五",
+   "title": "從門口再走進來一次：英特爾的那一天",
+   "file": "content/c5.html",
+   "part": "會選擇",
+   "short": "從門口再走進來一次"
+  },
+  {
+   "id": "c6",
+   "label": "故事六",
+   "title": "四十塊錢的罰款：Netflix 差一點被賣掉",
+   "file": "content/c6.html",
+   "part": "會選擇",
+   "short": "差一點被賣掉的公司"
+  },
+  {
+   "id": "c7",
+   "label": "故事七",
+   "title": "那天晚上他沒有說好：火箭工程師的電話",
+   "file": "content/c7.html",
+   "part": "會選擇",
+   "short": "那天晚上他沒有說好"
+  },
+  {
+   "id": "c8",
+   "label": "故事八",
+   "title": "六十萬美金的學費：不敢進門的主管",
+   "file": "content/c8.html",
+   "part": "會選擇",
+   "short": "六十萬美金的學費"
+  },
+  {
+   "id": "c9",
+   "label": "故事九",
+   "title": "早上的報紙說他死了：諾貝爾讀到自己",
+   "file": "content/c9.html",
+   "part": "會選擇",
+   "short": "早上的報紙說他死了"
+  },
+  {
+   "id": "c10",
+   "label": "故事十",
+   "title": "不要買這件外套：爬山的打鐵匠",
+   "file": "content/c10.html",
+   "part": "會選擇",
+   "short": "不要買這件外套"
+  },
+  {
+   "id": "c11",
+   "label": "故事十一",
+   "title": "你可以替太陽申請專利嗎：沙克的疫苗",
+   "file": "content/c11.html",
+   "part": "會選擇",
+   "short": "替太陽申請專利"
+  },
+  {
+   "id": "c12",
+   "label": "故事十二",
+   "title": "車子裡的那條帶子：不收錢的安全帶",
+   "file": "content/c12.html",
+   "part": "會選擇",
+   "short": "車子裡的那條帶子"
+  },
+  {
+   "id": "c13",
+   "label": "故事十三",
+   "title": "辭職的公務員：從天空看台灣的齊柏林",
+   "file": "content/c13.html",
+   "part": "會選擇",
+   "short": "從天空看台灣"
+  },
+  {
+   "id": "c14",
+   "label": "故事十四",
+   "title": "摔球拍的少年：費德勒學會安靜",
+   "file": "content/c14.html",
+   "part": "會選擇",
+   "short": "摔球拍的少年"
+  },
+  {
+   "id": "c15",
+   "label": "故事十五",
+   "title": "十萬台的訂單：盛田昭夫說不要",
+   "file": "content/c15.html",
+   "part": "會選擇",
+   "short": "十萬台的訂單"
+  },
+  {
+   "id": "c16",
+   "label": "故事十六",
+   "title": "半夜的紅色按鈕：不相信電腦的那個人",
+   "file": "content/c16.html",
+   "part": "會選擇",
+   "short": "半夜的紅色按鈕"
+  },
+  {
+   "id": "c17",
+   "label": "故事十七",
+   "title": "為什麼不能現在看：三歲女兒的問題",
+   "file": "content/c17.html",
+   "part": "會選擇",
+   "short": "為什麼不能現在看"
+  },
+  {
+   "id": "c18",
+   "label": "故事十八",
+   "title": "四個格子：賈伯斯丟掉了三百個產品",
+   "file": "content/c18.html",
+   "part": "會選擇",
+   "short": "四個格子"
+  },
+  {
+   "id": "c19",
+   "label": "故事十九",
+   "title": "背對著跳過去：跳高很爛的高中生",
+   "file": "content/c19.html",
+   "part": "會選擇",
+   "short": "背對著跳過去"
+  },
+  {
+   "id": "c20",
+   "label": "故事二十",
+   "title": "把桌腳拆下來：裝不進車子的桌子",
+   "file": "content/c20.html",
+   "part": "會選擇",
+   "short": "把桌腳拆下來"
   }
  ]
 }
