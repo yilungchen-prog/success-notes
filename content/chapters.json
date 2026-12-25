@@ -1,102 +1,6 @@
 {
  "chapters": [
   {
-   "id": "intro",
-   "label": "前言",
-   "title": "為什麼要學規劃",
-   "file": "content/intro.html",
-   "part": "成功學",
-   "short": "為什麼要學規劃"
-  },
-  {
-   "id": "ch1",
-   "label": "第一章",
-   "title": "計畫性是什麼",
-   "file": "content/ch1.html",
-   "part": "成功學",
-   "short": "計畫性是什麼"
-  },
-  {
-   "id": "ch2",
-   "label": "第二章",
-   "title": "5W1H：把事情說清楚",
-   "file": "content/ch2.html",
-   "part": "成功學",
-   "short": "5W1H：把事情說清楚"
-  },
-  {
-   "id": "ch3",
-   "label": "第三章",
-   "title": "SMART：把目標定清楚",
-   "file": "content/ch3.html",
-   "part": "成功學",
-   "short": "SMART：把目標定清楚"
-  },
-  {
-   "id": "ch4",
-   "label": "第四章",
-   "title": "PDCA：做完還會變好",
-   "file": "content/ch4.html",
-   "part": "成功學",
-   "short": "PDCA：做完還會變好"
-  },
-  {
-   "id": "ch5",
-   "label": "第五章",
-   "title": "人機料法環：事前準備",
-   "file": "content/ch5.html",
-   "part": "成功學",
-   "short": "人機料法環：事前準備"
-  },
-  {
-   "id": "ch6",
-   "label": "第六章",
-   "title": "備案與風險管理",
-   "file": "content/ch6.html",
-   "part": "成功學",
-   "short": "備案與風險管理"
-  },
-  {
-   "id": "ch7",
-   "label": "第七章",
-   "title": "準時：從自律到使命必達",
-   "file": "content/ch7.html",
-   "part": "成功學",
-   "short": "準時與使命必達"
-  },
-  {
-   "id": "ch8",
-   "label": "第八章",
-   "title": "整合實戰流程",
-   "file": "content/ch8.html",
-   "part": "成功學",
-   "short": "整合實戰流程"
-  },
-  {
-   "id": "ch9",
-   "label": "第九章",
-   "title": "新人常見錯誤",
-   "file": "content/ch9.html",
-   "part": "成功學",
-   "short": "新人常見錯誤"
-  },
-  {
-   "id": "ch10",
-   "label": "第十章",
-   "title": "自我檢核清單",
-   "file": "content/ch10.html",
-   "part": "成功學",
-   "short": "自我檢核清單"
-  },
-  {
-   "id": "end",
-   "label": "結語",
-   "title": "最後一句話",
-   "file": "content/end.html",
-   "part": "成功學",
-   "short": "結語"
-  },
-  {
    "id": "v1",
    "label": "故事一",
    "title": "後院的小木屋：四十七歲破產的人做出了泡麵",
@@ -261,7 +165,7 @@
    "label": "故事一",
    "title": "老乾媽的真名：一碗涼粉救出來的辣椒醬",
    "file": "content/o1.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "老乾媽的真名"
   },
   {
@@ -269,7 +173,7 @@
    "label": "故事二",
    "title": "穿馬鈴薯袋的女孩：歐普拉說出來的秘密",
    "file": "content/o2.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "穿馬鈴薯袋的女孩"
   },
   {
@@ -277,7 +181,7 @@
    "label": "故事三",
    "title": "五千塊的保證金：陳樹菊的菜攤",
    "file": "content/o3.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "五千塊的保證金"
   },
   {
@@ -285,7 +189,7 @@
    "label": "故事四",
    "title": "請你投資一家快倒的公司：黃仁勳的五百萬",
    "file": "content/o4.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "請你投資一家快倒的公司"
   },
   {
@@ -293,7 +197,7 @@
    "label": "故事五",
    "title": "救濟院的女孩：在海倫凱勒之前",
    "file": "content/o5.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "救濟院的女孩"
   },
   {
@@ -301,7 +205,7 @@
    "label": "故事六",
    "title": "地鐵站的廁所：抱著兒子的業務員",
    "file": "content/o6.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "地鐵站的廁所"
   },
   {
@@ -309,7 +213,7 @@
    "label": "故事七",
    "title": "爸爸不認識字：桃莉芭頓送出去的書",
    "file": "content/o7.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "爸爸不認識字"
   },
   {
@@ -317,7 +221,7 @@
    "label": "故事八",
    "title": "兄弟共穿一雙鞋：希臘街頭的賣貨郎",
    "file": "content/o8.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "兄弟共穿一雙鞋"
   },
   {
@@ -325,7 +229,7 @@
    "label": "故事九",
    "title": "從垃圾桶找晚餐：考進哈佛的女孩",
    "file": "content/o9.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "從垃圾桶找晚餐"
   },
   {
@@ -333,7 +237,7 @@
    "label": "故事十",
    "title": "牛走過的通道：不愛說話的天寶",
    "file": "content/o10.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "牛走過的通道"
   },
   {
@@ -341,7 +245,7 @@
    "label": "故事十一",
    "title": "拿著拖把的老師：十四個被懷疑作弊的學生",
    "file": "content/o11.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "拿著拖把的老師"
   },
   {
@@ -349,7 +253,7 @@
    "label": "故事十二",
    "title": "一隻腳站著：王貞治和流星雨的晚上",
    "file": "content/o12.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "一隻腳站著"
   },
   {
@@ -357,7 +261,7 @@
    "label": "故事十三",
    "title": "圖書館裡的風車：沒有飯吃的馬拉威少年",
    "file": "content/o13.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "圖書館裡的風車"
   },
   {
@@ -365,7 +269,7 @@
    "label": "故事十四",
    "title": "社會局門口的簽名：WhatsApp 的兩個窮朋友",
    "file": "content/o14.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "社會局門口的簽名"
   },
   {
@@ -373,7 +277,7 @@
    "label": "故事十五",
    "title": "笑聲停住的那一秒：蘇珊大嬸",
    "file": "content/o15.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "笑聲停住的那一秒"
   },
   {
@@ -381,7 +285,7 @@
    "label": "故事十六",
    "title": "推著兒子跑完全程：霍伊特爸爸",
    "file": "content/o16.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "推著兒子跑完全程"
   },
   {
@@ -389,7 +293,7 @@
    "label": "故事十七",
    "title": "爸爸衝進跑道：最後一名的掌聲",
    "file": "content/o17.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "爸爸衝進跑道"
   },
   {
@@ -397,7 +301,7 @@
    "label": "故事十八",
    "title": "五年不說話的女孩：花老太太的檸檬水",
    "file": "content/o18.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "五年不說話的女孩"
   },
   {
@@ -405,7 +309,7 @@
    "label": "故事十九",
    "title": "跳進沙坑的朋友：歐文斯和金頭髮的對手",
    "file": "content/o19.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "跳進沙坑的朋友"
   },
   {
@@ -413,7 +317,7 @@
    "label": "故事二十",
    "title": "躺在沙發上的爸爸：星巴克的由來",
    "file": "content/o20.html",
-   "part": "逆襲・溫暖的手",
+   "part": "溫暖的手",
    "short": "躺在沙發上的爸爸"
   },
   {
@@ -421,7 +325,7 @@
    "label": "故事一",
    "title": "沒有手的擁抱：力克胡哲",
    "file": "content/p1.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "沒有手的擁抱"
   },
   {
@@ -429,7 +333,7 @@
    "label": "故事二",
    "title": "只剩兩年：霍金眨眼睛寫的書",
    "file": "content/p2.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "只剩兩年"
   },
   {
@@ -437,7 +341,7 @@
    "label": "故事三",
    "title": "床上面的鏡子：畫自己的芙烈達",
    "file": "content/p3.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "床上面的鏡子"
   },
   {
@@ -445,7 +349,7 @@
    "label": "故事四",
    "title": "爸爸的錐子：弄瞎他的工具",
    "file": "content/p4.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "爸爸的錐子"
   },
   {
@@ -453,7 +357,7 @@
    "label": "故事五",
    "title": "聽不見的掌聲：貝多芬轉過身來",
    "file": "content/p5.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "聽不見的掌聲"
   },
   {
@@ -461,7 +365,7 @@
    "label": "故事六",
    "title": "媽媽吃的冷飯：沒有手的謝坤山",
    "file": "content/p6.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "媽媽吃的冷飯"
   },
   {
@@ -469,7 +373,7 @@
    "label": "故事七",
    "title": "用手爬著去上學：鄭豐喜的那條船",
    "file": "content/p7.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "用手爬著去上學"
   },
   {
@@ -477,7 +381,7 @@
    "label": "故事八",
    "title": "四十七天和一把火炬：不肯沉下去的路易",
    "file": "content/p8.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "四十七天和一把火炬"
   },
   {
@@ -485,7 +389,7 @@
    "label": "故事九",
    "title": "剩下的那十三圈：札納迪的一半",
    "file": "content/p9.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "剩下的那十三圈"
   },
   {
@@ -493,7 +397,7 @@
    "label": "故事十",
    "title": "少了一隻手的衝浪板：貝瑟妮",
    "file": "content/p10.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "少了一隻手的衝浪板"
   },
   {
@@ -501,7 +405,7 @@
    "label": "故事十一",
    "title": "一天一個馬拉松：沒有跑完的泰瑞",
    "file": "content/p11.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "一天一個馬拉松"
   },
   {
@@ -509,7 +413,7 @@
    "label": "故事十二",
    "title": "左腳寫的第一個字：媽媽蹲在地板上",
    "file": "content/p12.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "左腳寫的第一個字"
   },
   {
@@ -517,7 +421,7 @@
    "label": "故事十三",
    "title": "眨了二十萬次眼睛：潛水鐘裡的總編輯",
    "file": "content/p13.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "眨了二十萬次眼睛"
   },
   {
@@ -525,7 +429,7 @@
    "label": "故事十四",
    "title": "脫掉鞋子的鼓手：用身體聽音樂",
    "file": "content/p14.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "脫掉鞋子的鼓手"
   },
   {
@@ -533,7 +437,7 @@
    "label": "故事十五",
    "title": "酒吧裡的盲人歌手：代唱的那捲錄音帶",
    "file": "content/p15.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "酒吧裡的盲人歌手"
   },
   {
@@ -541,7 +445,7 @@
    "label": "故事十六",
    "title": "十二雙腿：讓大家搶著要的義肢",
    "file": "content/p16.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "十二雙腿"
   },
   {
@@ -549,7 +453,7 @@
    "label": "故事十七",
    "title": "等了三十年的太太：美麗心靈",
    "file": "content/p17.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "等了三十年的太太"
   },
   {
@@ -557,7 +461,7 @@
    "label": "故事十八",
    "title": "開了五次刀的左手：郭泓志站上去的那天",
    "file": "content/p18.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "開了五次刀的左手"
   },
   {
@@ -565,7 +469,7 @@
    "label": "故事十九",
    "title": "校舍的火：醫生說要鋸掉的腿",
    "file": "content/p19.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "校舍的火"
   },
   {
@@ -573,7 +477,7 @@
    "label": "故事二十",
    "title": "市場裡的嬰兒：用腳抱孩子的楊恩典",
    "file": "content/p20.html",
-   "part": "逆襲・身體",
+   "part": "身體",
    "short": "市場裡的嬰兒"
   },
   {
@@ -581,7 +485,7 @@
    "label": "故事一",
    "title": "賣牛的錢：一千零一頭牛的還債",
    "file": "content/q1.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "賣牛的錢"
   },
   {
@@ -589,7 +493,7 @@
    "label": "故事二",
    "title": "通通一百塊：什麼都會倒的男人",
    "file": "content/q2.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "通通一百塊"
   },
   {
@@ -597,7 +501,7 @@
    "label": "故事三",
    "title": "炸不熟的飯鍋：從百貨公司廢墟開始",
    "file": "content/q3.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "炸不熟的飯鍋"
   },
   {
@@ -605,7 +509,7 @@
    "label": "故事四",
    "title": "藏在口袋的失敗：剪掉腳的絲襪",
    "file": "content/q4.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "藏在口袋的失敗"
   },
   {
@@ -613,7 +517,7 @@
    "label": "故事五",
    "title": "開幕前一個月：玫琳凱的廚房桌子",
    "file": "content/q5.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "開幕前一個月"
   },
   {
@@ -621,7 +525,7 @@
    "label": "故事六",
    "title": "凌晨的電視購物：三個孩子的拖把",
    "file": "content/q6.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "凌晨的電視購物"
   },
   {
@@ -629,7 +533,7 @@
    "label": "故事七",
    "title": "米缸裡的新米和舊米：十六歲的米店",
    "file": "content/q7.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "米缸裡的新米和舊米"
   },
   {
@@ -637,7 +541,7 @@
    "label": "故事八",
    "title": "孤兒院送來的學徒：眼鏡王國",
    "file": "content/q8.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "孤兒院送來的學徒"
   },
   {
@@ -645,7 +549,7 @@
    "label": "故事九",
    "title": "不能再賒帳了：十三歲的耳朵",
    "file": "content/q9.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "不能再賒帳了"
   },
   {
@@ -653,7 +557,7 @@
    "label": "故事十",
    "title": "睡在車上的洗髮精：七百塊的兩個人",
    "file": "content/q10.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "睡在車上的洗髮精"
   },
   {
@@ -661,7 +565,7 @@
    "label": "故事十一",
    "title": "巧克力蓋的城市：失敗三次的好時先生",
    "file": "content/q11.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "巧克力蓋的城市"
   },
   {
@@ -669,7 +573,7 @@
    "label": "故事十二",
    "title": "賭場裡的五千塊：晚上才上班的飛機",
    "file": "content/q12.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "賭場裡的五千塊"
   },
   {
@@ -677,7 +581,7 @@
    "label": "故事十三",
    "title": "客廳的三張充氣床：賣麥片的公司",
    "file": "content/q13.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "客廳的三張充氣床"
   },
   {
@@ -685,7 +589,7 @@
    "label": "故事十四",
    "title": "宿舍裡打水的人：考了三次的俞敏洪",
    "file": "content/q14.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "宿舍裡打水的人"
   },
   {
@@ -693,7 +597,7 @@
    "label": "故事十五",
    "title": "追債的四十天：把兒子留給媽媽的董明珠",
    "file": "content/q15.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "追債的四十天"
   },
   {
@@ -701,7 +605,7 @@
    "label": "故事十六",
    "title": "少漆一層的木頭鴨子：樂高的由來",
    "file": "content/q16.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "少漆一層的木頭鴨子"
   },
   {
@@ -709,7 +613,7 @@
    "label": "故事十七",
    "title": "掉頭髮的洗衣婦：沃克夫人",
    "file": "content/q17.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "掉頭髮的洗衣婦"
   },
   {
@@ -717,7 +621,7 @@
    "label": "故事十八",
    "title": "被騙走兩百萬：四十三歲的任正非",
    "file": "content/q18.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "被騙走兩百萬"
   },
   {
@@ -725,7 +629,7 @@
    "label": "故事十九",
    "title": "不裁一個人：松下先生的半天班",
    "file": "content/q19.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "不裁一個人"
   },
   {
@@ -733,7 +637,7 @@
    "label": "故事二十",
    "title": "七十八歲的零塊錢薪水：稻盛和夫",
    "file": "content/q20.html",
-   "part": "逆襲・白手起家",
+   "part": "白手起家",
    "short": "七十八歲的零塊錢薪水"
   },
   {
@@ -741,7 +645,7 @@
    "label": "故事一",
    "title": "忘了睡覺的老農夫：八百七十五公里",
    "file": "content/s1.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "忘了睡覺的老農夫"
   },
   {
@@ -749,7 +653,7 @@
    "label": "故事二",
    "title": "潛艇堡店裡的數學家：五十八歲的證明",
    "file": "content/s2.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "潛艇堡店裡的數學家"
   },
   {
@@ -757,7 +661,7 @@
    "label": "故事三",
    "title": "穿工作服的諾貝爾獎：一匙倒錯的甘油",
    "file": "content/s3.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "穿工作服的諾貝爾獎"
   },
   {
@@ -765,7 +669,7 @@
    "label": "故事四",
    "title": "第一百九十一次：一本一千六百年前的書",
    "file": "content/s4.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "第一百九十一次"
   },
   {
@@ -773,7 +677,7 @@
    "label": "故事五",
    "title": "礙事的中山醫生：開刀最慢的人",
    "file": "content/s5.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "礙事的中山醫生"
   },
   {
@@ -781,7 +685,7 @@
    "label": "故事六",
    "title": "玉米田裡的老小姐：三十年沒有人懂",
    "file": "content/s6.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "玉米田裡的老小姐"
   },
   {
@@ -789,7 +693,7 @@
    "label": "故事七",
    "title": "九十八歲的開學日：爺爺的書包",
    "file": "content/s7.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "九十八歲的開學日"
   },
   {
@@ -797,7 +701,7 @@
    "label": "故事八",
    "title": "房間裡的兩百張畫：弟媳婦喬安娜",
    "file": "content/s8.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "房間裡的兩百張畫"
   },
   {
@@ -805,7 +709,7 @@
    "label": "故事九",
    "title": "沒有大學的東大教授：打拳的安藤忠雄",
    "file": "content/s9.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "沒有大學的東大教授"
   },
   {
@@ -813,7 +717,7 @@
    "label": "故事十",
    "title": "五十歲的一年級：走路畫地圖的老人",
    "file": "content/s10.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "五十歲的一年級"
   },
   {
@@ -821,7 +725,7 @@
    "label": "故事十一",
    "title": "垃圾桶裡的三頁：太太撿回來的小說",
    "file": "content/s11.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "垃圾桶裡的三頁"
   },
   {
@@ -829,7 +733,7 @@
    "label": "故事十二",
    "title": "停車場的足球：難民旅館的小個子",
    "file": "content/s12.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "停車場的足球"
   },
   {
@@ -837,7 +741,7 @@
    "label": "故事十三",
    "title": "五張羊皮：七十歲的宰相",
    "file": "content/s13.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "五張羊皮"
   },
   {
@@ -845,7 +749,7 @@
    "label": "故事十四",
    "title": "海邊撿怪物的女孩：不能進門的科學家",
    "file": "content/s14.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "海邊撿怪物的女孩"
   },
   {
@@ -853,7 +757,7 @@
    "label": "故事十五",
    "title": "十天五十首歌：餐廳裡端盤子的周杰倫",
    "file": "content/s15.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "十天五十首歌"
   },
   {
@@ -861,7 +765,7 @@
    "label": "故事十六",
    "title": "四十歲的新娘：找不到婚紗的王薇薇",
    "file": "content/s16.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "四十歲的新娘"
   },
   {
@@ -869,7 +773,7 @@
    "label": "故事十七",
    "title": "六十六歲的第一本書：安琪拉的灰燼",
    "file": "content/s17.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "六十六歲的第一本書"
   },
   {
@@ -877,7 +781,7 @@
    "label": "故事十八",
    "title": "我答應了爸爸：司馬遷的選擇",
    "file": "content/s18.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "我答應了爸爸"
   },
   {
@@ -885,7 +789,7 @@
    "label": "故事十九",
    "title": "學生逼老師的約定：三十五歲的新人",
    "file": "content/s19.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "學生逼老師的約定"
   },
   {
@@ -893,1608 +797,8 @@
    "label": "故事二十",
    "title": "全班最後一名：釘在桌上的成績單",
    "file": "content/s20.html",
-   "part": "逆襲・不被看好",
+   "part": "不被看好",
    "short": "全班最後一名"
-  },
-  {
-   "id": "w1",
-   "label": "故事一",
-   "title": "清潔工的八百萬：他的大衣用別針扣著",
-   "file": "content/w1.html",
-   "part": "財富自由",
-   "short": "清潔工的八百萬"
-  },
-  {
-   "id": "w2",
-   "label": "故事二",
-   "title": "棋盤上的麥子：前面都看不出來",
-   "file": "content/w2.html",
-   "part": "財富自由",
-   "short": "棋盤上的麥子"
-  },
-  {
-   "id": "w3",
-   "label": "故事三",
-   "title": "一朵花換一棟房子：鬱金香的那個冬天",
-   "file": "content/w3.html",
-   "part": "財富自由",
-   "short": "一朵花換一棟房子"
-  },
-  {
-   "id": "w4",
-   "label": "故事四",
-   "title": "賣鏟子的人：誰在淘金熱裡發了財",
-   "file": "content/w4.html",
-   "part": "財富自由",
-   "short": "賣鏟子的人"
-  },
-  {
-   "id": "w5",
-   "label": "故事五",
-   "title": "大雪球：九十幾歲才滾出來的錢",
-   "file": "content/w5.html",
-   "part": "財富自由",
-   "short": "大雪球"
-  },
-  {
-   "id": "w6",
-   "label": "故事六",
-   "title": "第三個合夥人：一樣聰明，只是比較急",
-   "file": "content/w6.html",
-   "part": "財富自由",
-   "short": "第三個合夥人"
-  },
-  {
-   "id": "w7",
-   "label": "故事七",
-   "title": "諾貝爾獎得主破產了：算得太準的公司",
-   "file": "content/w7.html",
-   "part": "財富自由",
-   "short": "諾貝爾獎得主破產了"
-  },
-  {
-   "id": "w8",
-   "label": "故事八",
-   "title": "將軍的最後一本書：他死後才發財",
-   "file": "content/w8.html",
-   "part": "財富自由",
-   "short": "將軍的最後一本書"
-  },
-  {
-   "id": "w9",
-   "label": "故事九",
-   "title": "被搶走的兔子：合約最後面的小字",
-   "file": "content/w9.html",
-   "part": "財富自由",
-   "short": "被搶走的兔子"
-  },
-  {
-   "id": "w10",
-   "label": "故事十",
-   "title": "賣漢堡的房東：他到底是做什麼生意的",
-   "file": "content/w10.html",
-   "part": "財富自由",
-   "short": "賣漢堡的房東"
-  },
-  {
-   "id": "w11",
-   "label": "故事十一",
-   "title": "三十九滴焊錫：小到沒有人會看的地方",
-   "file": "content/w11.html",
-   "part": "財富自由",
-   "short": "三十九滴焊錫"
-  },
-  {
-   "id": "w12",
-   "label": "故事十二",
-   "title": "一條粉筆線：一塊錢和九千九百九十九塊",
-   "file": "content/w12.html",
-   "part": "財富自由",
-   "short": "一條粉筆線"
-  },
-  {
-   "id": "w13",
-   "label": "故事十三",
-   "title": "印書的人：一個晚上抄一百八十本",
-   "file": "content/w13.html",
-   "part": "財富自由",
-   "short": "印書的人"
-  },
-  {
-   "id": "w14",
-   "label": "故事十四",
-   "title": "二十七塊美金：四十二個人的自由",
-   "file": "content/w14.html",
-   "part": "財富自由",
-   "short": "二十七塊美金"
-  },
-  {
-   "id": "w15",
-   "label": "故事十五",
-   "title": "先付給自己：巴比倫最有錢的人",
-   "file": "content/w15.html",
-   "part": "財富自由",
-   "short": "先付給自己"
-  },
-  {
-   "id": "w16",
-   "label": "故事十六",
-   "title": "哲學家的榨油機：他只是想證明一件事",
-   "file": "content/w16.html",
-   "part": "財富自由",
-   "short": "哲學家的榨油機"
-  },
-  {
-   "id": "w17",
-   "label": "故事十七",
-   "title": "下雨天提早回家的司機：好日子應該多做一點",
-   "file": "content/w17.html",
-   "part": "財富自由",
-   "short": "下雨天提早回家的司機"
-  },
-  {
-   "id": "w18",
-   "label": "故事十八",
-   "title": "一百二十個姓范德比的人：錢是怎麼不見的",
-   "file": "content/w18.html",
-   "part": "財富自由",
-   "short": "一百二十個姓范德比的人"
-  },
-  {
-   "id": "w19",
-   "label": "故事十九",
-   "title": "十年的賭注：什麼都不做，贏了所有高手",
-   "file": "content/w19.html",
-   "part": "財富自由",
-   "short": "十年的賭注"
-  },
-  {
-   "id": "w20",
-   "label": "故事二十",
-   "title": "把錢花光的億萬富翁：他戴一支塑膠錶",
-   "file": "content/w20.html",
-   "part": "財富自由",
-   "short": "把錢花光的億萬富翁"
-  },
-  {
-   "id": "h1",
-   "label": "故事一",
-   "title": "凱因斯的預言：你現在應該一週只上十五小時的班",
-   "file": "content/h1.html",
-   "part": "時間自由",
-   "short": "凱因斯的預言"
-  },
-  {
-   "id": "h2",
-   "label": "故事二",
-   "title": "一個星期工作兩天的人：沙漠裡的早晨",
-   "file": "content/h2.html",
-   "part": "時間自由",
-   "short": "一個星期工作兩天的人"
-  },
-  {
-   "id": "h3",
-   "label": "故事三",
-   "title": "敲窗戶的人：時間是什麼時候變成老闆的",
-   "file": "content/h3.html",
-   "part": "時間自由",
-   "short": "敲窗戶的人"
-  },
-  {
-   "id": "h4",
-   "label": "故事四",
-   "title": "要去演講的好人：他正要去講怎麼幫助人",
-   "file": "content/h4.html",
-   "part": "時間自由",
-   "short": "要去演講的好人"
-  },
-  {
-   "id": "h5",
-   "label": "故事五",
-   "title": "忙了一整天的老太太：事情會自己長大",
-   "file": "content/h5.html",
-   "part": "時間自由",
-   "short": "忙了一整天的老太太"
-  },
-  {
-   "id": "h6",
-   "label": "故事六",
-   "title": "達爾文的沙子路：一天只工作四小時",
-   "file": "content/h6.html",
-   "part": "時間自由",
-   "short": "達爾文的沙子路"
-  },
-  {
-   "id": "h7",
-   "label": "故事七",
-   "title": "三等技術員：下班以後想宇宙的人",
-   "file": "content/h7.html",
-   "part": "時間自由",
-   "short": "三等技術員"
-  },
-  {
-   "id": "h8",
-   "label": "故事八",
-   "title": "一顆番茄的時間：二十五分鐘就好",
-   "file": "content/h8.html",
-   "part": "時間自由",
-   "short": "一顆番茄的時間"
-  },
-  {
-   "id": "h9",
-   "label": "故事九",
-   "title": "洗衣機裡的圖書館：奶奶坐在椅子上看它轉",
-   "file": "content/h9.html",
-   "part": "時間自由",
-   "short": "洗衣機裡的圖書館"
-  },
-  {
-   "id": "h10",
-   "label": "故事十",
-   "title": "最後的五個後悔：她坐在床邊聽到的話",
-   "file": "content/h10.html",
-   "part": "時間自由",
-   "short": "最後的五個後悔"
-  },
-  {
-   "id": "h11",
-   "label": "故事十一",
-   "title": "有兩個中午的那一天：時間是誰決定的",
-   "file": "content/h11.html",
-   "part": "時間自由",
-   "short": "有兩個中午的那一天"
-  },
-  {
-   "id": "h12",
-   "label": "故事十二",
-   "title": "洞穴裡的兩個月：沒有時鐘的日子變短了",
-   "file": "content/h12.html",
-   "part": "時間自由",
-   "short": "洞穴裡的兩個月"
-  },
-  {
-   "id": "h13",
-   "label": "故事十三",
-   "title": "從三十公尺掉下來：害怕的時候時間變慢了嗎",
-   "file": "content/h13.html",
-   "part": "時間自由",
-   "short": "從三十公尺掉下來"
-  },
-  {
-   "id": "h14",
-   "label": "故事十四",
-   "title": "四天的薪水：少上一天班的公司",
-   "file": "content/h14.html",
-   "part": "時間自由",
-   "short": "四天的薪水"
-  },
-  {
-   "id": "h15",
-   "label": "故事十五",
-   "title": "五點半的咖啡：郵局職員寫了四十七本小說",
-   "file": "content/h15.html",
-   "part": "時間自由",
-   "short": "五點半的咖啡"
-  },
-  {
-   "id": "h16",
-   "label": "故事十六",
-   "title": "二十三分鐘：你以為你只是看了一下",
-   "file": "content/h16.html",
-   "part": "時間自由",
-   "short": "二十三分鐘"
-  },
-  {
-   "id": "h17",
-   "label": "故事十七",
-   "title": "郵差的皇宮：一天一顆石頭",
-   "file": "content/h17.html",
-   "part": "時間自由",
-   "short": "郵差的皇宮"
-  },
-  {
-   "id": "h18",
-   "label": "故事十八",
-   "title": "塞內卡的信：其實我們的命不短",
-   "file": "content/h18.html",
-   "part": "時間自由",
-   "short": "塞內卡的信"
-  },
-  {
-   "id": "h19",
-   "label": "故事十九",
-   "title": "四十塊錢的兩個週末：買東西還是買時間",
-   "file": "content/h19.html",
-   "part": "時間自由",
-   "short": "四十塊錢的兩個週末"
-  },
-  {
-   "id": "h20",
-   "label": "故事二十",
-   "title": "國王的三個問題：什麼時候最重要",
-   "file": "content/h20.html",
-   "part": "時間自由",
-   "short": "國王的三個問題"
-  },
-  {
-   "id": "k1",
-   "label": "故事一",
-   "title": "沒救了的孩子：他聽見醫生在走廊說的話",
-   "file": "content/k1.html",
-   "part": "關係自由",
-   "short": "沒救了的孩子"
-  },
-  {
-   "id": "k2",
-   "label": "故事二",
-   "title": "被推下王座的孩子：為什麼老大特別累",
-   "file": "content/k2.html",
-   "part": "關係自由",
-   "short": "被推下王座的孩子"
-  },
-  {
-   "id": "k3",
-   "label": "故事三",
-   "title": "離開的那個晚上：九個人站了起來",
-   "file": "content/k3.html",
-   "part": "關係自由",
-   "short": "離開的那個晚上"
-  },
-  {
-   "id": "k4",
-   "label": "故事四",
-   "title": "一個問題：如果明天早上你的病好了",
-   "file": "content/k4.html",
-   "part": "關係自由",
-   "short": "一個問題"
-  },
-  {
-   "id": "k5",
-   "label": "故事五",
-   "title": "抬著驢子的父子：聽了每一個人的話",
-   "file": "content/k5.html",
-   "part": "關係自由",
-   "short": "抬著驢子的父子"
-  },
-  {
-   "id": "k6",
-   "label": "故事六",
-   "title": "鬧鐘是誰的功課：媽媽決定不叫他起床",
-   "file": "content/k6.html",
-   "part": "關係自由",
-   "short": "鬧鐘是誰的功課"
-  },
-  {
-   "id": "k7",
-   "label": "故事七",
-   "title": "你好聰明：一句稱讚讓孩子不敢再試",
-   "file": "content/k7.html",
-   "part": "關係自由",
-   "short": "你好聰明"
-  },
-  {
-   "id": "k8",
-   "label": "故事八",
-   "title": "去亞伯林的車：四個人都不想去",
-   "file": "content/k8.html",
-   "part": "關係自由",
-   "short": "去亞伯林的車"
-  },
-  {
-   "id": "k9",
-   "label": "故事九",
-   "title": "落選者的畫展：大家花錢進來笑他們",
-   "file": "content/k9.html",
-   "part": "關係自由",
-   "short": "落選者的畫展"
-  },
-  {
-   "id": "k10",
-   "label": "故事十",
-   "title": "妳管別人怎麼想：一枝鉛筆的故事",
-   "file": "content/k10.html",
-   "part": "關係自由",
-   "short": "妳管別人怎麼想"
-  },
-  {
-   "id": "k11",
-   "label": "故事十一",
-   "title": "沒有寄出去的信：林肯的抽屜",
-   "file": "content/k11.html",
-   "part": "關係自由",
-   "short": "沒有寄出去的信"
-  },
-  {
-   "id": "k12",
-   "label": "故事十二",
-   "title": "借一本書：讓敵人喜歡你的怪方法",
-   "file": "content/k12.html",
-   "part": "關係自由",
-   "short": "借一本書"
-  },
-  {
-   "id": "k13",
-   "label": "故事十三",
-   "title": "煩惱交換大會：每個人都把自己的帶回家",
-   "file": "content/k13.html",
-   "part": "關係自由",
-   "short": "煩惱交換大會"
-  },
-  {
-   "id": "k14",
-   "label": "故事十四",
-   "title": "泥巴裡的烏龜：莊子不要的工作",
-   "file": "content/k14.html",
-   "part": "關係自由",
-   "short": "泥巴裡的烏龜"
-  },
-  {
-   "id": "k15",
-   "label": "故事十五",
-   "title": "絕交信：罵完他，把兒子託給他",
-   "file": "content/k15.html",
-   "part": "關係自由",
-   "short": "絕交信"
-  },
-  {
-   "id": "k16",
-   "label": "故事十六",
-   "title": "電車旁的老太太：終於有一個好人",
-   "file": "content/k16.html",
-   "part": "關係自由",
-   "short": "電車旁的老太太"
-  },
-  {
-   "id": "k17",
-   "label": "故事十七",
-   "title": "十四天的藥方：每天想一件讓人高興的事",
-   "file": "content/k17.html",
-   "part": "關係自由",
-   "short": "十四天的藥方"
-  },
-  {
-   "id": "k18",
-   "label": "故事十八",
-   "title": "監獄門口的曼德拉：把恨留在裡面",
-   "file": "content/k18.html",
-   "part": "關係自由",
-   "short": "監獄門口的曼德拉"
-  },
-  {
-   "id": "k19",
-   "label": "故事十九",
-   "title": "老鼠樂園：不是藥太厲害，是籠子太空",
-   "file": "content/k19.html",
-   "part": "關係自由",
-   "short": "老鼠樂園"
-  },
-  {
-   "id": "k20",
-   "label": "故事二十",
-   "title": "八十年的答案：什麼樣的人過得最好",
-   "file": "content/k20.html",
-   "part": "關係自由",
-   "short": "八十年的答案"
-  },
-  {
-   "id": "m1",
-   "label": "故事一",
-   "title": "停不下來的老鼠：想要，不等於喜歡",
-   "file": "content/m1.html",
-   "part": "心靈自由",
-   "short": "停不下來的老鼠"
-  },
-  {
-   "id": "m2",
-   "label": "故事二",
-   "title": "中樂透的人：錢買得到什麼",
-   "file": "content/m2.html",
-   "part": "心靈自由",
-   "short": "中樂透的人"
-  },
-  {
-   "id": "m3",
-   "label": "故事三",
-   "title": "漁夫與觀光客：繞了一大圈",
-   "file": "content/m3.html",
-   "part": "心靈自由",
-   "short": "漁夫與觀光客"
-  },
-  {
-   "id": "m4",
-   "label": "故事四",
-   "title": "海勒的「夠了」：富翁沒有的東西",
-   "file": "content/m4.html",
-   "part": "心靈自由",
-   "short": "海勒的「夠了」"
-  },
-  {
-   "id": "m5",
-   "label": "故事五",
-   "title": "黃瓜與葡萄：原本好好的，為什麼突然不滿",
-   "file": "content/m5.html",
-   "part": "心靈自由",
-   "short": "黃瓜與葡萄"
-  },
-  {
-   "id": "m6",
-   "label": "故事六",
-   "title": "不開心的銀牌：只差 0.1 秒",
-   "file": "content/m6.html",
-   "part": "心靈自由",
-   "short": "不開心的銀牌"
-  },
-  {
-   "id": "m7",
-   "label": "故事七",
-   "title": "寧可電自己：十五分鐘的安靜",
-   "file": "content/m7.html",
-   "part": "心靈自由",
-   "short": "寧可電自己"
-  },
-  {
-   "id": "m8",
-   "label": "故事八",
-   "title": "會編故事的左腦：你的理由是真的嗎",
-   "file": "content/m8.html",
-   "part": "心靈自由",
-   "short": "會編故事的左腦"
-  },
-  {
-   "id": "m9",
-   "label": "故事九",
-   "title": "不逃的狗：讓狗倒下的不是痛",
-   "file": "content/m9.html",
-   "part": "心靈自由",
-   "short": "不逃的狗"
-  },
-  {
-   "id": "m10",
-   "label": "故事十",
-   "title": "迷信的鴿子：轉圈圈就會有飯吃",
-   "file": "content/m10.html",
-   "part": "心靈自由",
-   "short": "迷信的鴿子"
-  },
-  {
-   "id": "m11",
-   "label": "故事十一",
-   "title": "不要想白熊：越趕越不走的念頭",
-   "file": "content/m11.html",
-   "part": "心靈自由",
-   "short": "不要想白熊"
-  },
-  {
-   "id": "m12",
-   "label": "故事十二",
-   "title": "木桶裡的人：不要擋住我的太陽",
-   "file": "content/m12.html",
-   "part": "心靈自由",
-   "short": "木桶裡的人"
-  },
-  {
-   "id": "m13",
-   "label": "故事十三",
-   "title": "一件紅色的睡袍：是誰在用誰",
-   "file": "content/m13.html",
-   "part": "心靈自由",
-   "short": "一件紅色的睡袍"
-  },
-  {
-   "id": "m14",
-   "label": "故事十四",
-   "title": "斷掉的腿：奴隸教皇帝的一堂課",
-   "file": "content/m14.html",
-   "part": "心靈自由",
-   "short": "斷掉的腿"
-  },
-  {
-   "id": "m15",
-   "label": "故事十五",
-   "title": "一個人需要多少土地：太陽下山以前",
-   "file": "content/m15.html",
-   "part": "心靈自由",
-   "short": "一個人需要多少土地"
-  },
-  {
-   "id": "m16",
-   "label": "故事十六",
-   "title": "臉上的疤：別人真的在看你嗎",
-   "file": "content/m16.html",
-   "part": "心靈自由",
-   "short": "臉上的疤"
-  },
-  {
-   "id": "m17",
-   "label": "故事十七",
-   "title": "聚光燈：那件丟臉的衣服",
-   "file": "content/m17.html",
-   "part": "心靈自由",
-   "short": "聚光燈"
-  },
-  {
-   "id": "m18",
-   "label": "故事十八",
-   "title": "呼叫器響了：你現在快樂嗎",
-   "file": "content/m18.html",
-   "part": "心靈自由",
-   "short": "呼叫器響了"
-  },
-  {
-   "id": "m19",
-   "label": "故事十九",
-   "title": "打掃的房間：她們不知道自己在運動",
-   "file": "content/m19.html",
-   "part": "心靈自由",
-   "short": "打掃的房間"
-  },
-  {
-   "id": "m20",
-   "label": "故事二十",
-   "title": "湖邊的小屋：他用什麼來算錢",
-   "file": "content/m20.html",
-   "part": "心靈自由",
-   "short": "湖邊的小屋"
-  },
-  {
-   "id": "a1",
-   "label": "故事一",
-   "title": "絨布媽媽：有奶的，不一定是娘",
-   "file": "content/a1.html",
-   "part": "依附與愛",
-   "short": "絨布媽媽"
-  },
-  {
-   "id": "a2",
-   "label": "故事二",
-   "title": "跟著人走的小鵝：第一眼看到誰",
-   "file": "content/a2.html",
-   "part": "依附與愛",
-   "short": "跟著人走的小鵝"
-  },
-  {
-   "id": "a3",
-   "label": "故事三",
-   "title": "四十四個小偷：偷東西的孩子在找什麼",
-   "file": "content/a3.html",
-   "part": "依附與愛",
-   "short": "四十四個小偷"
-  },
-  {
-   "id": "a4",
-   "label": "故事四",
-   "title": "兩歲的蘿拉：太乖的孩子",
-   "file": "content/a4.html",
-   "part": "依附與愛",
-   "short": "兩歲的蘿拉"
-  },
-  {
-   "id": "a5",
-   "label": "故事五",
-   "title": "陌生人的房間：媽媽回來的那一刻",
-   "file": "content/a5.html",
-   "part": "依附與愛",
-   "short": "陌生人的房間"
-  },
-  {
-   "id": "a6",
-   "label": "故事六",
-   "title": "沒有表情的媽媽：兩分鐘就崩潰",
-   "file": "content/a6.html",
-   "part": "依附與愛",
-   "short": "沒有表情的媽媽"
-  },
-  {
-   "id": "a7",
-   "label": "故事七",
-   "title": "羅馬尼亞的孤兒：安靜的嬰兒房",
-   "file": "content/a7.html",
-   "part": "依附與愛",
-   "short": "羅馬尼亞的孤兒"
-  },
-  {
-   "id": "a8",
-   "label": "故事八",
-   "title": "報紙上的愛情測驗：三種愛人的方式",
-   "file": "content/a8.html",
-   "part": "依附與愛",
-   "short": "報紙上的愛情測驗"
-  },
-  {
-   "id": "a9",
-   "label": "故事九",
-   "title": "牽手的力量：誰的手都有用嗎",
-   "file": "content/a9.html",
-   "part": "依附與愛",
-   "short": "牽手的力量"
-  },
-  {
-   "id": "a10",
-   "label": "故事十",
-   "title": "後來才有的安全感：猴子醫生",
-   "file": "content/a10.html",
-   "part": "依附與愛",
-   "short": "後來才有的安全感"
-  },
-  {
-   "id": "a11",
-   "label": "故事十一",
-   "title": "懸崖上的寶寶：他先看媽媽的臉",
-   "file": "content/a11.html",
-   "part": "依附與愛",
-   "short": "懸崖上的寶寶"
-  },
-  {
-   "id": "a12",
-   "label": "故事十二",
-   "title": "保母走了：發明依附理論的那個小男孩",
-   "file": "content/a12.html",
-   "part": "依附與愛",
-   "short": "保母走了"
-  },
-  {
-   "id": "a13",
-   "label": "故事十三",
-   "title": "那條破毯子：媽媽不在的時候",
-   "file": "content/a13.html",
-   "part": "依附與愛",
-   "short": "那條破毯子"
-  },
-  {
-   "id": "a14",
-   "label": "故事十四",
-   "title": "防空洞裡的孩子：炸彈和離開媽媽，哪一個比較可怕",
-   "file": "content/a14.html",
-   "part": "依附與愛",
-   "short": "防空洞裡的孩子"
-  },
-  {
-   "id": "a15",
-   "label": "故事十五",
-   "title": "監獄裡的寶寶：乾淨的房間和吵鬧的房間",
-   "file": "content/a15.html",
-   "part": "依附與愛",
-   "short": "監獄裡的寶寶"
-  },
-  {
-   "id": "a16",
-   "label": "故事十六",
-   "title": "烏干達的媽媽：她坐在泥巴屋裡看懂了愛",
-   "file": "content/a16.html",
-   "part": "依附與愛",
-   "short": "烏干達的媽媽"
-  },
-  {
-   "id": "a17",
-   "label": "故事十七",
-   "title": "狗的陌生人房間：主人在，牠就敢去玩",
-   "file": "content/a17.html",
-   "part": "依附與愛",
-   "short": "狗的陌生人房間"
-  },
-  {
-   "id": "a18",
-   "label": "故事十八",
-   "title": "還沒出生就知道的答案：一個小時的訪問",
-   "file": "content/a18.html",
-   "part": "依附與愛",
-   "short": "還沒出生就知道的答案"
-  },
-  {
-   "id": "a19",
-   "label": "故事十九",
-   "title": "袋鼠媽媽：沒有保溫箱的那一天",
-   "file": "content/a19.html",
-   "part": "依附與愛",
-   "short": "袋鼠媽媽"
-  },
-  {
-   "id": "a20",
-   "label": "故事二十",
-   "title": "機場的擁抱：捨不得的人都在做什麼",
-   "file": "content/a20.html",
-   "part": "依附與愛",
-   "short": "機場的擁抱"
-  },
-  {
-   "id": "r1",
-   "label": "故事一",
-   "title": "鹽礦裡的樹枝：你愛上的是誰",
-   "file": "content/r1.html",
-   "part": "親密關係",
-   "short": "鹽礦裡的樹枝"
-  },
-  {
-   "id": "r2",
-   "label": "故事二",
-   "title": "三十六個問題：四十五分鐘能靠多近",
-   "file": "content/r2.html",
-   "part": "親密關係",
-   "short": "三十六個問題"
-  },
-  {
-   "id": "r3",
-   "label": "故事三",
-   "title": "黑房間裡的一小時：看不見的時候，我們做了什麼",
-   "file": "content/r3.html",
-   "part": "親密關係",
-   "short": "黑房間裡的一小時"
-  },
-  {
-   "id": "r4",
-   "label": "故事四",
-   "title": "石頭裡的人：好的伴侶是雕刻家",
-   "file": "content/r4.html",
-   "part": "親密關係",
-   "short": "石頭裡的人"
-  },
-  {
-   "id": "r5",
-   "label": "故事五",
-   "title": "愛情實驗室：一句「你看，有一隻鳥」",
-   "file": "content/r5.html",
-   "part": "親密關係",
-   "short": "愛情實驗室"
-  },
-  {
-   "id": "r6",
-   "label": "故事六",
-   "title": "追的人與逃的人：一場沒有人想跳的舞",
-   "file": "content/r6.html",
-   "part": "親密關係",
-   "short": "追的人與逃的人"
-  },
-  {
-   "id": "r7",
-   "label": "故事七",
-   "title": "誰洗的碗比較多：加起來超過一百的帳",
-   "file": "content/r7.html",
-   "part": "親密關係",
-   "short": "誰洗的碗比較多"
-  },
-  {
-   "id": "r8",
-   "label": "故事八",
-   "title": "好消息：他升官了，你說了什麼",
-   "file": "content/r8.html",
-   "part": "親密關係",
-   "short": "好消息"
-  },
-  {
-   "id": "r9",
-   "label": "故事九",
-   "title": "綁在一起的夫妻：別讓日子變成錄影帶",
-   "file": "content/r9.html",
-   "part": "親密關係",
-   "short": "綁在一起的夫妻"
-  },
-  {
-   "id": "r10",
-   "label": "故事十",
-   "title": "七分鐘的旁觀者：站在天花板上看吵架",
-   "file": "content/r10.html",
-   "part": "親密關係",
-   "short": "七分鐘的旁觀者"
-  },
-  {
-   "id": "r11",
-   "label": "故事十一",
-   "title": "最後一塊八毛七：兩份沒有用的禮物",
-   "file": "content/r11.html",
-   "part": "親密關係",
-   "short": "最後一塊八毛七"
-  },
-  {
-   "id": "r12",
-   "label": "故事十二",
-   "title": "搬不動的床：二十年後怎麼認出你",
-   "file": "content/r12.html",
-   "part": "親密關係",
-   "short": "搬不動的床"
-  },
-  {
-   "id": "r13",
-   "label": "故事十三",
-   "title": "海馬的早晨：每天跳六分鐘的舞",
-   "file": "content/r13.html",
-   "part": "親密關係",
-   "short": "海馬的早晨"
-  },
-  {
-   "id": "r14",
-   "label": "故事十四",
-   "title": "草原上的田鼠：為什麼牠不想走",
-   "file": "content/r14.html",
-   "part": "親密關係",
-   "short": "草原上的田鼠"
-  },
-  {
-   "id": "r15",
-   "label": "故事十五",
-   "title": "公園裡的飛盤：四分鐘的冷落",
-   "file": "content/r15.html",
-   "part": "親密關係",
-   "short": "公園裡的飛盤"
-  },
-  {
-   "id": "r16",
-   "label": "故事十六",
-   "title": "二十年後的心跳：有些煙火沒有熄",
-   "file": "content/r16.html",
-   "part": "親密關係",
-   "short": "二十年後的心跳"
-  },
-  {
-   "id": "r17",
-   "label": "故事十七",
-   "title": "差點離婚的婚姻專家：月曆上的笑臉",
-   "file": "content/r17.html",
-   "part": "親密關係",
-   "short": "差點離婚的婚姻專家"
-  },
-  {
-   "id": "r18",
-   "label": "故事十八",
-   "title": "五歲的小偵探：大人為什麼不說真話",
-   "file": "content/r18.html",
-   "part": "親密關係",
-   "short": "五歲的小偵探"
-  },
-  {
-   "id": "r19",
-   "label": "故事十九",
-   "title": "兩隻刺蝟：剛剛好的距離",
-   "file": "content/r19.html",
-   "part": "親密關係",
-   "short": "兩隻刺蝟"
-  },
-  {
-   "id": "r20",
-   "label": "故事二十",
-   "title": "為什麼他覺得她不漂亮：看不見的保護罩",
-   "file": "content/r20.html",
-   "part": "親密關係",
-   "short": "為什麼他覺得她不漂亮"
-  },
-  {
-   "id": "e1",
-   "label": "故事一",
-   "title": "騎象人與大象：你以為韁繩在你手上",
-   "file": "content/e1.html",
-   "part": "大象與本能",
-   "short": "騎象人與大象"
-  },
-  {
-   "id": "e2",
-   "label": "故事二",
-   "title": "假的鳥蛋：越假，越想要",
-   "file": "content/e2.html",
-   "part": "大象與本能",
-   "short": "假的鳥蛋"
-  },
-  {
-   "id": "e3",
-   "label": "故事三",
-   "title": "沙漠裡的皮馬族：會存糧的身體",
-   "file": "content/e3.html",
-   "part": "大象與本能",
-   "short": "沙漠裡的皮馬族"
-  },
-  {
-   "id": "e4",
-   "label": "故事四",
-   "title": "不會害怕的女人：害怕是用來做什麼的",
-   "file": "content/e4.html",
-   "part": "大象與本能",
-   "short": "不會害怕的女人"
-  },
-  {
-   "id": "e5",
-   "label": "故事五",
-   "title": "狒狒的十年和平：壞脾氣是天生的嗎",
-   "file": "content/e5.html",
-   "part": "大象與本能",
-   "short": "狒狒的十年和平"
-  },
-  {
-   "id": "e6",
-   "label": "故事六",
-   "title": "沒有感覺的艾略特：最理性的人",
-   "file": "content/e6.html",
-   "part": "大象與本能",
-   "short": "沒有感覺的艾略特"
-  },
-  {
-   "id": "e7",
-   "label": "故事七",
-   "title": "吊橋上的心跳：你以為那是愛",
-   "file": "content/e7.html",
-   "part": "大象與本能",
-   "short": "吊橋上的心跳"
-  },
-  {
-   "id": "e8",
-   "label": "故事八",
-   "title": "一顆棉花糖：孩子怎麼跟大象相處",
-   "file": "content/e8.html",
-   "part": "大象與本能",
-   "short": "一顆棉花糖"
-  },
-  {
-   "id": "e9",
-   "label": "故事九",
-   "title": "克利派與康丁斯基派：人有多容易分成兩邊",
-   "file": "content/e9.html",
-   "part": "大象與本能",
-   "short": "克利派與康丁斯基派"
-  },
-  {
-   "id": "e10",
-   "label": "故事十",
-   "title": "鮭魚回家：這是誰的願望",
-   "file": "content/e10.html",
-   "part": "大象與本能",
-   "short": "鮭魚回家"
-  },
-  {
-   "id": "e11",
-   "label": "故事十一",
-   "title": "蛇與花：沒看過也會學得很快的怕",
-   "file": "content/e11.html",
-   "part": "大象與本能",
-   "short": "蛇與花"
-  },
-  {
-   "id": "e12",
-   "label": "故事十二",
-   "title": "乾淨的蟑螂：明明知道還是喝不下去",
-   "file": "content/e12.html",
-   "part": "大象與本能",
-   "short": "乾淨的蟑螂"
-  },
-  {
-   "id": "e13",
-   "label": "故事十三",
-   "title": "夏令營的戰爭：十一歲男孩怎麼變成敵人",
-   "file": "content/e13.html",
-   "part": "大象與本能",
-   "short": "夏令營的戰爭"
-  },
-  {
-   "id": "e14",
-   "label": "故事十四",
-   "title": "三條線：明明是錯的，我也跟著說對",
-   "file": "content/e14.html",
-   "part": "大象與本能",
-   "short": "三條線"
-  },
-  {
-   "id": "e15",
-   "label": "故事十五",
-   "title": "孔雀的尾巴：讓達爾文想吐的東西",
-   "file": "content/e15.html",
-   "part": "大象與本能",
-   "short": "孔雀的尾巴"
-  },
-  {
-   "id": "e16",
-   "label": "故事十六",
-   "title": "黑猩猩的王位：打贏了也睡不好",
-   "file": "content/e16.html",
-   "part": "大象與本能",
-   "short": "黑猩猩的王位"
-  },
-  {
-   "id": "e17",
-   "label": "故事十七",
-   "title": "互相理毛：我們為什麼愛聊八卦",
-   "file": "content/e17.html",
-   "part": "大象與本能",
-   "short": "互相理毛"
-  },
-  {
-   "id": "e18",
-   "label": "故事十八",
-   "title": "走錯方向的海龜：很亮的地方不是大海",
-   "file": "content/e18.html",
-   "part": "大象與本能",
-   "short": "走錯方向的海龜"
-  },
-  {
-   "id": "e19",
-   "label": "故事十九",
-   "title": "不怕貓的老鼠：是誰在開車",
-   "file": "content/e19.html",
-   "part": "大象與本能",
-   "short": "不怕貓的老鼠"
-  },
-  {
-   "id": "e20",
-   "label": "故事二十",
-   "title": "綁在桅杆上的英雄：他知道自己擋不住",
-   "file": "content/e20.html",
-   "part": "大象與本能",
-   "short": "綁在桅杆上的英雄"
-  },
-  {
-   "id": "n1",
-   "label": "故事一",
-   "title": "蓋吉的鐵棍：他活下來了，但不是他了",
-   "file": "content/n1.html",
-   "part": "腦神經科學",
-   "short": "蓋吉的鐵棍"
-  },
-  {
-   "id": "n2",
-   "label": "故事二",
-   "title": "永遠的現在：只能活三十秒的人",
-   "file": "content/n2.html",
-   "part": "腦神經科學",
-   "short": "永遠的現在"
-  },
-  {
-   "id": "n3",
-   "label": "故事三",
-   "title": "看不見的大猩猩：你以為你都看到了",
-   "file": "content/n3.html",
-   "part": "腦神經科學",
-   "short": "看不見的大猩猩"
-  },
-  {
-   "id": "n4",
-   "label": "故事四",
-   "title": "倫敦的司機：把兩萬五千條街裝進腦袋",
-   "file": "content/n4.html",
-   "part": "腦神經科學",
-   "short": "倫敦的司機"
-  },
-  {
-   "id": "n5",
-   "label": "故事五",
-   "title": "幻肢與鏡子：那隻不存在的手好痛",
-   "file": "content/n5.html",
-   "part": "腦神經科學",
-   "short": "幻肢與鏡子"
-  },
-  {
-   "id": "n6",
-   "label": "故事六",
-   "title": "把太太當成帽子的人：他看得見，卻認不出來",
-   "file": "content/n6.html",
-   "part": "腦神經科學",
-   "short": "把太太當成帽子的人"
-  },
-  {
-   "id": "n7",
-   "label": "故事七",
-   "title": "看不見，卻閃得過：盲人走過堆滿箱子的走廊",
-   "file": "content/n7.html",
-   "part": "腦神經科學",
-   "short": "看不見，卻閃得過"
-  },
-  {
-   "id": "n8",
-   "label": "故事八",
-   "title": "橡膠做的手：三分鐘就能騙走你的身體",
-   "file": "content/n8.html",
-   "part": "腦神經科學",
-   "short": "橡膠做的手"
-  },
-  {
-   "id": "n9",
-   "label": "故事九",
-   "title": "只會說「唐」的人：一個字打開了大腦",
-   "file": "content/n9.html",
-   "part": "腦神經科學",
-   "short": "只會說「唐」的人"
-  },
-  {
-   "id": "n10",
-   "label": "故事十",
-   "title": "兩個人，一個獎：腦袋裡是一張網，還是一片森林",
-   "file": "content/n10.html",
-   "part": "腦神經科學",
-   "short": "兩個人，一個獎"
-  },
-  {
-   "id": "n11",
-   "label": "故事十一",
-   "title": "猴子與花生：看別人做，心裡也在做",
-   "file": "content/n11.html",
-   "part": "腦神經科學",
-   "short": "猴子與花生"
-  },
-  {
-   "id": "n12",
-   "label": "故事十二",
-   "title": "修女的大腦：六十年前的一篇作文",
-   "file": "content/n12.html",
-   "part": "腦神經科學",
-   "short": "修女的大腦"
-  },
-  {
-   "id": "n13",
-   "label": "故事十三",
-   "title": "倒過來的世界：戴著眼鏡過了八天",
-   "file": "content/n13.html",
-   "part": "腦神經科學",
-   "short": "倒過來的世界"
-  },
-  {
-   "id": "n14",
-   "label": "故事十四",
-   "title": "不用手的鋼琴課：光用想的也算數",
-   "file": "content/n14.html",
-   "part": "腦神經科學",
-   "short": "不用手的鋼琴課"
-  },
-  {
-   "id": "n15",
-   "label": "故事十五",
-   "title": "中風那天早上：一位腦科學家看著自己的腦停下來",
-   "file": "content/n15.html",
-   "part": "腦神經科學",
-   "short": "中風那天早上"
-  },
-  {
-   "id": "n16",
-   "label": "故事十六",
-   "title": "冒充的媽媽：臉一樣，感覺不一樣",
-   "file": "content/n16.html",
-   "part": "腦神經科學",
-   "short": "冒充的媽媽"
-  },
-  {
-   "id": "n17",
-   "label": "故事十七",
-   "title": "夢裡的青蛙：半夜三點的諾貝爾獎",
-   "file": "content/n17.html",
-   "part": "腦神經科學",
-   "short": "夢裡的青蛙"
-  },
-  {
-   "id": "n18",
-   "label": "故事十八",
-   "title": "和尚的大腦：兩百五十六條線",
-   "file": "content/n18.html",
-   "part": "腦神經科學",
-   "short": "和尚的大腦"
-  },
-  {
-   "id": "n19",
-   "label": "故事十九",
-   "title": "零點三秒以前：是誰決定要動手指",
-   "file": "content/n19.html",
-   "part": "腦神經科學",
-   "short": "零點三秒以前"
-  },
-  {
-   "id": "n20",
-   "label": "故事二十",
-   "title": "晚上的洗碗機：睡覺的時候大腦在做什麼",
-   "file": "content/n20.html",
-   "part": "腦神經科學",
-   "short": "晚上的洗碗機"
-  },
-  {
-   "id": "t1",
-   "label": "故事一",
-   "title": "圖書館裡找不到的書：被忘記的傷",
-   "file": "content/t1.html",
-   "part": "創傷與身體",
-   "short": "圖書館裡找不到的書"
-  },
-  {
-   "id": "t2",
-   "label": "故事二",
-   "title": "藏在手心裡的針：身體記得，你不記得",
-   "file": "content/t2.html",
-   "part": "創傷與身體",
-   "short": "藏在手心裡的針"
-  },
-  {
-   "id": "t3",
-   "label": "故事三",
-   "title": "伊蓮的空床：停在那一夜的人",
-   "file": "content/t3.html",
-   "part": "創傷與身體",
-   "short": "伊蓮的空床"
-  },
-  {
-   "id": "t4",
-   "label": "故事四",
-   "title": "門縫裡的水：巴夫洛夫的狗與洪水",
-   "file": "content/t4.html",
-   "part": "創傷與身體",
-   "short": "門縫裡的水"
-  },
-  {
-   "id": "t5",
-   "label": "故事五",
-   "title": "被埋起來的校車：自己挖出來的男孩",
-   "file": "content/t5.html",
-   "part": "創傷與身體",
-   "short": "被埋起來的校車"
-  },
-  {
-   "id": "t6",
-   "label": "故事六",
-   "title": "減肥門診的祕密：體重是一道牆",
-   "file": "content/t6.html",
-   "part": "創傷與身體",
-   "short": "減肥門診的祕密"
-  },
-  {
-   "id": "t7",
-   "label": "故事七",
-   "title": "會舔孩子的老鼠媽媽：愛會寫進身體裡",
-   "file": "content/t7.html",
-   "part": "創傷與身體",
-   "short": "會舔孩子的老鼠媽媽"
-  },
-  {
-   "id": "t8",
-   "label": "故事八",
-   "title": "公園裡的散步：眼睛動了，心也動了",
-   "file": "content/t8.html",
-   "part": "創傷與身體",
-   "short": "公園裡的散步"
-  },
-  {
-   "id": "t9",
-   "label": "故事九",
-   "title": "寫下來的人：十五分鐘的祕密",
-   "file": "content/t9.html",
-   "part": "創傷與身體",
-   "short": "寫下來的人"
-  },
-  {
-   "id": "t10",
-   "label": "故事十",
-   "title": "考艾島的孩子：打不倒的三分之一",
-   "file": "content/t10.html",
-   "part": "創傷與身體",
-   "short": "考艾島的孩子"
-  },
-  {
-   "id": "t11",
-   "label": "故事十一",
-   "title": "斑馬不會胃潰瘍：獅子走了以後",
-   "file": "content/t11.html",
-   "part": "創傷與身體",
-   "short": "斑馬不會胃潰瘍"
-  },
-  {
-   "id": "t12",
-   "label": "故事十二",
-   "title": "畫了一張彈簧床：五歲男孩的第二天",
-   "file": "content/t12.html",
-   "part": "創傷與身體",
-   "short": "畫了一張彈簧床"
-  },
-  {
-   "id": "t13",
-   "label": "故事十三",
-   "title": "同一場車禍的兩個人：一個停不下來，一個沒有感覺",
-   "file": "content/t13.html",
-   "part": "創傷與身體",
-   "short": "同一場車禍的兩個人"
-  },
-  {
-   "id": "t14",
-   "label": "故事十四",
-   "title": "敲牆的密碼：黑暗裡的一句晚安",
-   "file": "content/t14.html",
-   "part": "創傷與身體",
-   "short": "敲牆的密碼"
-  },
-  {
-   "id": "t15",
-   "label": "故事十五",
-   "title": "奶奶的長椅：木頭椅子上的醫生",
-   "file": "content/t15.html",
-   "part": "創傷與身體",
-   "short": "奶奶的長椅"
-  },
-  {
-   "id": "t16",
-   "label": "故事十六",
-   "title": "演莎士比亞的少年：借別人的話說自己的痛",
-   "file": "content/t16.html",
-   "part": "創傷與身體",
-   "short": "演莎士比亞的少年"
-  },
-  {
-   "id": "t17",
-   "label": "故事十七",
-   "title": "金色的裂縫：破掉的茶碗",
-   "file": "content/t17.html",
-   "part": "創傷與身體",
-   "short": "金色的裂縫"
-  },
-  {
-   "id": "t18",
-   "label": "故事十八",
-   "title": "櫻花的味道：沒有經歷過的害怕",
-   "file": "content/t18.html",
-   "part": "創傷與身體",
-   "short": "櫻花的味道"
-  },
-  {
-   "id": "t19",
-   "label": "故事十九",
-   "title": "搬回自己的身體：她感覺不到自己的腳",
-   "file": "content/t19.html",
-   "part": "創傷與身體",
-   "short": "搬回自己的身體"
-  },
-  {
-   "id": "t20",
-   "label": "故事二十",
-   "title": "縫在大衣裡的稿子：最後的那一點自由",
-   "file": "content/t20.html",
-   "part": "創傷與身體",
-   "short": "縫在大衣裡的稿子"
-  },
-  {
-   "id": "g1",
-   "label": "故事一",
-   "title": "兩個囚犯：聰明人為什麼一起輸",
-   "file": "content/g1.html",
-   "part": "博弈論",
-   "short": "兩個囚犯"
-  },
-  {
-   "id": "g2",
-   "label": "故事二",
-   "title": "最簡單的贏家：四行字打敗所有高手",
-   "file": "content/g2.html",
-   "part": "博弈論",
-   "short": "最簡單的贏家"
-  },
-  {
-   "id": "g3",
-   "label": "故事三",
-   "title": "壕溝裡的聖誕節：敵人為什麼不想開槍",
-   "file": "content/g3.html",
-   "part": "博弈論",
-   "short": "壕溝裡的聖誕節"
-  },
-  {
-   "id": "g4",
-   "label": "故事四",
-   "title": "一塊錢的拍賣：越輸越不能停",
-   "file": "content/g4.html",
-   "part": "博弈論",
-   "short": "一塊錢的拍賣"
-  },
-  {
-   "id": "g5",
-   "label": "故事五",
-   "title": "金球遊戲：我一定會背叛你",
-   "file": "content/g5.html",
-   "part": "博弈論",
-   "short": "金球遊戲"
-  },
-  {
-   "id": "g6",
-   "label": "故事六",
-   "title": "叢林裡的分錢遊戲：為什麼有人不要免費的錢",
-   "file": "content/g6.html",
-   "part": "博弈論",
-   "short": "叢林裡的分錢遊戲"
-  },
-  {
-   "id": "g7",
-   "label": "故事七",
-   "title": "抽籤的漁夫：誰說大家一定會搶光",
-   "file": "content/g7.html",
-   "part": "博弈論",
-   "short": "抽籤的漁夫"
-  },
-  {
-   "id": "g8",
-   "label": "故事八",
-   "title": "會借血的蝙蝠：最好的存款在哪裡",
-   "file": "content/g8.html",
-   "part": "博弈論",
-   "short": "會借血的蝙蝠"
-  },
-  {
-   "id": "g9",
-   "label": "故事九",
-   "title": "綁了結的繩子：核子戰爭前的那一天",
-   "file": "content/g9.html",
-   "part": "博弈論",
-   "short": "綁了結的繩子"
-  },
-  {
-   "id": "g10",
-   "label": "故事十",
-   "title": "鑽石街的握手：不用合約的生意",
-   "file": "content/g10.html",
-   "part": "博弈論",
-   "short": "鑽石街的握手"
-  },
-  {
-   "id": "g11",
-   "label": "故事十一",
-   "title": "紐約車站的約會：沒有約好也會遇見",
-   "file": "content/g11.html",
-   "part": "博弈論",
-   "short": "紐約車站的約會"
-  },
-  {
-   "id": "g12",
-   "label": "故事十二",
-   "title": "檸檬車：好東西為什麼會不見",
-   "file": "content/g12.html",
-   "part": "博弈論",
-   "short": "檸檬車"
-  },
-  {
-   "id": "g13",
-   "label": "故事十三",
-   "title": "遲到的罰款：三塊錢買走了不好意思",
-   "file": "content/g13.html",
-   "part": "博弈論",
-   "short": "遲到的罰款"
-  },
-  {
-   "id": "g14",
-   "label": "故事十四",
-   "title": "砸掉鍋子的將軍：沒有退路的力氣",
-   "file": "content/g14.html",
-   "part": "博弈論",
-   "short": "砸掉鍋子的將軍"
-  },
-  {
-   "id": "g15",
-   "label": "故事十五",
-   "title": "所羅門王的劍：讓說謊的人自己站出來",
-   "file": "content/g15.html",
-   "part": "博弈論",
-   "short": "所羅門王的劍"
-  },
-  {
-   "id": "g16",
-   "label": "故事十六",
-   "title": "猜一個數字：你比別人多想了幾步",
-   "file": "content/g16.html",
-   "part": "博弈論",
-   "short": "猜一個數字"
-  },
-  {
-   "id": "g17",
-   "label": "故事十七",
-   "title": "老鼠尾巴：你要什麼，就會得到什麼",
-   "file": "content/g17.html",
-   "part": "博弈論",
-   "short": "老鼠尾巴"
-  },
-  {
-   "id": "g18",
-   "label": "故事十八",
-   "title": "清潔魚：有人在看的時候",
-   "file": "content/g18.html",
-   "part": "博弈論",
-   "short": "清潔魚"
-  },
-  {
-   "id": "g19",
-   "label": "故事十九",
-   "title": "兩個賣冰的：為什麼大家都擠在中間",
-   "file": "content/g19.html",
-   "part": "博弈論",
-   "short": "兩個賣冰的"
-  },
-  {
-   "id": "g20",
-   "label": "故事二十",
-   "title": "一顆腎臟救了一串人：把死路接成一條長鏈",
-   "file": "content/g20.html",
-   "part": "博弈論",
-   "short": "一顆腎臟救了一串人"
   }
  ]
 }

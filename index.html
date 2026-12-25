@@ -6,12 +6,12 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>老陳說故事</title>
-<meta name="description" content="老陳說故事：從成功學、心理學、腦神經科學到博弈論，一個完整的故事，一個簡單的道理。免費閱讀。">
+<meta name="description" content="老陳說故事：一百個從谷底走回來的逆襲故事。完整的過程，真實的人。免費閱讀。">
 <link rel="canonical" href="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="老陳說故事">
 <meta property="og:title" content="老陳說故事">
-<meta property="og:description" content="老陳說故事：從成功學、心理學、腦神經科學到博弈論，一個完整的故事，一個簡單的道理。免費閱讀。">
+<meta property="og:description" content="老陳說故事：一百個從谷底走回來的逆襲故事。完整的過程，真實的人。免費閱讀。">
 <meta property="og:url" content="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:image" content="https://yilungchen-prog.github.io/success-notes/icons/og.png?v=3">
 <meta property="og:image:width" content="1200">
@@ -531,7 +531,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261226-0425';
+  var APP_VER = '20261226-0500';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -597,12 +597,12 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     });
     var home = document.createElement('section');
     home.className = 'chapter home'; home.setAttribute('data-ch', 'home'); home.hidden = true;
-    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">財富・時間・關係・心靈自由</span></h1><p class="cover-sub">一個故事，一個簡單的道理</p>' +
-      '<div class="core"><p class="core-h">先聽一個完整的故事，再帶走一個簡單的道理。</p><p>從財富、時間、關係到心靈，收集讓人想一想的故事，慢慢找到屬於自己的<a href="#w1">自由</a>。</p></div>' +
-      '<div class="cover-act"><a class="btn pri" href="#w1">開始讀故事</a><span id="resume"></span><a class="btn" href="#dict">名詞辭典與入門問答</a></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
+    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">一百個逆襲故事</span></h1><p class="cover-sub">他們是怎麼從谷底走回來的？</p>' +
+      '<div class="core"><p class="core-h">每個人都看過他們成功的樣子，很少人看過中間那一段。</p><p>這裡收集一百個人的故事，把中間那一段慢慢說完。</p></div>' +
+      '<div class="cover-act"><a class="btn pri" href="#o1">開始讀故事</a><span id="resume"></span></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = {"成功學": "從接任務、定目標、做準備，到備案、準時與檢討，一套新人馬上用得上的做事流程。", "逆襲人生": "破產、落榜、被裁員、被退稿，後來呢？二十個名人從谷底走回來的完整故事。", "逆襲・溫暖的手": "每一個從谷底爬起來的人，旁邊常常站著另一個人。二十個有貴人、有家人、有眼淚的逆襲故事。", "逆襲・身體": "失去手、失去腳、失去聲音以後，人還剩下什麼？二十個把剩下的那一半活到最亮的人。", "逆襲・白手起家": "兩手空空、被騙光、被火燒光，然後呢？二十個從零開始的生意人。", "逆襲・不被看好": "太老、太小、太笨、太奇怪。二十個所有人都說不行的人。", "財富自由": "錢要怎麼樣才會替你工作，讓你睡覺的時候也在前進？關於財富、槓桿、複利和知足的故事。", "時間自由": "省下來的時間到哪裡去了？怎麼樣把自己的一天要回來？", "關係自由": "不活在別人的期待裡，也不把別人推開。用阿德勒的眼睛，看人跟人之間的煩惱，再加上一點納瓦爾。", "心靈自由": "為什麼有了錢、有了時間，心還是不自由？", "依附與愛": "人為什麼需要愛、為什麼怕被丟下？從絨布媽媽開始，看懂心裡那條看不見的線。", "親密關係": "從月亮很圓，到看見彼此原來的樣子。兩個人在一起，到底發生了什麼事？", "大象與本能": "我們心裡有一頭大象，牠還活在幾萬年前。看看本能怎麼替我們做決定，這也是「無明」的來源之一。", "腦神經科學": "你看見的、記得的、相信的，都是大腦做出來的。走進腦袋裡，看看「我」是怎麼來的。", "創傷與身體": "心靈的傷，身體會記住。如果讀到一半覺得難受，先停下來沒關係；放不下的舊傷，值得找專業的人陪你一起走。", "博弈論": "一群自私的人，怎麼樣才能好好合作？關於信任、吵架和長久關係的故事。"};
+    var DESC = {"逆襲人生": "破產、落榜、被裁員、被退稿，後來呢？二十個名人從谷底走回來的完整故事。", "溫暖的手": "每一個從谷底爬起來的人，旁邊常常站著另一個人。二十個有貴人、有家人、有眼淚的逆襲故事。", "身體": "失去手、失去腳、失去聲音以後，人還剩下什麼？二十個把剩下的那一半活到最亮的人。", "白手起家": "兩手空空、被騙光、被火燒光，然後呢？二十個從零開始的生意人。", "不被看好": "太老、太小、太笨、太奇怪。二十個所有人都說不行的人。"};
     parts.forEach(function (pt) {
       hh += '<div class="home-part"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
@@ -615,11 +615,9 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     var partsHtml = '<a class="part-btn home-btn" href="#home" data-p="home">首頁</a>';
     parts.forEach(function (pt) { partsHtml += '<button type="button" class="part-btn" data-p="' + pt + '">' + pt + '</button>'; });
     if (topics.length) partsHtml += '<a class="part-btn dict-btn" href="#topics" data-p="topics">主題</a>';
-    partsHtml += '<a class="part-btn dict-btn" href="#dict" data-p="dict">辭典</a>';
     $('#parts').innerHTML = partsHtml;
     $('#parts').addEventListener('click', function (e) { var b = e.target.closest('button.part-btn'); if (b) showPart(b.getAttribute('data-p')); });
     main.insertAdjacentHTML('beforeend', '<footer>老陳說故事 · 左右滑動可切換章節<br><span class="lic">本站內容採 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY 4.0</a> 授權，歡迎自由連結、轉載、分享，請註明出處「老陳說故事」。免費閱讀，不收費。</span></footer>');
-    tabsHtml += '<a class="tab dtab" href="#dict-1" data-ch="dict-1" data-part="辭典"><small>一</small><b>名詞辭典</b></a><a class="tab dtab" href="#dict-2" data-ch="dict-2" data-part="辭典"><small>二</small><b>入門問答</b></a>';
     topics.forEach(function (t, i) { tabsHtml += '<a class="tab ttab" href="#topics-' + (i + 1) + '" data-ch="topics-' + (i + 1) + '" data-part="主題"><small>' + (i + 1) + '</small><b>' + t.title.split('（')[0].split('：')[0] + '</b></a>'; });
     $('#tabs').innerHTML = tabsHtml; $('#toclist').innerHTML = tocHtml;
     secs = $$('.chapter'); ids = secs.map(function (s) { return s.getAttribute('data-ch'); });
@@ -627,7 +625,6 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     var tsec = topics.length ? buildTopics() : null; if (tsec) main.insertBefore(tsec, main.querySelector('footer'));
     var dict = buildDict(); main.insertBefore(dict, main.querySelector('footer'));
     if (tsec) { tocHtml += '<li class="toc-part">主題</li><li><a class="tc" href="#topics"><span>主題</span>按主題找章節</a><ol>' + topics.map(function (t, i) { return '<li><a href="#topics-' + (i + 1) + '">' + (i + 1) + '、' + esc(t.title) + '</a></li>'; }).join('') + '</ol></li>'; }
-    tocHtml += '<li class="toc-part">工具</li><li><a class="tc" href="#dict"><span>辭典</span>名詞辭典與入門問答</a><ol><li><a href="#dict-1">一、名詞辭典</a></li><li><a href="#dict-2">二、入門問答</a></li></ol></li>';
     $('#toclist').innerHTML = tocHtml;
     secs = $$('.chapter'); ids = secs.map(function (s) { return s.getAttribute('data-ch'); });
     secs.forEach(function (s) { if (s !== dict && s !== tsec) { labelize(s); suttaLinks(s); xrefs(s); terms(s); keywords(s); } });
@@ -816,11 +813,11 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   function feedbackBox(label) {
     if (!FORM_URL) return '';
     var u = FORM_URL + '?usp=pp_url' + (FORM_CH_ENTRY && label ? '&' + FORM_CH_ENTRY + '=' + encodeURIComponent(label) : '');
-    return '<div class="fb"><div class="fb-t">有意見或問題？告訴老陳</div><p>覺得哪裡寫錯、看不懂，或有問題想問，都歡迎留言。不用登入，也可以匿名。好的問題會整理進辭典的問答區。</p>' +
+    return '<div class="fb"><div class="fb-t">有意見或問題？告訴老陳</div><p>覺得哪裡寫錯、看不懂，或有問題想問，都歡迎留言。不用登入，也可以匿名。</p>' +
       '<a class="btn pri" href="' + u + '" target="_blank" rel="noopener">寫下我的意見</a></div>';
   }
   var TSKIP = SKIP + ',.mini,.story,.kw,.dict-list,.qa-a';
-  function terms(sec) {
+  function terms(sec) { if (!glossary.length) return;
     if (sec.classList.contains('home')) return;
     linkTerms(sec, TSKIP);
     // 故事框、圖解各自算一個範圍：裡面的名詞也標一次
