@@ -2399,6 +2399,1606 @@
    "file": "content/l20.html",
    "part": "看世界",
    "short": "半夜調頭的船"
+  },
+  {
+   "id": "a1",
+   "label": "故事一",
+   "title": "絨布媽媽：研究愛的爸爸不會抱小孩",
+   "file": "content/a1.html",
+   "part": "愛",
+   "short": "絨布媽媽"
+  },
+  {
+   "id": "a2",
+   "label": "故事二",
+   "title": "門打開的那一秒：安斯沃斯看寶寶怎麼抱",
+   "file": "content/a2.html",
+   "part": "愛",
+   "short": "門打開的那一秒"
+  },
+  {
+   "id": "a3",
+   "label": "故事三",
+   "title": "保母走了的那一天：鮑比的四歲",
+   "file": "content/a3.html",
+   "part": "愛",
+   "short": "保母走了的那一天"
+  },
+  {
+   "id": "a4",
+   "label": "故事四",
+   "title": "兩歲的蘿拉不哭：一支把醫生惹火的影片",
+   "file": "content/a4.html",
+   "part": "愛",
+   "short": "兩歲的蘿拉不哭"
+  },
+  {
+   "id": "a5",
+   "label": "故事五",
+   "title": "乾淨的房間：史必茲和九十一個寶寶",
+   "file": "content/a5.html",
+   "part": "愛",
+   "short": "乾淨的房間"
+  },
+  {
+   "id": "a6",
+   "label": "故事六",
+   "title": "跟在後面的小鵝：羅倫茲當了媽媽",
+   "file": "content/a6.html",
+   "part": "愛",
+   "short": "跟在後面的小鵝"
+  },
+  {
+   "id": "a7",
+   "label": "故事七",
+   "title": "媽媽的臉不動了：兩分鐘的實驗",
+   "file": "content/a7.html",
+   "part": "愛",
+   "short": "媽媽的臉不動了"
+  },
+  {
+   "id": "a8",
+   "label": "故事八",
+   "title": "沒有哭聲的房間：羅馬尼亞的一百張小床",
+   "file": "content/a8.html",
+   "part": "愛",
+   "short": "沒有哭聲的房間"
+  },
+  {
+   "id": "a9",
+   "label": "故事九",
+   "title": "愛情實驗室：高特曼聽了十五分鐘",
+   "file": "content/a9.html",
+   "part": "愛",
+   "short": "愛情實驗室"
+  },
+  {
+   "id": "a10",
+   "label": "故事十",
+   "title": "搖來搖去的橋：心跳到底是為了誰",
+   "file": "content/a10.html",
+   "part": "愛",
+   "short": "搖來搖去的橋"
+  },
+  {
+   "id": "a11",
+   "label": "故事十一",
+   "title": "夠好就好了：收音機裡的溫尼考特",
+   "file": "content/a11.html",
+   "part": "愛",
+   "short": "夠好就好了"
+  },
+  {
+   "id": "a12",
+   "label": "故事十二",
+   "title": "舔舔牠的媽媽：老鼠教我們的事",
+   "file": "content/a12.html",
+   "part": "愛",
+   "short": "愛舔寶寶的老鼠"
+  },
+  {
+   "id": "a13",
+   "label": "故事十三",
+   "title": "問了七十五年的問題：什麼人過得最好",
+   "file": "content/a13.html",
+   "part": "愛",
+   "short": "問了七十五年的問題"
+  },
+  {
+   "id": "a14",
+   "label": "故事十四",
+   "title": "沒有人生心臟病的小鎮：羅塞托",
+   "file": "content/a14.html",
+   "part": "愛",
+   "short": "吃香腸的小鎮"
+  },
+  {
+   "id": "a15",
+   "label": "故事十五",
+   "title": "育嬰室裡的鬼：聽不到孩子哭的媽媽",
+   "file": "content/a15.html",
+   "part": "愛",
+   "short": "房間裡的鬼"
+  },
+  {
+   "id": "a16",
+   "label": "故事十六",
+   "title": "請用五個詞形容媽媽：瑪麗·緬因的訪問",
+   "file": "content/a16.html",
+   "part": "愛",
+   "short": "五個詞形容媽媽"
+  },
+  {
+   "id": "a17",
+   "label": "故事十七",
+   "title": "爸爸的酒吧：蘇珊從吵架裡聽到音樂",
+   "file": "content/a17.html",
+   "part": "愛",
+   "short": "爸爸的酒吧"
+  },
+  {
+   "id": "a18",
+   "label": "故事十八",
+   "title": "地下室的馬鈴薯：羅傑斯聽人說話",
+   "file": "content/a18.html",
+   "part": "愛",
+   "short": "地下室的馬鈴薯"
+  },
+  {
+   "id": "a19",
+   "label": "故事十九",
+   "title": "醫院裡偷聽的女孩：薩提爾和一家人",
+   "file": "content/a19.html",
+   "part": "愛",
+   "short": "不只看一個人"
+  },
+  {
+   "id": "a20",
+   "label": "故事二十",
+   "title": "牽我的手：科恩的電擊實驗",
+   "file": "content/a20.html",
+   "part": "愛",
+   "short": "牽我的手"
+  },
+  {
+   "id": "b1",
+   "label": "故事一",
+   "title": "誰在決定往左走：騎大象的小人",
+   "file": "content/b1.html",
+   "part": "本能",
+   "short": "騎大象的小人"
+  },
+  {
+   "id": "b2",
+   "label": "故事二",
+   "title": "只有一顆棉花糖：米歇爾的惡作劇房間",
+   "file": "content/b2.html",
+   "part": "本能",
+   "short": "再等十五分鐘"
+  },
+  {
+   "id": "b3",
+   "label": "故事三",
+   "title": "走一走就吵起來：康納曼和特沃斯基",
+   "file": "content/b3.html",
+   "part": "本能",
+   "short": "一直走路的兩個人"
+  },
+  {
+   "id": "b4",
+   "label": "故事四",
+   "title": "想了三十分鐘的星期二：沒有感覺的艾略特",
+   "file": "content/b4.html",
+   "part": "本能",
+   "short": "想了三十分鐘的星期二"
+  },
+  {
+   "id": "b5",
+   "label": "故事五",
+   "title": "飛出去的鐵棒：蓋吉不是蓋吉了",
+   "file": "content/b5.html",
+   "part": "本能",
+   "short": "飛出去的鐵棒"
+  },
+  {
+   "id": "b6",
+   "label": "故事六",
+   "title": "會打乒乓球的鴿子：史金納的小盒子",
+   "file": "content/b6.html",
+   "part": "本能",
+   "short": "會轉圈的鴿子"
+  },
+  {
+   "id": "b7",
+   "label": "故事七",
+   "title": "聽到腳步聲就流口水：巴夫洛夫的狗",
+   "file": "content/b7.html",
+   "part": "本能",
+   "short": "聽到腳步聲就流口水"
+  },
+  {
+   "id": "b8",
+   "label": "故事八",
+   "title": "按了七千次的桿子：老鼠只想要再一下",
+   "file": "content/b8.html",
+   "part": "本能",
+   "short": "按了七千次的桿子"
+  },
+  {
+   "id": "b9",
+   "label": "故事九",
+   "title": "想要和喜歡：貝里奇的老鼠笑了",
+   "file": "content/b9.html",
+   "part": "本能",
+   "short": "牠還是笑了"
+  },
+  {
+   "id": "b10",
+   "label": "故事十",
+   "title": "服務生的記性：還沒做完的事",
+   "file": "content/b10.html",
+   "part": "本能",
+   "short": "服務生的記性"
+  },
+  {
+   "id": "b11",
+   "label": "故事十一",
+   "title": "吃飽的時候想減肥：冷的人看不懂熱的人",
+   "file": "content/b11.html",
+   "part": "本能",
+   "short": "吃飽才會說要減肥"
+  },
+  {
+   "id": "b12",
+   "label": "故事十二",
+   "title": "斑馬為什麼不會胃痛：薩波斯基住在草原上",
+   "file": "content/b12.html",
+   "part": "本能",
+   "short": "斑馬不會胃痛"
+  },
+  {
+   "id": "b13",
+   "label": "故事十三",
+   "title": "一顆牙齒：福格先生只用一顆",
+   "file": "content/b13.html",
+   "part": "本能",
+   "short": "先用一顆就好"
+  },
+  {
+   "id": "b14",
+   "label": "故事十四",
+   "title": "回家就不抽了：越南來的電話",
+   "file": "content/b14.html",
+   "part": "本能",
+   "short": "回家就好了的人"
+  },
+  {
+   "id": "b15",
+   "label": "故事十五",
+   "title": "老鼠樂園：亞歷山大蓋了一個遊樂場",
+   "file": "content/b15.html",
+   "part": "本能",
+   "short": "老鼠樂園"
+  },
+  {
+   "id": "b16",
+   "label": "故事十六",
+   "title": "拿走的那碗腰果：塞勒的客人說謝謝",
+   "file": "content/b16.html",
+   "part": "本能",
+   "short": "拿走的那碗腰果"
+  },
+  {
+   "id": "b17",
+   "label": "故事十七",
+   "title": "忘記時間的人：畫畫的人不肯看畫",
+   "file": "content/b17.html",
+   "part": "本能",
+   "short": "忘記時間的那幾個小時"
+  },
+  {
+   "id": "b18",
+   "label": "故事十八",
+   "title": "不要想白熊：韋格納的五分鐘",
+   "file": "content/b18.html",
+   "part": "本能",
+   "short": "不要想白熊"
+  },
+  {
+   "id": "b19",
+   "label": "故事十九",
+   "title": "世界末日沒有來：相信得更深的那一群人",
+   "file": "content/b19.html",
+   "part": "本能",
+   "short": "世界末日沒有來"
+  },
+  {
+   "id": "b20",
+   "label": "故事二十",
+   "title": "好好地抽一根：布魯爾教人不用忍",
+   "file": "content/b20.html",
+   "part": "本能",
+   "short": "好好地抽一根菸"
+  },
+  {
+   "id": "d1",
+   "label": "故事一",
+   "title": "船還沒有開走：身體記得的那一天",
+   "file": "content/d1.html",
+   "part": "傷口",
+   "short": "身體還在那裡"
+  },
+  {
+   "id": "d2",
+   "label": "故事二",
+   "title": "你是勇敢還是害怕：里弗斯醫生和寫詩的軍官",
+   "file": "content/d2.html",
+   "part": "傷口",
+   "short": "寫詩的軍官"
+  },
+  {
+   "id": "d3",
+   "label": "故事三",
+   "title": "不能搶走的東西：弗蘭克的那一片麵包",
+   "file": "content/d3.html",
+   "part": "傷口",
+   "short": "搶不走的那一樣"
+  },
+  {
+   "id": "d4",
+   "label": "故事四",
+   "title": "從地下室走上來：茱蒂絲·赫曼聽到的祕密",
+   "file": "content/d4.html",
+   "part": "傷口",
+   "short": "從地下室走上來"
+  },
+  {
+   "id": "d5",
+   "label": "故事五",
+   "title": "發抖的北極熊：列文看動物怎麼好起來",
+   "file": "content/d5.html",
+   "part": "傷口",
+   "short": "發抖的北極熊"
+  },
+  {
+   "id": "d6",
+   "label": "故事六",
+   "title": "公園裡的眼睛：散步散出來的治療",
+   "file": "content/d6.html",
+   "part": "傷口",
+   "short": "公園裡的眼睛"
+  },
+  {
+   "id": "d7",
+   "label": "故事七",
+   "title": "每天寫十五分鐘：彭尼貝克的四天",
+   "file": "content/d7.html",
+   "part": "傷口",
+   "short": "每天寫十五分鐘"
+  },
+  {
+   "id": "d8",
+   "label": "故事八",
+   "title": "奶奶級的踢腿：艾格在奧斯威辛跳舞",
+   "file": "content/d8.html",
+   "part": "傷口",
+   "short": "閉上眼睛跳舞的女孩"
+  },
+  {
+   "id": "d9",
+   "label": "故事九",
+   "title": "不肯跳過去的狗：塞利格曼搞錯了三十年",
+   "file": "content/d9.html",
+   "part": "傷口",
+   "short": "不肯跳過去的狗"
+  },
+  {
+   "id": "d10",
+   "label": "故事十",
+   "title": "從廁所逃走的男孩：西呂爾尼克的鐵絲",
+   "file": "content/d10.html",
+   "part": "傷口",
+   "short": "從廁所逃走的男孩"
+  },
+  {
+   "id": "d11",
+   "label": "故事十一",
+   "title": "小島上的三分之一：看了四十年的孩子",
+   "file": "content/d11.html",
+   "part": "傷口",
+   "short": "小島上的三分之一"
+  },
+  {
+   "id": "d12",
+   "label": "故事十二",
+   "title": "為什麼她忽然胖回來：費利蒂醫生問錯的那一題",
+   "file": "content/d12.html",
+   "part": "傷口",
+   "short": "他問錯了一題"
+  },
+  {
+   "id": "d13",
+   "label": "故事十三",
+   "title": "躺在床上看人的男孩：艾瑞克森的紫色",
+   "file": "content/d13.html",
+   "part": "傷口",
+   "short": "躺在床上看人的男孩"
+  },
+  {
+   "id": "d14",
+   "label": "故事十四",
+   "title": "鏡子裡的左手：不見了的手怎麼會痛",
+   "file": "content/d14.html",
+   "part": "傷口",
+   "short": "鏡子裡的左手"
+  },
+  {
+   "id": "d15",
+   "label": "故事十五",
+   "title": "煙囪掃除：安娜·O 發明的說話",
+   "file": "content/d15.html",
+   "part": "傷口",
+   "short": "掃煙囪的說話"
+  },
+  {
+   "id": "d16",
+   "label": "故事十六",
+   "title": "請你教我們：庫伯勒羅斯和快要離開的人",
+   "file": "content/d16.html",
+   "part": "傷口",
+   "short": "請你當我們的老師"
+  },
+  {
+   "id": "d17",
+   "label": "故事十七",
+   "title": "抄錄音帶的老師：亞隆和不肯說話的金妮",
+   "file": "content/d17.html",
+   "part": "傷口",
+   "short": "兩個人各寫一篇"
+  },
+  {
+   "id": "d18",
+   "label": "故事十八",
+   "title": "媽媽在飛機上唱歌：克莉絲汀·娜芙對自己說話",
+   "file": "content/d18.html",
+   "part": "傷口",
+   "short": "對自己說話的媽媽"
+  },
+  {
+   "id": "d19",
+   "label": "故事十九",
+   "title": "養在狗籠裡的男孩：培理醫生搖著他",
+   "file": "content/d19.html",
+   "part": "傷口",
+   "short": "先搖一搖他"
+  },
+  {
+   "id": "d20",
+   "label": "故事二十",
+   "title": "五個人裡面有四個笑了：博南諾等了又等",
+   "file": "content/d20.html",
+   "part": "傷口",
+   "short": "難過的時候也會笑"
+  },
+  {
+   "id": "e1",
+   "label": "故事一",
+   "title": "明明是中間那條：阿希的三條線",
+   "file": "content/e1.html",
+   "part": "別人",
+   "short": "明明是中間那條"
+  },
+  {
+   "id": "e2",
+   "label": "故事二",
+   "title": "請繼續：米爾格蘭的那個按鈕",
+   "file": "content/e2.html",
+   "part": "別人",
+   "short": "請繼續"
+  },
+  {
+   "id": "e3",
+   "label": "故事三",
+   "title": "開花的孩子：老師不知道的那張名單",
+   "file": "content/e3.html",
+   "part": "別人",
+   "short": "會開花的孩子"
+  },
+  {
+   "id": "e4",
+   "label": "故事四",
+   "title": "老鷹和響尾蛇：夏令營的兩群男生",
+   "file": "content/e4.html",
+   "part": "別人",
+   "short": "老鷹和響尾蛇"
+  },
+  {
+   "id": "e5",
+   "label": "故事五",
+   "title": "地下室的監獄：金巴多被女朋友罵醒",
+   "file": "content/e5.html",
+   "part": "別人",
+   "short": "地下室的監獄"
+  },
+  {
+   "id": "e6",
+   "label": "故事六",
+   "title": "煙從門縫進來了：大家都在等別人動",
+   "file": "content/e6.html",
+   "part": "別人",
+   "short": "煙從門縫進來了"
+  },
+  {
+   "id": "e7",
+   "label": "故事七",
+   "title": "快要遲到的神學生：好撒馬利亞人",
+   "file": "content/e7.html",
+   "part": "別人",
+   "short": "快要遲到的好人"
+  },
+  {
+   "id": "e8",
+   "label": "故事八",
+   "title": "藍眼睛和棕色眼睛：艾略特老師的星期五",
+   "file": "content/e8.html",
+   "part": "別人",
+   "short": "藍眼睛和棕色眼睛"
+  },
+  {
+   "id": "e9",
+   "label": "故事九",
+   "title": "那件丟臉的 T 恤：沒有那麼多人在看你",
+   "file": "content/e9.html",
+   "part": "別人",
+   "short": "那件丟臉的衣服"
+  },
+  {
+   "id": "e10",
+   "label": "故事十",
+   "title": "數點點的男孩：為什麼要分我們和他們",
+   "file": "content/e10.html",
+   "part": "別人",
+   "short": "數點點的男孩"
+  },
+  {
+   "id": "e11",
+   "label": "故事十一",
+   "title": "正常人住進瘋人院：羅森漢和八個假病人",
+   "file": "content/e11.html",
+   "part": "別人",
+   "short": "正常人住進瘋人院"
+  },
+  {
+   "id": "e12",
+   "label": "故事十二",
+   "title": "大部分的客人都這樣：一張毛巾的小卡片",
+   "file": "content/e12.html",
+   "part": "別人",
+   "short": "浴室裡的小卡片"
+  },
+  {
+   "id": "e13",
+   "label": "故事十三",
+   "title": "臉上塗了檸檬汁：不知道自己不知道的人",
+   "file": "content/e13.html",
+   "part": "別人",
+   "short": "臉上塗了檸檬汁"
+  },
+  {
+   "id": "e14",
+   "label": "故事十四",
+   "title": "購物中心迷路的那天：記憶是可以種的",
+   "file": "content/e14.html",
+   "part": "別人",
+   "short": "購物中心迷路的那天"
+  },
+  {
+   "id": "e15",
+   "label": "故事十五",
+   "title": "大猩猩走過去了：只顧著數球的人",
+   "file": "content/e15.html",
+   "part": "別人",
+   "short": "大猩猩走過去了"
+  },
+  {
+   "id": "e16",
+   "label": "故事十六",
+   "title": "為了一塊錢說謊：無聊的木板",
+   "file": "content/e16.html",
+   "part": "別人",
+   "short": "為了一塊錢"
+  },
+  {
+   "id": "e17",
+   "label": "故事十七",
+   "title": "最笨的那個同學：阿倫森的拼圖教室",
+   "file": "content/e17.html",
+   "part": "別人",
+   "short": "最笨的那個同學"
+  },
+  {
+   "id": "e18",
+   "label": "故事十八",
+   "title": "會算數學的馬：聰明的漢斯",
+   "file": "content/e18.html",
+   "part": "別人",
+   "short": "會算數學的馬"
+  },
+  {
+   "id": "e19",
+   "label": "故事十九",
+   "title": "小黃瓜和葡萄：生氣的猴子",
+   "file": "content/e19.html",
+   "part": "別人",
+   "short": "小黃瓜和葡萄"
+  },
+  {
+   "id": "e20",
+   "label": "故事二十",
+   "title": "以牙還牙，也以糖還糖：最短的那個程式贏了",
+   "file": "content/e20.html",
+   "part": "別人",
+   "short": "最短的那個贏了"
+  },
+  {
+   "id": "f1",
+   "label": "故事一",
+   "title": "走路撞到車的孩子：阿德勒和那張小椅子",
+   "file": "content/f1.html",
+   "part": "自己",
+   "short": "最弱的那個孩子"
+  },
+  {
+   "id": "f2",
+   "label": "故事二",
+   "title": "我喜歡難一點的：杜維克看到的小男孩",
+   "file": "content/f2.html",
+   "part": "自己",
+   "short": "我喜歡難一點的"
+  },
+  {
+   "id": "f3",
+   "label": "故事三",
+   "title": "金字塔不是他畫的：馬斯洛和哭出來的那天",
+   "file": "content/f3.html",
+   "part": "自己",
+   "short": "流眼淚的遊行"
+  },
+  {
+   "id": "f4",
+   "label": "故事四",
+   "title": "找爸爸的男孩：艾瑞克森自己取的姓",
+   "file": "content/f4.html",
+   "part": "自己",
+   "short": "自己取的姓"
+  },
+  {
+   "id": "f5",
+   "label": "故事五",
+   "title": "湖邊的石頭塔：榮格蹲下來玩石頭",
+   "file": "content/f5.html",
+   "part": "自己",
+   "short": "蹲下來玩石頭的大人"
+  },
+  {
+   "id": "f6",
+   "label": "故事六",
+   "title": "月亮跟著我走：皮亞傑蹲著問問題",
+   "file": "content/f6.html",
+   "part": "自己",
+   "short": "月亮跟著我走"
+  },
+  {
+   "id": "f7",
+   "label": "故事七",
+   "title": "假裝你已經有了：威廉·詹姆斯決定下床",
+   "file": "content/f7.html",
+   "part": "自己",
+   "short": "我決定相信"
+  },
+  {
+   "id": "f8",
+   "label": "故事八",
+   "title": "沒有意思的字：艾賓豪斯記了又忘",
+   "file": "content/f8.html",
+   "part": "自己",
+   "short": "沒有意思的字"
+  },
+  {
+   "id": "f9",
+   "label": "故事九",
+   "title": "每天都是第一次見面：沒有昨天的亨利",
+   "file": "content/f9.html",
+   "part": "自己",
+   "short": "每天第一次見面的人"
+  },
+  {
+   "id": "f10",
+   "label": "故事十",
+   "title": "兩個自己住在一起：左手和右手吵架",
+   "file": "content/f10.html",
+   "part": "自己",
+   "short": "左手和右手吵架"
+  },
+  {
+   "id": "f11",
+   "label": "故事十一",
+   "title": "把帽子認成太太：薩克斯醫生去家裡拜訪",
+   "file": "content/f11.html",
+   "part": "自己",
+   "short": "把太太當成帽子的人"
+  },
+  {
+   "id": "f12",
+   "label": "故事十二",
+   "title": "兩萬五千條街：倫敦司機的腦袋長大了",
+   "file": "content/f12.html",
+   "part": "自己",
+   "short": "兩萬五千條街"
+  },
+  {
+   "id": "f13",
+   "label": "故事十三",
+   "title": "一百個女生：艾里斯坐在公園的長椅上",
+   "file": "content/f13.html",
+   "part": "自己",
+   "short": "一百個女生"
+  },
+  {
+   "id": "f14",
+   "label": "故事十四",
+   "title": "腦袋裡的小聲音：貝克聽到了第二句",
+   "file": "content/f14.html",
+   "part": "自己",
+   "short": "第二個小聲音"
+  },
+  {
+   "id": "f15",
+   "label": "故事十五",
+   "title": "把時鐘轉回去：蘭格的五天旅行",
+   "file": "content/f15.html",
+   "part": "自己",
+   "short": "把時鐘轉回去的五天"
+  },
+  {
+   "id": "f16",
+   "label": "故事十六",
+   "title": "抱著那條蛇：班杜拉打開隔壁的門",
+   "file": "content/f16.html",
+   "part": "自己",
+   "short": "抱著那條蛇"
+  },
+  {
+   "id": "f17",
+   "label": "故事十七",
+   "title": "海蝸牛的鼻子：坎德爾在維也納的那個晚上",
+   "file": "content/f17.html",
+   "part": "自己",
+   "short": "海蝸牛的記憶"
+  },
+  {
+   "id": "f18",
+   "label": "故事十八",
+   "title": "左邊安靜下來的早上：泰勒看著自己中風",
+   "file": "content/f18.html",
+   "part": "自己",
+   "short": "左邊安靜了"
+  },
+  {
+   "id": "f19",
+   "label": "故事十九",
+   "title": "爬在地上的老爸爸：兩個兒子的客廳",
+   "file": "content/f19.html",
+   "part": "自己",
+   "short": "從地板開始的老爸爸"
+  },
+  {
+   "id": "f20",
+   "label": "故事二十",
+   "title": "什麼都忘不掉的人：盧里亞的朋友 S",
+   "file": "content/f20.html",
+   "part": "自己",
+   "short": "什麼都忘不掉的人"
+  },
+  {
+   "id": "g1",
+   "label": "故事一",
+   "title": "全雅典最煩的人：蘇格拉底不肯逃走",
+   "file": "content/g1.html",
+   "part": "古希臘",
+   "short": "全雅典最煩的人"
+  },
+  {
+   "id": "g2",
+   "label": "故事二",
+   "title": "請不要擋住我的太陽：住在木桶裡的第歐根尼",
+   "file": "content/g2.html",
+   "part": "古希臘",
+   "short": "不要擋住我的太陽"
+  },
+  {
+   "id": "g3",
+   "label": "故事三",
+   "title": "走出山洞的人：柏拉圖的影子戲",
+   "file": "content/g3.html",
+   "part": "古希臘",
+   "short": "牆上的影子"
+  },
+  {
+   "id": "g4",
+   "label": "故事四",
+   "title": "走來走去的老師：亞里斯多德的中間",
+   "file": "content/g4.html",
+   "part": "古希臘",
+   "short": "走來走去的老師"
+  },
+  {
+   "id": "g5",
+   "label": "故事五",
+   "title": "一小罐乳酪：伊比鳩魯的大餐",
+   "file": "content/g5.html",
+   "part": "古希臘",
+   "short": "一小罐乳酪"
+  },
+  {
+   "id": "g6",
+   "label": "故事六",
+   "title": "船沉了以後走進書店：芝諾的好運",
+   "file": "content/g6.html",
+   "part": "古希臘",
+   "short": "船沉了以後"
+  },
+  {
+   "id": "g7",
+   "label": "故事七",
+   "title": "腿斷了的奴隸：愛比克泰德早就說過了",
+   "file": "content/g7.html",
+   "part": "古希臘",
+   "short": "你看，斷了吧"
+  },
+  {
+   "id": "g8",
+   "label": "故事八",
+   "title": "皇帝不想起床：馬可·奧理略的筆記本",
+   "file": "content/g8.html",
+   "part": "古希臘",
+   "short": "皇帝也不想起床"
+  },
+  {
+   "id": "g9",
+   "label": "故事九",
+   "title": "每天晚上開一次庭：塞內卡關燈以後",
+   "file": "content/g9.html",
+   "part": "古希臘",
+   "short": "關燈以後"
+  },
+  {
+   "id": "g10",
+   "label": "故事十",
+   "title": "掉進井裡的天文學家：泰利斯和橄欖",
+   "file": "content/g10.html",
+   "part": "古希臘",
+   "short": "掉進井裡的人"
+  },
+  {
+   "id": "g11",
+   "label": "故事十一",
+   "title": "不准吃豆子：畢達哥拉斯的奇怪規矩",
+   "file": "content/g11.html",
+   "part": "古希臘",
+   "short": "不准吃豆子"
+  },
+  {
+   "id": "g12",
+   "label": "故事十二",
+   "title": "踩不到同一條河：愛哭的赫拉克利特",
+   "file": "content/g12.html",
+   "part": "古希臘",
+   "short": "同一條河"
+  },
+  {
+   "id": "g13",
+   "label": "故事十三",
+   "title": "一直笑的人：德謨克利特看見小小的東西",
+   "file": "content/g13.html",
+   "part": "古希臘",
+   "short": "一直笑的人"
+  },
+  {
+   "id": "g14",
+   "label": "故事十四",
+   "title": "你看，就這些了：希帕琪亞嫁給一個駝背的人",
+   "file": "content/g14.html",
+   "part": "古希臘",
+   "short": "你看，就這些了"
+  },
+  {
+   "id": "g15",
+   "label": "故事十五",
+   "title": "船上的豬：皮浪指給大家看",
+   "file": "content/g15.html",
+   "part": "古希臘",
+   "short": "船上的豬"
+  },
+  {
+   "id": "g16",
+   "label": "故事十六",
+   "title": "贏了要付錢，輸了也要付錢：老師告學生",
+   "file": "content/g16.html",
+   "part": "古希臘",
+   "short": "贏了輸了都要付錢"
+  },
+  {
+   "id": "g17",
+   "label": "故事十七",
+   "title": "駕著馬車去上課：海芭夏的教室",
+   "file": "content/g17.html",
+   "part": "古希臘",
+   "short": "駕著馬車去上課"
+  },
+  {
+   "id": "g18",
+   "label": "故事十八",
+   "title": "牢房裡的女客人：波愛修斯和命運的輪子",
+   "file": "content/g18.html",
+   "part": "古希臘",
+   "short": "牢房裡的女客人"
+  },
+  {
+   "id": "g19",
+   "label": "故事十九",
+   "title": "我找到你的墳墓了：西塞羅和一堆雜草",
+   "file": "content/g19.html",
+   "part": "古希臘",
+   "short": "草叢裡的墳墓"
+  },
+  {
+   "id": "g20",
+   "label": "故事二十",
+   "title": "把錢丟進海裡：亞里斯提卜說太重了",
+   "file": "content/g20.html",
+   "part": "古希臘",
+   "short": "錢太重了就丟一點"
+  },
+  {
+   "id": "m1",
+   "label": "故事一",
+   "title": "塔樓上的貓：蒙田在寫自己",
+   "file": "content/m1.html",
+   "part": "近代",
+   "short": "塔樓上的貓"
+  },
+  {
+   "id": "m2",
+   "label": "故事二",
+   "title": "躲在暖爐房間裡：笛卡兒把全部丟掉",
+   "file": "content/m2.html",
+   "part": "近代",
+   "short": "躲在暖爐旁邊想"
+  },
+  {
+   "id": "m3",
+   "label": "故事三",
+   "title": "縫在外套裡的紙：帕斯卡坐不住",
+   "file": "content/m3.html",
+   "part": "近代",
+   "short": "縫在外套裡的紙"
+  },
+  {
+   "id": "m4",
+   "label": "故事四",
+   "title": "磨鏡片的房客：史賓諾莎被趕出去",
+   "file": "content/m4.html",
+   "part": "近代",
+   "short": "磨鏡片的房客"
+  },
+  {
+   "id": "m5",
+   "label": "故事五",
+   "title": "找兩片一樣的葉子：萊布尼茲的花園遊戲",
+   "file": "content/m5.html",
+   "part": "近代",
+   "short": "兩片一樣的葉子"
+  },
+  {
+   "id": "m6",
+   "label": "故事六",
+   "title": "一張白紙：洛克看過的孩子",
+   "file": "content/m6.html",
+   "part": "近代",
+   "short": "一張白紙"
+  },
+  {
+   "id": "m7",
+   "label": "故事七",
+   "title": "太陽明天會不會出來：休謨去打桌球",
+   "file": "content/m7.html",
+   "part": "近代",
+   "short": "明天太陽會出來嗎"
+  },
+  {
+   "id": "m8",
+   "label": "故事八",
+   "title": "沒有人看的時候：柏克萊的那棵樹",
+   "file": "content/m8.html",
+   "part": "近代",
+   "short": "沒有人看的時候"
+  },
+  {
+   "id": "m9",
+   "label": "故事九",
+   "title": "寫教育的人不養孩子：盧梭的五個搖籃",
+   "file": "content/m9.html",
+   "part": "近代",
+   "short": "空的搖籃"
+  },
+  {
+   "id": "m10",
+   "label": "故事十",
+   "title": "種自己的花園：伏爾泰寫的那個小說",
+   "file": "content/m10.html",
+   "part": "近代",
+   "short": "種自己的花園"
+  },
+  {
+   "id": "m11",
+   "label": "故事十一",
+   "title": "一件新睡袍的陰謀：狄德羅的書房",
+   "file": "content/m11.html",
+   "part": "近代",
+   "short": "一件新睡袍"
+  },
+  {
+   "id": "m12",
+   "label": "故事十二",
+   "title": "可以拿他對時間的教授：康德散步去了",
+   "file": "content/m12.html",
+   "part": "近代",
+   "short": "可以拿他對手錶的人"
+  },
+  {
+   "id": "m13",
+   "label": "故事十三",
+   "title": "主人和僕人：黑格爾看出誰比較需要誰",
+   "file": "content/m13.html",
+   "part": "近代",
+   "short": "誰比較需要誰"
+  },
+  {
+   "id": "m14",
+   "label": "故事十四",
+   "title": "跟貴賓狗住在一起的人：叔本華和刺蝟",
+   "file": "content/m14.html",
+   "part": "近代",
+   "short": "怕冷的刺蝟"
+  },
+  {
+   "id": "m15",
+   "label": "故事十五",
+   "title": "抱著馬哭的人：尼采在杜林的街上",
+   "file": "content/m15.html",
+   "part": "近代",
+   "short": "抱著馬哭的人"
+  },
+  {
+   "id": "m16",
+   "label": "故事十六",
+   "title": "把戒指還給她：齊克果在街上走過去",
+   "file": "content/m16.html",
+   "part": "近代",
+   "short": "把戒指寄回去"
+  },
+  {
+   "id": "m17",
+   "label": "故事十七",
+   "title": "沒有童年的神童：彌爾讀到一首詩",
+   "file": "content/m17.html",
+   "part": "近代",
+   "short": "讀到一首詩"
+  },
+  {
+   "id": "m18",
+   "label": "故事十八",
+   "title": "坐在玻璃櫃裡的先生：邊沁還在開會",
+   "file": "content/m18.html",
+   "part": "近代",
+   "short": "坐在玻璃櫃裡的先生"
+  },
+  {
+   "id": "m19",
+   "label": "故事十九",
+   "title": "借一把斧頭走進森林：梭羅的兩年兩個月",
+   "file": "content/m19.html",
+   "part": "近代",
+   "short": "借一把斧頭走進森林"
+  },
+  {
+   "id": "m20",
+   "label": "故事二十",
+   "title": "走十五英里的睡衣：亞當·斯密想得太認真",
+   "file": "content/m20.html",
+   "part": "近代",
+   "short": "穿著睡衣走了一夜"
+  },
+  {
+   "id": "n1",
+   "label": "故事一",
+   "title": "餓了七天還在彈琴：孔子像不像喪家狗",
+   "file": "content/n1.html",
+   "part": "中國",
+   "short": "餓了七天還在彈琴"
+  },
+  {
+   "id": "n2",
+   "label": "故事二",
+   "title": "戴公雞帽子的學生：子路繫好帽帶",
+   "file": "content/n2.html",
+   "part": "中國",
+   "short": "戴公雞帽子的學生"
+  },
+  {
+   "id": "n3",
+   "label": "故事三",
+   "title": "巷子裡的一碗水：顏回為什麼那麼快樂",
+   "file": "content/n3.html",
+   "part": "中國",
+   "short": "巷子裡的一碗水"
+  },
+  {
+   "id": "n4",
+   "label": "故事四",
+   "title": "一百步和五十步：孟子讓國王說不出話",
+   "file": "content/n4.html",
+   "part": "中國",
+   "short": "一百步和五十步"
+  },
+  {
+   "id": "n5",
+   "label": "故事五",
+   "title": "把書留給守門的人：老子騎著牛走了",
+   "file": "content/n5.html",
+   "part": "中國",
+   "short": "把書留給守門的人"
+  },
+  {
+   "id": "n6",
+   "label": "故事六",
+   "title": "泥巴裡的烏龜：莊子不想上班",
+   "file": "content/n6.html",
+   "part": "中國",
+   "short": "泥巴裡的烏龜"
+  },
+  {
+   "id": "n7",
+   "label": "故事七",
+   "title": "敲著盆子唱歌：太太走了以後的莊子",
+   "file": "content/n7.html",
+   "part": "中國",
+   "short": "敲著盆子唱歌"
+  },
+  {
+   "id": "n8",
+   "label": "故事八",
+   "title": "沒有用的大樹：木匠看都不看一眼",
+   "file": "content/n8.html",
+   "part": "中國",
+   "short": "沒有用的大樹"
+  },
+  {
+   "id": "n9",
+   "label": "故事九",
+   "title": "你又不是魚：最會吵架的兩個朋友",
+   "file": "content/n9.html",
+   "part": "中國",
+   "short": "你又不是魚"
+  },
+  {
+   "id": "n10",
+   "label": "故事十",
+   "title": "天會不會掉下來：杞國的那個人",
+   "file": "content/n10.html",
+   "part": "中國",
+   "short": "天會不會掉下來"
+  },
+  {
+   "id": "n11",
+   "label": "故事十一",
+   "title": "拔一根毛給你：楊朱說不要",
+   "file": "content/n11.html",
+   "part": "中國",
+   "short": "拔一根毛就好"
+  },
+  {
+   "id": "n12",
+   "label": "故事十二",
+   "title": "染布店門口的眼淚：墨子看著白色的絲",
+   "file": "content/n12.html",
+   "part": "中國",
+   "short": "染布店門口的眼淚"
+  },
+  {
+   "id": "n13",
+   "label": "故事十三",
+   "title": "人本來是壞的嗎：荀子說可以彎過來",
+   "file": "content/n13.html",
+   "part": "中國",
+   "short": "可以彎過來的木頭"
+  },
+  {
+   "id": "n14",
+   "label": "故事十四",
+   "title": "說話會結巴的人：韓非寫了一篇最難的事",
+   "file": "content/n14.html",
+   "part": "中國",
+   "short": "說話會結巴的人"
+  },
+  {
+   "id": "n15",
+   "label": "故事十五",
+   "title": "白馬不是馬：公孫龍過關口",
+   "file": "content/n15.html",
+   "part": "中國",
+   "short": "白馬不是馬"
+  },
+  {
+   "id": "n16",
+   "label": "故事十六",
+   "title": "最後一首曲子：嵇康看了看太陽的影子",
+   "file": "content/n16.html",
+   "part": "中國",
+   "short": "太陽底下的最後一首"
+  },
+  {
+   "id": "n17",
+   "label": "故事十七",
+   "title": "歸去來的那天：陶淵明種的豆子好爛",
+   "file": "content/n17.html",
+   "part": "中國",
+   "short": "豆子種得好爛"
+  },
+  {
+   "id": "n18",
+   "label": "故事十八",
+   "title": "鵝湖的三天：朱熹和陸九淵吵架",
+   "file": "content/n18.html",
+   "part": "中國",
+   "short": "鵝湖寺的三天"
+  },
+  {
+   "id": "n19",
+   "label": "故事十九",
+   "title": "對著竹子看了七天：王陽明半夜跳起來",
+   "file": "content/n19.html",
+   "part": "中國",
+   "short": "對著竹子看了七天"
+  },
+  {
+   "id": "n20",
+   "label": "故事二十",
+   "title": "剃光頭的老先生：李贄寫了一本「請燒掉」",
+   "file": "content/n20.html",
+   "part": "中國",
+   "short": "請燒掉的書"
+  },
+  {
+   "id": "r1",
+   "label": "故事一",
+   "title": "回去道歉的哲學家：維根斯坦敲了學生家的門",
+   "file": "content/r1.html",
+   "part": "現代",
+   "short": "十年後回去敲門"
+  },
+  {
+   "id": "r2",
+   "label": "故事二",
+   "title": "書要印了才發現寫錯：羅素的一封信",
+   "file": "content/r2.html",
+   "part": "現代",
+   "short": "書要印了才發現寫錯"
+  },
+  {
+   "id": "r3",
+   "label": "故事三",
+   "title": "媽媽還是戰場：沙特不肯幫學生決定",
+   "file": "content/r3.html",
+   "part": "現代",
+   "short": "老師不肯告訴我"
+  },
+  {
+   "id": "r4",
+   "label": "故事四",
+   "title": "寫給小學老師的信：卡繆得了諾貝爾獎以後",
+   "file": "content/r4.html",
+   "part": "現代",
+   "short": "寫給小學老師的信"
+  },
+  {
+   "id": "r5",
+   "label": "故事五",
+   "title": "像女生的樣子：西蒙波娃背著麵包去爬山",
+   "file": "content/r5.html",
+   "part": "現代",
+   "short": "像女生的樣子"
+  },
+  {
+   "id": "r6",
+   "label": "故事六",
+   "title": "我只是照規定做的：漢娜鄂蘭去看一個壞人",
+   "file": "content/r6.html",
+   "part": "現代",
+   "short": "我只是照規定做的"
+  },
+  {
+   "id": "r7",
+   "label": "故事七",
+   "title": "你在受什麼苦：西蒙韋伊去工廠上班",
+   "file": "content/r7.html",
+   "part": "現代",
+   "short": "你在受什麼苦"
+  },
+  {
+   "id": "r8",
+   "label": "故事八",
+   "title": "一千零一次的經驗：波普和火鉗",
+   "file": "content/r8.html",
+   "part": "現代",
+   "short": "一千零一次的經驗"
+  },
+  {
+   "id": "r9",
+   "label": "故事九",
+   "title": "切蛋糕的人最後拿：羅爾斯的紗簾",
+   "file": "content/r9.html",
+   "part": "現代",
+   "short": "切蛋糕的人最後拿"
+  },
+  {
+   "id": "r10",
+   "label": "故事十",
+   "title": "唯一記得我們是人的狗：列維納斯和巴比",
+   "file": "content/r10.html",
+   "part": "現代",
+   "short": "唯一記得我們是人的狗"
+  },
+  {
+   "id": "r11",
+   "label": "故事十一",
+   "title": "沒有問出口的那個問題：布伯和來訪的年輕人",
+   "file": "content/r11.html",
+   "part": "現代",
+   "short": "沒有問出口的那個問題"
+  },
+  {
+   "id": "r12",
+   "label": "故事十二",
+   "title": "先拿拖把來：杜威的漏水書房",
+   "file": "content/r12.html",
+   "part": "現代",
+   "short": "先拿拖把來"
+  },
+  {
+   "id": "r13",
+   "label": "故事十三",
+   "title": "義大利麵裡有沒有肉：彼得辛格的一頓午餐",
+   "file": "content/r13.html",
+   "part": "現代",
+   "short": "麵裡有沒有肉"
+  },
+  {
+   "id": "r14",
+   "label": "故事十四",
+   "title": "重新看一次媳婦：艾瑞斯梅鐸的練習",
+   "file": "content/r14.html",
+   "part": "現代",
+   "short": "重新看一次媳婦"
+  },
+  {
+   "id": "r15",
+   "label": "故事十五",
+   "title": "丘吉爾請錯人吃飯：以撒柏林的狐狸和刺蝟",
+   "file": "content/r15.html",
+   "part": "現代",
+   "short": "請錯人的午餐"
+  },
+  {
+   "id": "r16",
+   "label": "故事十六",
+   "title": "隧道的牆不見了：帕菲特的每天同一套衣服",
+   "file": "content/r16.html",
+   "part": "現代",
+   "short": "隧道的牆不見了"
+  },
+  {
+   "id": "r17",
+   "label": "故事十七",
+   "title": "磨到不見的小刀：胡塞爾和四萬頁的草稿",
+   "file": "content/r17.html",
+   "part": "現代",
+   "short": "磨到不見的小刀"
+  },
+  {
+   "id": "r18",
+   "label": "故事十八",
+   "title": "三個人共用的鞋子：菲莉帕芙特說不只是意見",
+   "file": "content/r18.html",
+   "part": "現代",
+   "short": "共用的鞋子"
+  },
+  {
+   "id": "r19",
+   "label": "故事十九",
+   "title": "等方糖化掉：柏格森看著一杯水",
+   "file": "content/r19.html",
+   "part": "現代",
+   "short": "等方糖化掉"
+  },
+  {
+   "id": "r20",
+   "label": "故事二十",
+   "title": "對著黑板轉了一個身：西田幾多郎走的那條路",
+   "file": "content/r20.html",
+   "part": "現代",
+   "short": "對著黑板轉了一個身"
+  },
+  {
+   "id": "t1",
+   "label": "故事一",
+   "title": "每一塊木板都換過了：忒修斯的船還是那艘嗎",
+   "file": "content/t1.html",
+   "part": "難題",
+   "short": "每一塊木板都換過了"
+  },
+  {
+   "id": "t2",
+   "label": "故事二",
+   "title": "拉桿旁邊的你：火車來了怎麼辦",
+   "file": "content/t2.html",
+   "part": "難題",
+   "short": "拉桿旁邊的你"
+  },
+  {
+   "id": "t3",
+   "label": "故事三",
+   "title": "插上去就永遠幸福：體驗機你要不要坐",
+   "file": "content/t3.html",
+   "part": "難題",
+   "short": "插上去就永遠幸福"
+  },
+  {
+   "id": "t4",
+   "label": "故事四",
+   "title": "你怎麼知道不是做夢：水槽裡的腦袋",
+   "file": "content/t4.html",
+   "part": "難題",
+   "short": "水槽裡的腦袋"
+  },
+  {
+   "id": "t5",
+   "label": "故事五",
+   "title": "餓死在兩堆草中間：布里丹的驢子",
+   "file": "content/t5.html",
+   "part": "難題",
+   "short": "餓死在兩堆草中間"
+  },
+  {
+   "id": "t6",
+   "label": "故事六",
+   "title": "沒有人看到的時候：蓋吉斯的隱形戒指",
+   "file": "content/t6.html",
+   "part": "難題",
+   "short": "沒有人看到的時候"
+  },
+  {
+   "id": "t7",
+   "label": "故事七",
+   "title": "隔壁房間的那個人：囚徒的兩難",
+   "file": "content/t7.html",
+   "part": "難題",
+   "short": "隔壁房間的那個人"
+  },
+  {
+   "id": "t8",
+   "label": "故事八",
+   "title": "不會中文的中文房間：瑟爾從門縫收到紙條",
+   "file": "content/t8.html",
+   "part": "難題",
+   "short": "不會中文的中文房間"
+  },
+  {
+   "id": "t9",
+   "label": "故事九",
+   "title": "第一次看到紅色：黑白房間裡的瑪麗",
+   "file": "content/t9.html",
+   "part": "難題",
+   "short": "第一次看到紅色"
+  },
+  {
+   "id": "t10",
+   "label": "故事十",
+   "title": "當一隻蝙蝠是什麼感覺：內格爾的客人",
+   "file": "content/t10.html",
+   "part": "難題",
+   "short": "當一隻蝙蝠"
+  },
+  {
+   "id": "t11",
+   "label": "故事十一",
+   "title": "每天九點都有飼料：羅素的火雞",
+   "file": "content/t11.html",
+   "part": "難題",
+   "short": "每天九點都有飼料"
+  },
+  {
+   "id": "t12",
+   "label": "故事十二",
+   "title": "每個人都有一個盒子：維根斯坦的甲蟲",
+   "file": "content/t12.html",
+   "part": "難題",
+   "short": "盒子裡的甲蟲"
+  },
+  {
+   "id": "t13",
+   "label": "故事十三",
+   "title": "把多的剃掉：奧卡姆的剃刀",
+   "file": "content/t13.html",
+   "part": "難題",
+   "short": "把多的剃掉"
+  },
+  {
+   "id": "t14",
+   "label": "故事十四",
+   "title": "追不到的烏龜：芝諾說你到不了門口",
+   "file": "content/t14.html",
+   "part": "難題",
+   "short": "追不到的烏龜"
+  },
+  {
+   "id": "t15",
+   "label": "故事十五",
+   "title": "不會有突擊考試：聰明學生的推理",
+   "file": "content/t15.html",
+   "part": "難題",
+   "short": "不會有突擊考試"
+  },
+  {
+   "id": "t16",
+   "label": "故事十六",
+   "title": "拿走一粒沙：什麼時候不是一堆",
+   "file": "content/t16.html",
+   "part": "難題",
+   "short": "拿走一粒沙"
+  },
+  {
+   "id": "t17",
+   "label": "故事十七",
+   "title": "再來一次你要不要：永恆回歸",
+   "file": "content/t17.html",
+   "part": "難題",
+   "short": "再來一次你要不要"
+  },
+  {
+   "id": "t18",
+   "label": "故事十八",
+   "title": "每個人多放一頭牛：公地的草不見了",
+   "file": "content/t18.html",
+   "part": "難題",
+   "short": "每個人多放一頭牛"
+  },
+  {
+   "id": "t19",
+   "label": "故事十九",
+   "title": "會弄髒一雙鞋子：池塘裡的小孩",
+   "file": "content/t19.html",
+   "part": "難題",
+   "short": "會弄髒一雙鞋子"
+  },
+  {
+   "id": "t20",
+   "label": "故事二十",
+   "title": "又滾下來的石頭：西西弗斯走下山",
+   "file": "content/t20.html",
+   "part": "難題",
+   "short": "又滾下來的石頭"
   }
  ]
 }
