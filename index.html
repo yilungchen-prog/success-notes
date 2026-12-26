@@ -495,7 +495,11 @@ html{scroll-padding-top:222px}
 .zones{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:16px 0 14px}
 .zone-b{font:inherit;border:3px solid transparent;border-radius:14px;padding:12px 4px;min-height:84px;cursor:pointer;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;opacity:.78}
 .zone-b b{font-family:var(--display);font-size:20px;white-space:nowrap}.zone-b span{font-size:13.5px;line-height:1.45}
-.zone-b.z0{background:#b5471b}.zone-b.z1{background:#1f6fb2}.zone-b.z2{background:#2e7d4f}
+.z0{background:#b5471b}.z1{background:#1f6fb2}.z2{background:#2e7d4f}.z3{background:#9a3f7c}.z4{background:#6a4fb3}
+.ztop{flex:1;min-width:0;display:flex;gap:5px}
+.zt{flex:1 1 0;min-width:0;min-height:46px;font:inherit;font-weight:800;font-size:clamp(16px,4.6vw,20px);color:#fff;border:3px solid transparent;border-radius:11px;padding:0;cursor:pointer;opacity:.62;white-space:nowrap}
+.zt.on{opacity:1;border-color:#ffe2a8}
+@media (max-width:600px){.topbar header.top{gap:6px;padding:8px 8px}#tocbtn{padding-left:9px;padding-right:9px}}
 .zone-b.on{opacity:1;border-color:#ffe2a8}
 @media (max-width:600px){header.top .where{display:none}}
 @media (min-width:1100px){aside{top:150px;height:calc(100vh - 150px)}}
@@ -509,7 +513,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
 <div class="topbar">
 <header class="top">
   <button id="tocbtn" type="button" aria-controls="toc" aria-expanded="false">目錄</button>
-  <a class="brand" href="#home" aria-label="回到首頁"><svg class="brand-lotus" viewBox="0 0 64 40" aria-hidden="true"><g fill="rgba(255,159,92,.25)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 36V26h14v10z"/><path d="M22 36V16h14v20z"/><path d="M38 36V8h14v28z"/><path d="M42 20l3 3 6-7" fill="none"/><path d="M52 8V1l8 3.5-8 3.5" fill="currentColor"/></g></svg><span class="name">老陳說故事<small class="name-sub">一個故事，一個道理</small></span></a>
+  <nav class="ztop" id="ztop" aria-label="大分類"></nav>
   <span class="where" id="where"></span>
 </header>
 <nav class="parts" id="parts" aria-label="篇"></nav>
@@ -537,7 +541,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261226-0835';
+  var APP_VER = '20261226-0845';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -601,10 +605,12 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
       tabsHtml += '<a class="tab" href="#' + c.id + '" data-ch="' + c.id + '" data-part="' + (c.part || '') + '"><small>' + c.label + '</small><b>' + (c.short || c.label) + '</b></a>';
       tocHtml += '<li><a class="tc" href="#' + c.id + '"><span>' + c.label + '</span>' + c.title + '</a><ol>' + sub + '</ol></li>';
     });
+    var ZS = ZONES.map(function (z, i) { return i; }).filter(function (i) { return chapters.some(function (c) { return zoneOf(c.part) === i; }); });
+    var CNT = ['', '一', '兩', '三', '四', '五', '六'][Math.round(chapters.length / 100)] + '百個故事';
     var home = document.createElement('section');
     home.className = 'chapter home'; home.setAttribute('data-ch', 'home'); home.hidden = true;
-    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">三百個故事</span></h1><p class="cover-sub">每個人都看過他們成功的樣子，很少人看過中間那一段。</p>' +
-      '<div class="zones"><button type="button" class="zone-b z0" data-z="0"><b>逆襲故事</b><span>一百個<br>谷底翻身</span></button><button type="button" class="zone-b z1" data-z="1"><b>新人故事</b><span>一百個<br>好榜樣</span></button><button type="button" class="zone-b z2" data-z="2"><b>歷史故事</b><span>一百個<br>聰明與糊塗</span></button></div>' +
+    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">' + CNT + '</span></h1><p class="cover-sub">每個人都看過他們成功的樣子，很少人看過中間那一段。</p>' +
+      '<div class="zones">' + ZS.map(function (z) { return '<button type="button" class="zone-b z' + z + '" data-z="' + z + '"><b>' + ZONES[z].n + '故事</b><span>一百個<br>' + ZONES[z].d + '</span></button>'; }).join('') + '</div>' +
       '<div class="cover-act"><a class="btn pri" id="startb" href="#o1">開始讀故事</a><span id="resume"></span></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
@@ -622,7 +628,14 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     parts.forEach(function (pt) { partsHtml += '<button type="button" class="part-btn" data-zone="' + zoneOf(pt) + '" data-p="' + pt + '">' + pt + '</button>'; });
     if (topics.length) partsHtml += '<a class="part-btn dict-btn" href="#topics" data-p="topics">主題</a>';
     $('#parts').innerHTML = partsHtml;
-    $$('.zone-b', home).forEach(function (b) { b.addEventListener('click', function () { setZone(+b.getAttribute('data-z')); showPart($('.part-btn[data-zone="' + curZone + '"]').getAttribute('data-p'), 'home'); }); });
+    $('#ztop').innerHTML = ZS.map(function (z) { return '<button type="button" class="zt z' + z + '" data-z="' + z + '">' + ZONES[z].n + '</button>'; }).join('');
+    var pickZone = function (z) { setZone(z); showPart($('.part-btn[data-zone="' + curZone + '"]').getAttribute('data-p'), 'home'); };
+    $$('.zone-b', home).forEach(function (b) { b.addEventListener('click', function () { pickZone(+b.getAttribute('data-z')); }); });
+    $$('.zt').forEach(function (b) { b.addEventListener('click', function () {
+      pickZone(+b.getAttribute('data-z'));
+      if (curCh !== 'home') location.hash = '#home';
+      setTimeout(function () { var h = $('.home-part:not([hidden])'); if (h) window.scrollTo(0, h.getBoundingClientRect().top + window.pageYOffset - $('.topbar').offsetHeight - 10); }, 120);
+    }); });
     setZone(savedZone());
     $('#parts').addEventListener('click', function (e) { var b = e.target.closest('button.part-btn'); if (b) showPart(b.getAttribute('data-p')); });
     main.insertAdjacentHTML('beforeend', '<footer>老陳說故事 · 左右滑動可切換章節<br><span class="lic">本站內容採 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY 4.0</a> 授權，歡迎自由連結、轉載、分享，請註明出處「老陳說故事」。免費閱讀，不收費。</span></footer>');
@@ -1114,15 +1127,22 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   scrim.addEventListener('click', function () { setOpen(false); });
   toc.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
 
-  // ---------- 兩區：逆襲故事／新人故事 ----------
+  // ---------- 大分類（最上方一排）----------
+  var ZONES = [
+    { n: '逆襲', d: '谷底翻身', s: '#o1', p: [] },
+    { n: '新人', d: '好榜樣', s: '#x1', p: ['基本功', '說到做到', '會學習', '會合作', '會選擇'] },
+    { n: '歷史', d: '聰明與糊塗', s: '#h1', p: ['用計', '忍耐', '會說話', '人心', '看世界'] },
+    { n: '心理', d: '看懂自己', s: '#a1', p: ['愛', '本能', '傷口', '別人', '自己'] },
+    { n: '哲學', d: '想一想', s: '#g1', p: ['古希臘', '近代', '中國', '現代', '難題'] }
+  ];
   var curZone = 0;
-  function zoneOf(pt) { return ['用計', '忍耐', '會說話', '人心', '看世界'].indexOf(pt) >= 0 ? 2 : ['基本功', '說到做到', '會學習', '會合作', '會選擇'].indexOf(pt) >= 0 ? 1 : 0; }
-  function savedZone() { try { return +localStorage.getItem('zone') || 0; } catch (e) { return 0; } }
+  function zoneOf(pt) { for (var i = 1; i < ZONES.length; i++) if (ZONES[i].p.indexOf(pt) >= 0) return i; return 0; }
+  function savedZone() { try { var z = +localStorage.getItem('zone') || 0; return $('.part-btn[data-zone="' + z + '"]') ? z : 0; } catch (e) { return 0; } }
   function setZone(z) {
     curZone = z; try { localStorage.setItem('zone', z); } catch (e) {}
     $$('.part-btn[data-zone], .home-part[data-zone]').forEach(function (x) { x.hidden = +x.getAttribute('data-zone') !== z; });
-    $$('.zone-b').forEach(function (b) { b.classList.toggle('on', +b.getAttribute('data-z') === z); });
-    var sb = $('#startb'); if (sb) sb.setAttribute('href', ['#o1', '#x1', '#h1'][z] || '#o1');
+    $$('.zone-b, .zt').forEach(function (b) { b.classList.toggle('on', +b.getAttribute('data-z') === z); });
+    var sb = $('#startb'); if (sb) sb.setAttribute('href', ZONES[z].s);
   }
   function showPart(pt, mark) {
     if (!mark && zoneOf(pt) !== curZone) setZone(zoneOf(pt));
