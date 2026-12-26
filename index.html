@@ -6,12 +6,12 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>老陳說故事</title>
-<meta name="description" content="老陳說故事：一百個從谷底走回來的逆襲故事，一百個給新人的榜樣故事。完整的過程，真實的人。免費閱讀。">
+<meta name="description" content="老陳說故事：一百個從谷底走回來的逆襲故事，一百個給新人的榜樣故事，一百個好玩的歷史故事。完整的過程，真實的人。免費閱讀。">
 <link rel="canonical" href="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="老陳說故事">
 <meta property="og:title" content="老陳說故事">
-<meta property="og:description" content="老陳說故事：一百個從谷底走回來的逆襲故事，一百個給新人的榜樣故事。完整的過程，真實的人。免費閱讀。">
+<meta property="og:description" content="老陳說故事：一百個從谷底走回來的逆襲故事，一百個給新人的榜樣故事，一百個好玩的歷史故事。完整的過程，真實的人。免費閱讀。">
 <meta property="og:url" content="https://yilungchen-prog.github.io/success-notes/">
 <meta property="og:image" content="https://yilungchen-prog.github.io/success-notes/icons/og.png?v=3">
 <meta property="og:image:width" content="1200">
@@ -492,10 +492,10 @@ header.top{gap:10px}
 .tab b{font-size:17.5px;white-space:nowrap}
 html{scroll-padding-top:222px}
 .part-btn[hidden],.home-part[hidden]{display:none}
-.zones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 14px}
-.zone-b{font:inherit;border:3px solid transparent;border-radius:14px;padding:12px 8px;min-height:84px;cursor:pointer;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;opacity:.78}
-.zone-b b{font-family:var(--display);font-size:21px}.zone-b span{font-size:13.5px;line-height:1.45}
-.zone-b.z0{background:#b5471b}.zone-b.z1{background:#1f6fb2}
+.zones{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:16px 0 14px}
+.zone-b{font:inherit;border:3px solid transparent;border-radius:14px;padding:12px 4px;min-height:84px;cursor:pointer;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;opacity:.78}
+.zone-b b{font-family:var(--display);font-size:20px;white-space:nowrap}.zone-b span{font-size:13.5px;line-height:1.45}
+.zone-b.z0{background:#b5471b}.zone-b.z1{background:#1f6fb2}.zone-b.z2{background:#2e7d4f}
 .zone-b.on{opacity:1;border-color:#ffe2a8}
 @media (max-width:600px){header.top .where{display:none}}
 @media (min-width:1100px){aside{top:150px;height:calc(100vh - 150px)}}
@@ -537,7 +537,7 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
   // 經文出處只顯示經號文字，不連到外部網站
 
   // ===== 版本自動更新：每次打開／切回頁面都檢查 version.json，有新版就自動重新載入 =====
-  var APP_VER = '20261226-0730';
+  var APP_VER = '20261226-0835';
   // ---------- 訪客統計（GoatCounter：不用 cookie、不需同意視窗）----------
   var GC_CODE = '';
   (function () {
@@ -603,12 +603,12 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
     });
     var home = document.createElement('section');
     home.className = 'chapter home'; home.setAttribute('data-ch', 'home'); home.hidden = true;
-    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">兩百個人的故事</span></h1><p class="cover-sub">每個人都看過他們成功的樣子，很少人看過中間那一段。</p>' +
-      '<div class="zones"><button type="button" class="zone-b z0" data-z="0"><b>逆襲故事</b><span>一百個谷底翻身</span></button><button type="button" class="zone-b z1" data-z="1"><b>新人故事</b><span>一百個好榜樣</span></button></div>' +
+    var hh = '<div class="cover">' + LOTUS_BIG + '<h1 id="home">老陳說故事<span class="cover-sub2">三百個故事</span></h1><p class="cover-sub">每個人都看過他們成功的樣子，很少人看過中間那一段。</p>' +
+      '<div class="zones"><button type="button" class="zone-b z0" data-z="0"><b>逆襲故事</b><span>一百個<br>谷底翻身</span></button><button type="button" class="zone-b z1" data-z="1"><b>新人故事</b><span>一百個<br>好榜樣</span></button><button type="button" class="zone-b z2" data-z="2"><b>歷史故事</b><span>一百個<br>聰明與糊塗</span></button></div>' +
       '<div class="cover-act"><a class="btn pri" id="startb" href="#o1">開始讀故事</a><span id="resume"></span></div><p class="offline-tip">想沒網路時也能讀？用手機瀏覽器的「分享」→「加入主畫面」，看過的章節就會存在手機裡。</p></div>';
     var parts = [];
     chapters.forEach(function (c) { if (parts.indexOf(c.part) < 0) parts.push(c.part); });
-    var DESC = {"逆襲人生": "破產、落榜、被裁員、被退稿，後來呢？二十個名人從谷底走回來的完整故事。", "溫暖的手": "每一個從谷底爬起來的人，旁邊常常站著另一個人。二十個有貴人、有家人、有眼淚的逆襲故事。", "身體": "失去手、失去腳、失去聲音以後，人還剩下什麼？二十個把剩下的那一半活到最亮的人。", "白手起家": "兩手空空、被騙光、被火燒光，然後呢？二十個從零開始的生意人。", "不被看好": "太老、太小、太笨、太奇怪。二十個所有人都說不行的人。", "基本功": "擰毛巾、剝馬鈴薯、穿襪子。二十個把最小的事做到最好的人。", "說到做到": "天氣再壞也走二十英里，船沉了也要帶大家回家。二十個說話算話的人。", "會學習": "沒有老師、沒有天分、被說不行，怎麼辦？二十個很會學的人。", "會合作": "吵架、嫉妒、不服氣，人跟人之間的事最難。二十個讓大家願意一起做事的人。", "會選擇": "做錯了怎麼辦？要走還是要留？二十個在路口停下來想清楚的人。"};
+    var DESC = {"逆襲人生": "破產、落榜、被裁員、被退稿，後來呢？二十個名人從谷底走回來的完整故事。", "溫暖的手": "每一個從谷底爬起來的人，旁邊常常站著另一個人。二十個有貴人、有家人、有眼淚的逆襲故事。", "身體": "失去手、失去腳、失去聲音以後，人還剩下什麼？二十個把剩下的那一半活到最亮的人。", "白手起家": "兩手空空、被騙光、被火燒光，然後呢？二十個從零開始的生意人。", "不被看好": "太老、太小、太笨、太奇怪。二十個所有人都說不行的人。", "基本功": "擰毛巾、剝馬鈴薯、穿襪子。二十個把最小的事做到最好的人。", "說到做到": "天氣再壞也走二十英里，船沉了也要帶大家回家。二十個說話算話的人。", "會學習": "沒有老師、沒有天分、被說不行，怎麼辦？二十個很會學的人。", "會合作": "吵架、嫉妒、不服氣，人跟人之間的事最難。二十個讓大家願意一起做事的人。", "會選擇": "做錯了怎麼辦？要走還是要留？二十個在路口停下來想清楚的人。", "用計": "人少、糧少、時間也不夠，怎麼贏？二十個用腦袋打仗的人。", "忍耐": "撿過鞋子、裝過病、打翻過水袋。二十個先把委屈吞下去的人。", "會說話": "同樣一句真話，有人說了被處罰，有人說了大家都笑。二十個會說話的人。", "人心": "嫉妒、怕丟臉、不肯認錯，兩千年來都一樣。二十個看見人心的故事。", "看世界": "木馬、海盜、鬱金香，還有一艘半夜調頭的船。二十個外國的歷史故事。"};
     parts.forEach(function (pt) {
       hh += '<div class="home-part" data-zone="' + zoneOf(pt) + '"><h2>' + pt + '</h2>' + (DESC[pt] ? '<p class="home-desc">' + DESC[pt] + '</p>' : '') + '<div class="home-grid">';
       chapters.filter(function (c) { return c.part === pt; }).forEach(function (c) {
@@ -1116,13 +1116,13 @@ blockquote.gatha{font-family:var(--display);font-size:clamp(22px,6vw,28px);line-
 
   // ---------- 兩區：逆襲故事／新人故事 ----------
   var curZone = 0;
-  function zoneOf(pt) { return ['基本功', '說到做到', '會學習', '會合作', '會選擇'].indexOf(pt) >= 0 ? 1 : 0; }
+  function zoneOf(pt) { return ['用計', '忍耐', '會說話', '人心', '看世界'].indexOf(pt) >= 0 ? 2 : ['基本功', '說到做到', '會學習', '會合作', '會選擇'].indexOf(pt) >= 0 ? 1 : 0; }
   function savedZone() { try { return +localStorage.getItem('zone') || 0; } catch (e) { return 0; } }
   function setZone(z) {
     curZone = z; try { localStorage.setItem('zone', z); } catch (e) {}
     $$('.part-btn[data-zone], .home-part[data-zone]').forEach(function (x) { x.hidden = +x.getAttribute('data-zone') !== z; });
     $$('.zone-b').forEach(function (b) { b.classList.toggle('on', +b.getAttribute('data-z') === z); });
-    var sb = $('#startb'); if (sb) sb.setAttribute('href', z ? '#x1' : '#o1');
+    var sb = $('#startb'); if (sb) sb.setAttribute('href', ['#o1', '#x1', '#h1'][z] || '#o1');
   }
   function showPart(pt, mark) {
     if (!mark && zoneOf(pt) !== curZone) setZone(zoneOf(pt));

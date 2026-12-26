@@ -1599,6 +1599,806 @@
    "file": "content/c20.html",
    "part": "會選擇",
    "short": "把桌腳拆下來"
+  },
+  {
+   "id": "h1",
+   "label": "故事一",
+   "title": "宮女笑成一團：孫武的第一堂課",
+   "file": "content/h1.html",
+   "part": "用計",
+   "short": "宮女笑成一團"
+  },
+  {
+   "id": "h2",
+   "label": "故事二",
+   "title": "三匹馬怎麼贏：沒有膝蓋的軍師",
+   "file": "content/h2.html",
+   "part": "用計",
+   "short": "三匹馬怎麼贏"
+  },
+  {
+   "id": "h3",
+   "label": "故事三",
+   "title": "一千頭穿花衣服的牛：田單的火牛陣",
+   "file": "content/h3.html",
+   "part": "用計",
+   "short": "一千頭穿花衣服的牛"
+  },
+  {
+   "id": "h4",
+   "label": "故事四",
+   "title": "把馬鞍拿下來：李廣遇到三千個敵人",
+   "file": "content/h4.html",
+   "part": "用計",
+   "short": "把馬鞍拿下來"
+  },
+  {
+   "id": "h5",
+   "label": "故事五",
+   "title": "背後就是河：韓信故意排錯的隊伍",
+   "file": "content/h5.html",
+   "part": "用計",
+   "short": "背後就是河"
+  },
+  {
+   "id": "h6",
+   "label": "故事六",
+   "title": "光著腳跑出來的人：曹操燒掉的糧食",
+   "file": "content/h6.html",
+   "part": "用計",
+   "short": "光著腳跑出來的人"
+  },
+  {
+   "id": "h7",
+   "label": "故事七",
+   "title": "東風來了沒有：周瑜在赤壁",
+   "file": "content/h7.html",
+   "part": "用計",
+   "short": "東風來了沒有"
+  },
+  {
+   "id": "h8",
+   "label": "故事八",
+   "title": "十萬枝箭哪裡來：霧裡的草船",
+   "file": "content/h8.html",
+   "part": "用計",
+   "short": "霧裡的草船"
+  },
+  {
+   "id": "h9",
+   "label": "故事九",
+   "title": "等了七個月的書生：陸遜的一把火",
+   "file": "content/h9.html",
+   "part": "用計",
+   "short": "等了七個月的書生"
+  },
+  {
+   "id": "h10",
+   "label": "故事十",
+   "title": "風吹草動都是敵人：淝水的逃兵",
+   "file": "content/h10.html",
+   "part": "用計",
+   "short": "風吹草動都是敵人"
+  },
+  {
+   "id": "h11",
+   "label": "故事十一",
+   "title": "下大雪的晚上：李愬去捉人",
+   "file": "content/h11.html",
+   "part": "用計",
+   "short": "下大雪的晚上"
+  },
+  {
+   "id": "h12",
+   "label": "故事十二",
+   "title": "每天多挖幾個灶：虞詡騙過追兵",
+   "file": "content/h12.html",
+   "part": "用計",
+   "short": "每天多挖幾個灶"
+  },
+  {
+   "id": "h13",
+   "label": "故事十三",
+   "title": "半夜的數米聲：檀道濟唱著歌量沙子",
+   "file": "content/h13.html",
+   "part": "用計",
+   "short": "半夜的數米聲"
+  },
+  {
+   "id": "h14",
+   "label": "故事十四",
+   "title": "賣牛的人說謊了：弦高救了一個國家",
+   "file": "content/h14.html",
+   "part": "用計",
+   "short": "賣牛的人說謊了"
+  },
+  {
+   "id": "h15",
+   "label": "故事十五",
+   "title": "從城牆上吊下去的老人：燭之武",
+   "file": "content/h15.html",
+   "part": "用計",
+   "short": "從城牆上吊下去的老人"
+  },
+  {
+   "id": "h16",
+   "label": "故事十六",
+   "title": "用皮帶當城牆：墨子走了十天十夜",
+   "file": "content/h16.html",
+   "part": "用計",
+   "short": "用皮帶當城牆"
+  },
+  {
+   "id": "h17",
+   "label": "故事十七",
+   "title": "等他敲完三次鼓：曹劌說還不要",
+   "file": "content/h17.html",
+   "part": "用計",
+   "short": "等他敲完三次鼓"
+  },
+  {
+   "id": "h18",
+   "label": "故事十八",
+   "title": "晚上的歌聲：八千人聽到家鄉的歌",
+   "file": "content/h18.html",
+   "part": "用計",
+   "short": "晚上的歌聲"
+  },
+  {
+   "id": "h19",
+   "label": "故事十九",
+   "title": "一千個稻草人：張巡的箭",
+   "file": "content/h19.html",
+   "part": "用計",
+   "short": "一千個稻草人"
+  },
+  {
+   "id": "h20",
+   "label": "故事二十",
+   "title": "打開城門彈琴：空城計",
+   "file": "content/h20.html",
+   "part": "用計",
+   "short": "打開城門彈琴"
+  },
+  {
+   "id": "i1",
+   "label": "故事一",
+   "title": "掛在屋頂上的苦膽：勾踐回家以後",
+   "file": "content/i1.html",
+   "part": "忍耐",
+   "short": "掛在屋頂上的苦膽"
+  },
+  {
+   "id": "i2",
+   "label": "故事二",
+   "title": "撿三次鞋子：張良和橋上的老人",
+   "file": "content/i2.html",
+   "part": "忍耐",
+   "short": "撿三次鞋子"
+  },
+  {
+   "id": "i3",
+   "label": "故事三",
+   "title": "裝了一年病的老人：司馬懿的粥",
+   "file": "content/i3.html",
+   "part": "忍耐",
+   "short": "裝了一年病的老人"
+  },
+  {
+   "id": "i4",
+   "label": "故事四",
+   "title": "等杜鵑鳥叫的人：德川家康",
+   "file": "content/i4.html",
+   "part": "忍耐",
+   "short": "等杜鵑鳥叫的人"
+  },
+  {
+   "id": "i5",
+   "label": "故事五",
+   "title": "路上的一塊泥巴：流浪十九年的公子",
+   "file": "content/i5.html",
+   "part": "忍耐",
+   "short": "路上的一塊泥巴"
+  },
+  {
+   "id": "i6",
+   "label": "故事六",
+   "title": "被丟在廁所裡的人：范雎裝死",
+   "file": "content/i6.html",
+   "part": "忍耐",
+   "short": "被丟在廁所裡的人"
+  },
+  {
+   "id": "i7",
+   "label": "故事七",
+   "title": "一個晚上頭髮全白：伍子胥過昭關",
+   "file": "content/i7.html",
+   "part": "忍耐",
+   "short": "一個晚上頭髮全白"
+  },
+  {
+   "id": "i8",
+   "label": "故事八",
+   "title": "掉在地上的筷子：種菜的劉備",
+   "file": "content/i8.html",
+   "part": "忍耐",
+   "short": "掉在地上的筷子"
+  },
+  {
+   "id": "i9",
+   "label": "故事九",
+   "title": "三年不叫的鳥：楚莊王在等什麼",
+   "file": "content/i9.html",
+   "part": "忍耐",
+   "short": "三年不叫的鳥"
+  },
+  {
+   "id": "i10",
+   "label": "故事十",
+   "title": "不是以前那個阿蒙了：呂蒙讀書",
+   "file": "content/i10.html",
+   "part": "忍耐",
+   "short": "不是以前那個阿蒙了"
+  },
+  {
+   "id": "i11",
+   "label": "故事十一",
+   "title": "第三個禍害是我：周處除三害",
+   "file": "content/i11.html",
+   "part": "忍耐",
+   "short": "第三個禍害是我"
+  },
+  {
+   "id": "i12",
+   "label": "故事十二",
+   "title": "半夜的雞叫：祖逖把朋友踢醒",
+   "file": "content/i12.html",
+   "part": "忍耐",
+   "short": "半夜的雞叫"
+  },
+  {
+   "id": "i13",
+   "label": "故事十三",
+   "title": "一百塊磚頭：搬來搬去的大官",
+   "file": "content/i13.html",
+   "part": "忍耐",
+   "short": "一百塊磚頭"
+  },
+  {
+   "id": "i14",
+   "label": "故事十四",
+   "title": "大腿上的錐子：連嫂嫂都不煮飯給他吃",
+   "file": "content/i14.html",
+   "part": "忍耐",
+   "short": "大腿上的錐子"
+  },
+  {
+   "id": "i15",
+   "label": "故事十五",
+   "title": "棉被裡的一封信：狄仁傑馬上認罪",
+   "file": "content/i15.html",
+   "part": "忍耐",
+   "short": "棉被裡的一封信"
+  },
+  {
+   "id": "i16",
+   "label": "故事十六",
+   "title": "跳進水裡三次的將軍：曾國藩改了一個字",
+   "file": "content/i16.html",
+   "part": "忍耐",
+   "short": "跳進水裡三次的將軍"
+  },
+  {
+   "id": "i17",
+   "label": "故事十七",
+   "title": "陪小孩摔角的皇帝：康熙等了兩年",
+   "file": "content/i17.html",
+   "part": "忍耐",
+   "short": "陪小孩摔角的皇帝"
+  },
+  {
+   "id": "i18",
+   "label": "故事十八",
+   "title": "牢房裡的七種臭氣：文天祥的那一種",
+   "file": "content/i18.html",
+   "part": "忍耐",
+   "short": "牢房裡的七種臭氣"
+  },
+  {
+   "id": "i19",
+   "label": "故事十九",
+   "title": "水袋掉在沙漠裡：玄奘轉頭又轉回來",
+   "file": "content/i19.html",
+   "part": "忍耐",
+   "short": "水袋掉在沙漠裡"
+  },
+  {
+   "id": "i20",
+   "label": "故事二十",
+   "title": "把筆丟在地上：班超說我不抄了",
+   "file": "content/i20.html",
+   "part": "忍耐",
+   "short": "把筆丟在地上"
+  },
+  {
+   "id": "j1",
+   "label": "故事一",
+   "title": "旁邊的小狗門：晏子出國",
+   "file": "content/j1.html",
+   "part": "會說話",
+   "short": "旁邊的小狗門"
+  },
+  {
+   "id": "j2",
+   "label": "故事二",
+   "title": "我跟徐公誰比較帥：鄒忌照鏡子",
+   "file": "content/j2.html",
+   "part": "會說話",
+   "short": "我跟徐公誰比較帥"
+  },
+  {
+   "id": "j3",
+   "label": "故事三",
+   "title": "誰敢再說我就吐他口水：觸龍聊身體健康",
+   "file": "content/j3.html",
+   "part": "會說話",
+   "short": "誰敢再說我就吐他口水"
+  },
+  {
+   "id": "j4",
+   "label": "故事四",
+   "title": "笑到帽子帶子斷掉：淳于髡拿到的禮物",
+   "file": "content/j4.html",
+   "part": "會說話",
+   "short": "笑到帽子帶子斷掉"
+  },
+  {
+   "id": "j5",
+   "label": "故事五",
+   "title": "穿死人衣服的演員：優孟走進宮裡",
+   "file": "content/j5.html",
+   "part": "會說話",
+   "short": "穿死人衣服的演員"
+  },
+  {
+   "id": "j6",
+   "label": "故事六",
+   "title": "把欠條全部燒掉：馮諼買了一樣東西",
+   "file": "content/j6.html",
+   "part": "會說話",
+   "short": "把欠條全部燒掉"
+  },
+  {
+   "id": "j7",
+   "label": "故事七",
+   "title": "袋子裡的錐子：毛遂自己舉手",
+   "file": "content/j7.html",
+   "part": "會說話",
+   "short": "袋子裡的錐子"
+  },
+  {
+   "id": "j8",
+   "label": "故事八",
+   "title": "天子生氣和普通人生氣：唐雎站起來",
+   "file": "content/j8.html",
+   "part": "會說話",
+   "short": "普通人的生氣"
+  },
+  {
+   "id": "j9",
+   "label": "故事九",
+   "title": "趕走外國人的那封信：李斯在路上寫的",
+   "file": "content/j9.html",
+   "part": "會說話",
+   "short": "在路上寫的信"
+  },
+  {
+   "id": "j10",
+   "label": "故事十",
+   "title": "十二歲的宰相：甘羅幫老闆解決煩惱",
+   "file": "content/j10.html",
+   "part": "會說話",
+   "short": "十二歲的宰相"
+  },
+  {
+   "id": "j11",
+   "label": "故事十一",
+   "title": "把罵人的地方留下來：子產不拆學校",
+   "file": "content/j11.html",
+   "part": "會說話",
+   "short": "罵老闆的好地方"
+  },
+  {
+   "id": "j12",
+   "label": "故事十二",
+   "title": "河神的新娘：西門豹請巫婆先下去",
+   "file": "content/j12.html",
+   "part": "會說話",
+   "short": "河神的新娘"
+  },
+  {
+   "id": "j13",
+   "label": "故事十三",
+   "title": "把別人的公司當自己家：東方朔偷割肉",
+   "file": "content/j13.html",
+   "part": "會說話",
+   "short": "自己割了一塊肉"
+  },
+  {
+   "id": "j14",
+   "label": "故事十四",
+   "title": "衣服上的洞：曹沖救了一個人",
+   "file": "content/j14.html",
+   "part": "會說話",
+   "short": "衣服上的洞"
+  },
+  {
+   "id": "j15",
+   "label": "故事十五",
+   "title": "欄杆旁邊有人在淋雨嗎：優旃大喊一聲",
+   "file": "content/j15.html",
+   "part": "會說話",
+   "short": "有沒有人在淋雨"
+  },
+  {
+   "id": "j16",
+   "label": "故事十六",
+   "title": "蛇本來就沒有腳：陳軫說的小故事",
+   "file": "content/j16.html",
+   "part": "會說話",
+   "short": "蛇沒有腳"
+  },
+  {
+   "id": "j17",
+   "label": "故事十七",
+   "title": "釣不到魚的皇帝：解縉怎麼安慰老闆",
+   "file": "content/j17.html",
+   "part": "會說話",
+   "short": "釣不到魚的皇帝"
+  },
+  {
+   "id": "j18",
+   "label": "故事十八",
+   "title": "你過來，還是我過去：顏斶不往前走",
+   "file": "content/j18.html",
+   "part": "會說話",
+   "short": "你過來，還是我過去"
+  },
+  {
+   "id": "j19",
+   "label": "故事十九",
+   "title": "舌頭還在嗎：張儀被打了一頓",
+   "file": "content/j19.html",
+   "part": "會說話",
+   "short": "舌頭還在嗎"
+  },
+  {
+   "id": "j20",
+   "label": "故事二十",
+   "title": "小時候很聰明：孔融的嘴巴",
+   "file": "content/j20.html",
+   "part": "會說話",
+   "short": "小時候很聰明"
+  },
+  {
+   "id": "k1",
+   "label": "故事一",
+   "title": "不好意思回家：項羽站在河邊",
+   "file": "content/k1.html",
+   "part": "人心",
+   "short": "不好意思回家"
+  },
+  {
+   "id": "k2",
+   "label": "故事二",
+   "title": "上廁所逃走的皇帝：鴻門宴",
+   "file": "content/k2.html",
+   "part": "人心",
+   "short": "上廁所逃走的皇帝"
+  },
+  {
+   "id": "k3",
+   "label": "故事三",
+   "title": "這是一匹馬：趙高牽來一隻鹿",
+   "file": "content/k3.html",
+   "part": "人心",
+   "short": "這是一匹馬"
+  },
+  {
+   "id": "k4",
+   "label": "故事四",
+   "title": "搬木頭給五十金：商鞅第一天上班",
+   "file": "content/k4.html",
+   "part": "人心",
+   "short": "搬木頭給五十金"
+  },
+  {
+   "id": "k5",
+   "label": "故事五",
+   "title": "皇帝睡不著覺：一杯酒換兵權",
+   "file": "content/k5.html",
+   "part": "人心",
+   "short": "皇帝說他睡不著"
+  },
+  {
+   "id": "k6",
+   "label": "故事六",
+   "title": "門鎖起來的皇宮：齊桓公最喜歡的三個人",
+   "file": "content/k6.html",
+   "part": "人心",
+   "short": "門被鎖起來的國王"
+  },
+  {
+   "id": "k7",
+   "label": "故事七",
+   "title": "一雙象牙筷子：箕子為什麼害怕",
+   "file": "content/k7.html",
+   "part": "人心",
+   "short": "一雙象牙筷子"
+  },
+  {
+   "id": "k8",
+   "label": "故事八",
+   "title": "為了看她笑一次：點起來的火",
+   "file": "content/k8.html",
+   "part": "人心",
+   "short": "為了看她笑一次"
+  },
+  {
+   "id": "k9",
+   "label": "故事九",
+   "title": "叫鶴去打仗啊：衛懿公的鳥",
+   "file": "content/k9.html",
+   "part": "人心",
+   "short": "叫鶴去打仗啊"
+  },
+  {
+   "id": "k10",
+   "label": "故事十",
+   "title": "借我過一下就好：一匹馬和一塊玉",
+   "file": "content/k10.html",
+   "part": "人心",
+   "short": "借我過一下就好"
+  },
+  {
+   "id": "k11",
+   "label": "故事十一",
+   "title": "鏡子裡的好頭：隋煬帝不想聽",
+   "file": "content/k11.html",
+   "part": "人心",
+   "short": "鏡子裡的好頭"
+  },
+  {
+   "id": "k12",
+   "label": "故事十二",
+   "title": "要過飯的皇帝：朱元璋的老朋友",
+   "file": "content/k12.html",
+   "part": "人心",
+   "short": "要過飯的皇帝"
+  },
+  {
+   "id": "k13",
+   "label": "故事十三",
+   "title": "一直換人的老闆：崇禎十七年",
+   "file": "content/k13.html",
+   "part": "人心",
+   "short": "一直換人的老闆"
+  },
+  {
+   "id": "k14",
+   "label": "故事十四",
+   "title": "等他們排好隊：宋襄公的仗",
+   "file": "content/k14.html",
+   "part": "人心",
+   "short": "等他們排好隊"
+  },
+  {
+   "id": "k15",
+   "label": "故事十五",
+   "title": "四十里和五十里：石崇跟人家比有錢",
+   "file": "content/k15.html",
+   "part": "人心",
+   "short": "四十里和五十里"
+  },
+  {
+   "id": "k16",
+   "label": "故事十六",
+   "title": "皇帝最好的朋友：和珅搬不走的東西",
+   "file": "content/k16.html",
+   "part": "人心",
+   "short": "皇帝最好的朋友"
+  },
+  {
+   "id": "k17",
+   "label": "故事十七",
+   "title": "為什麼不吃肉粥：晉惠帝看不到的事",
+   "file": "content/k17.html",
+   "part": "人心",
+   "short": "為什麼不吃肉粥"
+  },
+  {
+   "id": "k18",
+   "label": "故事十八",
+   "title": "沒有輸過的人：趙括和他媽媽",
+   "file": "content/k18.html",
+   "part": "人心",
+   "short": "沒有輸過的人"
+  },
+  {
+   "id": "k19",
+   "label": "故事十九",
+   "title": "一人一口酥：楊修為什麼死掉",
+   "file": "content/k19.html",
+   "part": "人心",
+   "short": "一人一口酥"
+  },
+  {
+   "id": "k20",
+   "label": "故事二十",
+   "title": "把門打開的將軍：郭子儀不關門",
+   "file": "content/k20.html",
+   "part": "人心",
+   "short": "門永遠開著的家"
+  },
+  {
+   "id": "l1",
+   "label": "故事一",
+   "title": "門口的大禮物：特洛伊的木馬",
+   "file": "content/l1.html",
+   "part": "看世界",
+   "short": "門口的大木馬"
+  },
+  {
+   "id": "l2",
+   "label": "故事二",
+   "title": "帶大象翻過雪山：漢尼拔的走法",
+   "file": "content/l2.html",
+   "part": "看世界",
+   "short": "帶大象翻過雪山"
+  },
+  {
+   "id": "l3",
+   "label": "故事三",
+   "title": "打不開就不要打開：亞歷山大和那個結",
+   "file": "content/l3.html",
+   "part": "看世界",
+   "short": "打不開的結"
+  },
+  {
+   "id": "l4",
+   "label": "故事四",
+   "title": "你們要少了：凱薩被海盜抓走",
+   "file": "content/l4.html",
+   "part": "看世界",
+   "short": "你們要少了"
+  },
+  {
+   "id": "l5",
+   "label": "故事五",
+   "title": "捲在布裡的女王：埃及豔后怎麼進門",
+   "file": "content/l5.html",
+   "part": "看世界",
+   "short": "捲在布裡的女王"
+  },
+  {
+   "id": "l6",
+   "label": "故事六",
+   "title": "媽媽折的箭：成吉思汗的五支箭",
+   "file": "content/l6.html",
+   "part": "看世界",
+   "short": "媽媽折的箭"
+  },
+  {
+   "id": "l7",
+   "label": "故事七",
+   "title": "繞了一圈回到家：麥哲倫的船",
+   "file": "content/l7.html",
+   "part": "看世界",
+   "short": "繞一圈回到家"
+  },
+  {
+   "id": "l8",
+   "label": "故事八",
+   "title": "它還是在動：伽利略和他的望遠鏡",
+   "file": "content/l8.html",
+   "part": "看世界",
+   "short": "它還是在動"
+  },
+  {
+   "id": "l9",
+   "label": "故事九",
+   "title": "把冬天忘在外面：拿破崙去俄國",
+   "file": "content/l9.html",
+   "part": "看世界",
+   "short": "把冬天忘在外面"
+  },
+  {
+   "id": "l10",
+   "label": "故事十",
+   "title": "我真的看不到：納爾遜的那隻眼睛",
+   "file": "content/l10.html",
+   "part": "看世界",
+   "short": "我真的看不到"
+  },
+  {
+   "id": "l11",
+   "label": "故事十一",
+   "title": "會怕的女孩：貞德走上去以前",
+   "file": "content/l11.html",
+   "part": "看世界",
+   "short": "會怕的女孩"
+  },
+  {
+   "id": "l12",
+   "label": "故事十二",
+   "title": "我都看到了，可是我不說：伊莉莎白一世",
+   "file": "content/l12.html",
+   "part": "看世界",
+   "short": "我看到了，我不說"
+  },
+  {
+   "id": "l13",
+   "label": "故事十三",
+   "title": "木匠彼得：沙皇去當學徒",
+   "file": "content/l13.html",
+   "part": "看世界",
+   "short": "木匠彼得"
+  },
+  {
+   "id": "l14",
+   "label": "故事十四",
+   "title": "去海邊撿一把鹽：甘地走了二十四天",
+   "file": "content/l14.html",
+   "part": "看世界",
+   "short": "去海邊撿一把鹽"
+  },
+  {
+   "id": "l15",
+   "label": "故事十五",
+   "title": "每個人家的小船：敦克爾克的九天",
+   "file": "content/l15.html",
+   "part": "看世界",
+   "short": "每個人家的小船"
+  },
+  {
+   "id": "l16",
+   "label": "故事十六",
+   "title": "沒有出過門的間諜：一個人假裝二十七個人",
+   "file": "content/l16.html",
+   "part": "看世界",
+   "short": "一個人假裝二十七個人"
+  },
+  {
+   "id": "l17",
+   "label": "故事十七",
+   "title": "一顆洋蔥多少錢：鬱金香的三個冬天",
+   "file": "content/l17.html",
+   "part": "看世界",
+   "short": "一顆洋蔥多少錢"
+  },
+  {
+   "id": "l18",
+   "label": "故事十八",
+   "title": "下雪的那個晚上：四十七個人等了一年多",
+   "file": "content/l18.html",
+   "part": "看世界",
+   "short": "下雪的那個晚上"
+  },
+  {
+   "id": "l19",
+   "label": "故事十九",
+   "title": "打贏以後哭了：阿育王看著河水",
+   "file": "content/l19.html",
+   "part": "看世界",
+   "short": "打贏以後哭了"
+  },
+  {
+   "id": "l20",
+   "label": "故事二十",
+   "title": "半夜調頭的船：卡帕西亞號",
+   "file": "content/l20.html",
+   "part": "看世界",
+   "short": "半夜調頭的船"
   }
  ]
 }
